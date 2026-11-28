@@ -1396,6 +1396,29 @@ def s_drip():
     return norm(x) * 0.45
 
 
+def s_treadmill():
+    """treadmill motor + belt whine (1 s, loopable bed; repitch for speed)."""
+    d = 1.0
+    t = T(d)
+    x = (0.45 * np.sin(2 * np.pi * 180 * t) + 0.25 * np.sin(2 * np.pi * 360 * t) + 0.12 * np.sin(2 * np.pi * 540 * t)
+         + 0.35 * filt(noise(d), 300, 2500))
+    x *= 0.85 + 0.15 * np.sin(2 * np.pi * 8 * t)
+    e = np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.08)
+    return norm(x * e) * 0.28
+
+
+def s_footfall():
+    """soft rubbery 'thup' of a bounce on a treadmill belt."""
+    d = 0.09
+    t = T(d)
+    x = np.sin(2 * np.pi * sweep_f(140, 70, t, d)) * np.exp(-t * 45) + 0.3 * filt(noise(d), 200, 1200) * np.exp(-t * 70)
+    return norm(x) * 0.5
+
+
+def sweep_f(f0, f1, t, d):
+    return np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

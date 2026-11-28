@@ -23,7 +23,7 @@ her listeye 30+ yeni madde ekle.
 11. Karlı tepe ✔16
 12. Plaj ✔12
 13. Süpermarket reyonu ✔19
-14. Spor salonu
+14. Spor salonu ✔23
 15. Asansör ✔11
 16. Uzay istasyonu
 17. Kütüphane ✔15
@@ -176,7 +176,7 @@ her listeye 30+ yeni madde ekle.
 60. Kızak yarışı
 61. Buz pateninde dengede durma
 62. Spor salonunda ağırlık gösterisi
-63. Koşu bandı hız savaşı
+63. Koşu bandı hız savaşı ✔23
 64. Yoga pozu rekabeti
 65. Maratonda kestirme
 66. Penaltı atışı
@@ -246,7 +246,7 @@ her listeye 30+ yeni madde ekle.
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
-- G. Yarış (paralel çekim, iki şerit) ✔06 ✔16
+- G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
@@ -256,7 +256,7 @@ her listeye 30+ yeni madde ekle.
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21
-- Grumpo kazanır ✔07 ✔16
+- Grumpo kazanır ✔07 ✔16 ✔23
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20
 - Barışırlar / paylaşırlar ✔05 ✔17
