@@ -1558,6 +1558,38 @@ def s_innocent_whistle():
     return norm(cat(*out)) * 0.35
 
 
+
+def s_pump():
+    """bike pump stroke: squeaky piston + air push (0.35 s)."""
+    d = 0.35
+    t = T(d)
+    sq = np.sin(2 * np.pi * np.cumsum(900 + 500 * t / d) / SR) * np.exp(-t * 18) * 0.4
+    air = filt(noise(d), 800, 5000) * np.sin(np.pi * np.minimum(1, t / 0.3)) ** 2
+    return norm(sq + air * 0.9) * 0.6
+
+
+def s_kiss():
+    """cartoon smooch (0.25 s)."""
+    d = 0.25
+    t = T(d)
+    x = sweep(1400, 500, d, wave="sine") * np.exp(-t * 30)
+    x += 0.5 * filt(noise(d), 1500, 6000) * np.exp(-t * 60)
+    return norm(x) * 0.55
+
+
+def s_goo_boom():
+    """big wet pumpkin explosion: low boom + splattery noise (1.4 s)."""
+    d = 1.4
+    t = T(d)
+    lo = sweep(120, 30, d) * np.exp(-t * 3.5)
+    nz = filt(noise(d), 100, 2500) * np.minimum(1, t / 0.01) * np.exp(-t * 4)
+    x = lo * 1.0 + nz * 0.8
+    for k in range(10):
+        st = int(rng.uniform(0.15, 1.1) * SR)
+        n = int(0.07 * SR)
+        x[st:st + n] += filt(rng.standard_normal(n), 200, 1800) * env(n, 0.002, curve=3) * 0.5
+    return norm(x) * 0.95
+
 def sweep_f(f0, f1, t, d):
     return np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR
 

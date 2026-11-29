@@ -50,7 +50,7 @@ her listeye 30+ yeni madde ekle.
 38. Balıkçı iskelesi ✔24
 39. Tekne / göl
 40. Ağaç ev
-41. Bahçe / sebze tarhı
+41. Bahçe / sebze tarhı ✔26
 42. Sera
 43. Çiftlik / ahır
 44. Çöl / vaha
@@ -169,7 +169,7 @@ her listeye 30+ yeni madde ekle.
 53. Kamp ateşinde marshmallow ✔17
 54. Çadır kurma
 55. Ayı/rakun yiyecek çalıyor
-56. Bahçede dev sebze yarışması
+56. Bahçede dev sebze yarışması ✔26
 57. Köstebek bahçeyi kazıyor
 58. Kartopu savaşı
 59. Kardan adam yarışması ✔16
@@ -252,14 +252,14 @@ her listeye 30+ yeni madde ekle.
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21
-- L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12
+- L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21
 - Grumpo kazanır ✔07 ✔16 ✔23
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22
-- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20
+- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19
