@@ -1,0 +1,43 @@
+{
+ "nn": 17,
+ "file": "rollo/out/rollo-17.mp4",
+ "title": "Can Your Color Win? Marble Race #17 🏆",
+ "title_tpl": "Can Your Color Win? Marble Race #{nn} 🏆",
+ "description": "Pick your color before the race starts! 🏁\n8 marbles, 1 winner. Which one did you choose? 👇\nComment your color and subscribe for new races every day! 🏆\n\n#marblerace #whowins #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, color race, pick your color",
+ "comment": "Which color did you pick? 👇",
+ "theme": "winter",
+ "world": "winter",
+ "palette": null,
+ "start": "v",
+ "fmt": "classic",
+ "parts": [
+  "plinko",
+  "bumpers",
+  "sliders",
+  "scatter",
+  "funnel",
+  "split",
+  "spinners",
+  "pads"
+ ],
+ "names": [
+  "PINK",
+  "PURPLE",
+  "RED",
+  "GREEN",
+  "CYAN",
+  "YELLOW",
+  "ORANGE",
+  "BLUE"
+ ],
+ "winner": "GREEN",
+ "layout": 308509,
+ "seed": 2,
+ "first": 13.73,
+ "gap": 0.23,
+ "changes": 11,
+ "dur": 18.2,
+ "mb": 7.4,
+ "summary": "classic race, world winter, start v, parts plinko+bumpers+sliders+scatter+funnel+split+spinners+pads; GREEN wins by 0.23s"
+}
