@@ -1415,6 +1415,76 @@ def s_footfall():
     return norm(x) * 0.5
 
 
+def s_squawk():
+    """seagull squawk: harsh nasal 'kyaa' (sawtooth + vibrato + noisy band)."""
+    d = 0.32
+    t = T(d)
+    f = 1100 + 500 * np.sin(np.pi * t / d) - 300 * t / d
+    f = f * (1 + 0.04 * np.sin(2 * np.pi * 38 * t))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (2 * ((ph / (2 * np.pi)) % 1) - 1) * 0.7 + 0.3 * np.sin(2 * ph)
+    x = filt(x, 700, 4500) + 0.25 * filt(noise(d), 1500, 4000)
+    return norm(x * env(len(t), 0.015, curve=1.2)) * 0.6
+
+
+def s_gull_laugh():
+    """mocking gull cackle: 4 short squawks, falling pitch."""
+    out = []
+    base = s_squawk()
+    for k, p in enumerate((1.25, 1.15, 1.05, 0.95)):
+        n = int(len(base) / p)
+        y = np.interp(np.arange(n) * p, np.arange(len(base)), base)[: int(SR * 0.13)]
+        y = y * np.linspace(1, 0.3, len(y))
+        out.append(y)
+        out.append(np.zeros(int(SR * 0.04)))
+    return norm(cat(*out)) * 0.6
+
+
+def s_big_squawk():
+    """giant baby bird SQUAAAWK: low, loud, long, with roaring wind."""
+    d = 1.1
+    t = T(d)
+    f = 330 + 160 * np.sin(np.pi * np.minimum(1, t / 0.5)) - 60 * t
+    f = f * (1 + 0.05 * np.sin(2 * np.pi * 22 * t))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (2 * ((ph / (2 * np.pi)) % 1) - 1) + 0.5 * np.sin(2 * ph) + 0.3 * np.sin(3 * ph)
+    x = filt(x, 150, 3800) + 0.5 * filt(noise(d), 200, 2500)
+    x = np.tanh(2.5 * x)
+    return norm(x * env(len(t), 0.03, curve=0.7)) * 0.95
+
+
+def s_wingflap():
+    """quick feathery wing flaps (3)."""
+    out = []
+    for k in range(3):
+        d = 0.08
+        tt = T(d)
+        out.append(filt(noise(d), 300, 2200) * np.sin(np.pi * tt / d) ** 2)
+        out.append(np.zeros(int(SR * 0.035)))
+    return norm(cat(*out)) * 0.55
+
+
+def s_burp():
+    """big cartoon burp."""
+    d = 0.6
+    t = T(d)
+    f = 95 + 25 * np.sin(2 * np.pi * 3 * t) - 30 * t
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (2 * ((ph / (2 * np.pi)) % 1) - 1) * (0.6 + 0.4 * np.sin(2 * np.pi * 31 * t))
+    x = filt(x, 60, 1400) + 0.2 * filt(noise(d), 100, 800)
+    return norm(x * env(len(t), 0.03, curve=1.0)) * 0.85
+
+
+def s_harbor():
+    """harbour ambience bed (3 s): soft water lapping + distant gentle wash."""
+    d = 3.0
+    t = T(d)
+    x = filt(noise(d), 150, 900) * (0.55 + 0.45 * np.sin(2 * np.pi * 0.5 * t - 1.2) ** 2)
+    x += 0.4 * filt(noise(d), 900, 3000) * (0.3 + 0.7 * np.sin(2 * np.pi * 0.33 * t) ** 4)
+    e = np.minimum(1, t / 0.3) * np.minimum(1, (d - t) / 0.3)
+    return norm(x * e) * 0.22
+
+
 def sweep_f(f0, f1, t, d):
     return np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR
 

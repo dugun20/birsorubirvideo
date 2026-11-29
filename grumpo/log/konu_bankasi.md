@@ -47,7 +47,7 @@ her listeye 30+ yeni madde ekle.
 35. Buz pateni pisti
 36. Kayak teleferiği
 37. Kamp ateşi gecesi ✔17
-38. Balıkçı iskelesi
+38. Balıkçı iskelesi ✔24
 39. Tekne / göl
 40. Ağaç ev
 41. Bahçe / sebze tarhı
@@ -164,7 +164,7 @@ her listeye 30+ yeni madde ekle.
 48. Kahvaltı büfesinde son kruvasan
 49. Güneşlenme yeri (havlu ile yer kapma) ✔12
 50. Kum kalesi yarışması
-51. Martı patates çalıyor
+51. Martı patates çalıyor ✔24
 52. Balık tutma yarışı
 53. Kamp ateşinde marshmallow ✔17
 54. Çadır kurma
@@ -243,7 +243,7 @@ her listeye 30+ yeni madde ekle.
 - A. 3 deneme + final ✔01 ✔14
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07
-- D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17
+- D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23
@@ -260,7 +260,7 @@ her listeye 30+ yeni madde ekle.
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20
 - Barışırlar / paylaşırlar ✔05 ✔17
-- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18
+- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
