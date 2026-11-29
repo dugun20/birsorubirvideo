@@ -100,7 +100,7 @@ her listeye 30+ yeni madde ekle.
 88. Sauna
 89. Yoga dersi
 90. Maraton parkuru
-91. Fotoğraf stüdyosu
+91. Fotoğraf stüdyosu ✔25
 92. Televizyon yarışma stüdyosu
 93. Haber stüdyosu (hava durumu)
 94. Postane
@@ -238,11 +238,12 @@ her listeye 30+ yeni madde ekle.
 122. Black Friday kapışması – son %90 indirimli TV ✔06
 123. Tek çalışan çamaşır makinesi – beyazlara karışan kırmızı çorap ✔18
 124. Konveyör bantta dönen son altın sushi ✔20
+125. Zamanlayıcılı fotoğrafta photobomb – biri tek başına ciddi portre istiyor ✔25
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
-- C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07
+- C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
@@ -259,7 +260,7 @@ her listeye 30+ yeni madde ekle.
 - Grumpo kazanır ✔07 ✔16 ✔23
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20
-- Barışırlar / paylaşırlar ✔05 ✔17
+- Barışırlar / paylaşırlar ✔05 ✔17 ✔25
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19
 

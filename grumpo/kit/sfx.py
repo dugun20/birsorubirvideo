@@ -1485,6 +1485,79 @@ def s_harbor():
     return norm(x * e) * 0.22
 
 
+def s_flash_whine():
+    """camera flash charging: thin rising whine (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    x = np.sin(2 * np.pi * sweep_f(1800, 7200, t, d)) * np.minimum(1, t / 0.05) * (0.3 + 0.7 * t / d)
+    return norm(x * np.minimum(1, (d - t) / 0.02)) * 0.16
+
+
+def s_polaroid():
+    """instant camera ejecting a photo: short buzzy motor + paper slide."""
+    d = 0.5
+    t = T(d)
+    ph = 2 * np.pi * np.cumsum(260 + 40 * np.sin(np.pi * t / d)) / SR
+    m = (np.tanh(3 * np.sin(ph)) + 0.3 * np.sin(2 * ph)) * env(len(t), 0.02, curve=0.6)
+    p = filt(noise(d), 2000, 7000) * np.sin(np.pi * t / d) ** 2
+    return norm(filt(m, 120, 3000) * 0.8 + p * 0.35) * 0.4
+
+
+def s_crumple():
+    """paper crumpled into a ball: crackly bursts (0.45 s)."""
+    d = 0.45
+    out = np.zeros(int(SR * d))
+    for k in range(14):
+        st = int(rng.uniform(0, d - 0.05) * SR)
+        n = int(rng.uniform(0.01, 0.03) * SR)
+        tt = np.arange(n) / SR
+        h = filt(noise(n / SR + 0.01), 1500, 9000)[:n] * np.exp(-tt * 140)
+        out[st:st + n] += h[: len(out) - st] * rng.uniform(0.4, 1.0)
+    return norm(out) * 0.55
+
+
+def s_door_slam():
+    """heavy door slam: low thump + rattling latch."""
+    d = 0.5
+    t = T(d)
+    th = np.sin(2 * np.pi * sweep_f(140, 55, t, d)) * np.exp(-t * 14)
+    nz = filt(noise(d), 80, 900) * np.exp(-t * 22)
+    la = filt(noise(d), 2500, 8000) * np.exp(-((t - 0.08) ** 2) / 0.0004) * 0.5
+    return norm(th + 0.7 * nz + la) * 0.9
+
+
+def s_pushpin():
+    """push pin into cork: tiny dull tock."""
+    d = 0.09
+    t = T(d)
+    x = np.sin(2 * np.pi * 700 * t) * np.exp(-t * 90) + 0.5 * filt(noise(d), 600, 3000) * np.exp(-t * 160)
+    return norm(x) * 0.45
+
+
+def s_box_knock():
+    """muffled knocks from inside a wooden trunk (0.8 s, 4 knocks)."""
+    d = 0.8
+    out = np.zeros(int(SR * d))
+    for k in range(4):
+        st = int((0.05 + k * 0.18 + rng.uniform(0, 0.03)) * SR)
+        n = int(0.12 * SR)
+        tt = np.arange(n) / SR
+        h = np.sin(2 * np.pi * rng.uniform(150, 210) * tt) * np.exp(-tt * 40) + 0.5 * filt(noise(0.12), 100, 700)[:n] * np.exp(-tt * 50)
+        out[st:st + n] += h[: len(out) - st]
+    return norm(filt(out, 60, 1200)) * 0.7
+
+
+def s_innocent_whistle():
+    """short two-note innocent whistle 'fwee-fwoo' (not a tune)."""
+    out = []
+    for f0, f1, d in ((1400, 1900, 0.18), (1700, 1250, 0.22)):
+        t = T(d)
+        x = np.sin(2 * np.pi * sweep_f(f0, f1, t, d)) * env(len(t), 0.02, curve=1.2)
+        out.append(x + 0.05 * filt(noise(d), 1000, 4000))
+        out.append(np.zeros(int(0.05 * SR)))
+    return norm(cat(*out)) * 0.35
+
+
 def sweep_f(f0, f1, t, d):
     return np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR
 
