@@ -1638,6 +1638,57 @@ def s_coin_roll():
     return norm(x) * 0.45
 
 
+def s_ball_roll():
+    """bowling ball rolling down a wooden lane: low rumbling roar with board ticks (1.4 s)."""
+    d = 1.4
+    t = T(d)
+    x = filt(noise(d), 40, 260) * (0.7 + 0.3 * np.sin(2 * np.pi * 9 * t))
+    x += 0.5 * np.sin(2 * np.pi * np.cumsum(62 + 8 * np.sin(2 * np.pi * 3 * t)) / SR)
+    ticks = (np.sin(2 * np.pi * np.cumsum(14 + 10 * t) / SR) > 0.97).astype(float)
+    x += 0.4 * filt(ticks * noise(d), 300, 1500)
+    x *= np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.25)
+    return norm(x) * 0.6
+
+
+def s_pin_tok():
+    """single wooden bowling pin knock: hollow 'tok' (0.18 s)."""
+    d = 0.18
+    t = T(d)
+    x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, a, k in [(980, 1, 38), (1610, 0.6, 45), (2450, 0.35, 60), (420, 0.5, 30)])
+    x += 0.4 * filt(noise(d), 1500, 6000) * np.exp(-t * 120)
+    return norm(x) * 0.55
+
+
+def s_strike():
+    """bowling strike: ball smash + cascade of clattering pins (1.1 s)."""
+    d = 1.1
+    x = np.zeros(int(SR * d))
+    tt = T(0.25)
+    x[:len(tt)] += 0.9 * np.sin(2 * np.pi * np.cumsum(90 * np.exp(-tt * 8) + 50) / SR) * np.exp(-tt * 14)
+    x[:len(tt)] += 0.7 * filt(noise(0.25), 400, 5000) * np.exp(-tt * 18)
+    pin = s_pin_tok()
+    r = np.random.default_rng(11)
+    for k in range(16):
+        st = int((0.01 + r.uniform(0, 0.55) * (k / 16) ** 0.6) * SR)
+        p = r.uniform(0.75, 1.35)
+        y = np.interp(np.arange(int(len(pin) / p)) * p, np.arange(len(pin)), pin) * r.uniform(0.4, 1.0)
+        x[st:st + len(y)] += y[: len(x) - st]
+    x *= np.minimum(1, (d - T(d)) / 0.3)
+    return norm(x) * 0.75
+
+
+def s_pinsetter():
+    """pinsetter rack: mechanical hum down + clunk (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    x = 0.5 * np.tanh(3 * np.sin(2 * np.pi * np.cumsum(110 - 40 * t) / SR)) * (0.6 + 0.4 * np.sin(2 * np.pi * 25 * t))
+    x = filt(x, 60, 1500) * np.minimum(1, t / 0.05)
+    k0 = int(0.42 * SR)
+    tk = T(d - 0.42)
+    x[k0:] += 0.9 * np.sin(2 * np.pi * 140 * tk) * np.exp(-tk * 25) + 0.4 * filt(noise(d - 0.42), 300, 3000) * np.exp(-tk * 40)
+    return norm(x) * 0.5
+
+
 def sweep_f(f0, f1, t, d):
     return np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR
 

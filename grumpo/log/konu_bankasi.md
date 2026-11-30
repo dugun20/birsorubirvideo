@@ -40,7 +40,7 @@ her listeye 30+ yeni madde ekle.
 28. Tren kompartımanı
 29. Metro vagonu
 30. Benzin istasyonu
-31. Bowling salonu
+31. Bowling salonu ✔28
 32. Golf sahası
 33. Futbol sahası / penaltı
 34. Basketbol potası
@@ -181,7 +181,7 @@ her listeye 30+ yeni madde ekle.
 65. Maratonda kestirme
 66. Penaltı atışı
 67. Basket atışı
-68. Bowling'de son atış
+68. Bowling'de son atış ✔28 (taklitçi Nibbo ile bowling ritüeli)
 69. Golf topu suya düşüyor
 70. Masa tenisi
 71. Langırt
@@ -248,7 +248,7 @@ her listeye 30+ yeni madde ekle.
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23
-- H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08
+- H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21
@@ -258,7 +258,7 @@ her listeye 30+ yeni madde ekle.
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27
 - Grumpo kazanır ✔07 ✔16 ✔23
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24
