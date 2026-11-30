@@ -1590,6 +1590,54 @@ def s_goo_boom():
         x[st:st + n] += filt(rng.standard_normal(n), 200, 1800) * env(n, 0.002, curve=3) * 0.5
     return norm(x) * 0.95
 
+def s_printer():
+    """thermal ticket printer: buzzy stepper 'brrrrt' + paper tear-off tick (0.55 s)."""
+    d = 0.5
+    t = T(d)
+    step = np.sign(np.sin(2 * np.pi * 180 * t)) * (0.5 + 0.5 * np.sin(2 * np.pi * 34 * t) ** 2)
+    x = filt(step, 300, 3000) * 0.5 + filt(noise(d), 2000, 6000) * 0.25
+    x *= env(len(t), 0.01, curve=0.5)
+    tick = filt(noise(0.05), 1500, 6000) * env(int(0.05 * SR), 0.001, curve=4)
+    return norm(cat(x, tick)) * 0.5
+
+
+def s_sour():
+    """sour pucker: tight squeaky wobble pinching upward, then a shivery trill (1.1 s)."""
+    d = 1.1
+    t = T(d)
+    f = 700 + 900 * (1 - np.exp(-t * 6)) + 60 * np.sin(2 * np.pi * 23 * t)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.5 + 0.5 * np.sin(2 * np.pi * 11 * t))
+    x += 0.25 * filt(noise(d), 2500, 7000) * np.exp(-t * 3)
+    x *= env(len(t), 0.02, curve=1.2)
+    return norm(filt(x, 200, 6000)) * 0.55
+
+
+def s_tray():
+    """plastic tray sliding over steel counter (0.4 s)."""
+    d = 0.4
+    t = T(d)
+    x = filt(noise(d), 400, 2500) * (0.5 + 0.5 * np.sin(2 * np.pi * 30 * t)) * env(len(t), 0.02, curve=0.8)
+    x += 0.3 * np.sin(2 * np.pi * 140 * t) * np.exp(-((t - d + 0.05) ** 2) / 0.0004)
+    return norm(x) * 0.5
+
+
+def s_coin_roll():
+    """coin bouncing then rolling/spinning down on tiles (0.9 s)."""
+    d = 0.9
+    x = np.zeros(int(SR * d))
+    for k, tt in enumerate([0.0, 0.16, 0.27, 0.34]):
+        st = int(tt * SR)
+        n = int(0.06 * SR)
+        tk = T(0.06)
+        y = (np.sin(2 * np.pi * 3400 * tk) + 0.6 * np.sin(2 * np.pi * 5100 * tk)) * np.exp(-tk * 70) * (1 - 0.18 * k)
+        x[st:st + n] += y
+    st = int(0.38 * SR)
+    tt = T(d - 0.38)
+    rate = 18 + 40 * tt / (d - 0.38)
+    x[st:] += 0.35 * np.sin(2 * np.pi * 3000 * tt) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * np.cumsum(rate) / SR))) * np.exp(-tt * 3)
+    return norm(x) * 0.45
+
+
 def sweep_f(f0, f1, t, d):
     return np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR
 

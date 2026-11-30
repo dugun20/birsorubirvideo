@@ -82,7 +82,7 @@ her listeye 30+ yeni madde ekle.
 70. Çocuk parkı (salıncak, kaydırak)
 71. Piknik alanı
 72. Kafe ✔21
-73. Fast-food sırası
+73. Fast-food sırası ✔27
 74. Sushi bandı ✔20
 75. Pizza fırını
 76. Pazar yeri
@@ -122,7 +122,7 @@ her listeye 30+ yeni madde ekle.
 6. Sabah alarmı – biri uyumak istiyor ✔07
 7. Klima sıcaklığı ✔22
 8. Park yeri
-9. Sırada öne geçme
+9. Sırada öne geçme ✔27
 10. Diyet – gizli tatlı ✔13
 11. Bozuk otomat makinesi (para yuttu) ✔04
 12. Sinir bozucu sinek
@@ -249,14 +249,14 @@ her listeye 30+ yeni madde ekle.
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08
-- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18
+- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
-- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21
+- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27
 - Grumpo kazanır ✔07 ✔16 ✔23
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26
