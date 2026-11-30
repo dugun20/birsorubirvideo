@@ -419,5 +419,27 @@
   "seed": 0,
   "first": 12.38,
   "gap": 0.3
+ },
+ {
+  "nn": 19,
+  "title": "Which Color Wins This Marble Race? 🏁 #19",
+  "title_tpl": "Which Color Wins This Marble Race? 🏁 #{nn}",
+  "theme": "pastel:sky",
+  "world": "pastel",
+  "palette": "sky",
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "scatter",
+   "windmill",
+   "zigzag",
+   "spinners",
+   "funnel"
+  ],
+  "winner": "YELLOW",
+  "layout": 111141,
+  "seed": 9,
+  "first": 18.76,
+  "gap": 0.57
  }
 ]
