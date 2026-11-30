@@ -1689,6 +1689,61 @@ def s_pinsetter():
     return norm(x) * 0.5
 
 
+
+def s_train_run():
+    """metro running in a tunnel: low roar + rhythmic double rail clacks (2.0 s, soft edges, overlap copies)."""
+    d = 2.0
+    t = T(d)
+    x = filt(noise(d), 50, 500) * 0.8 + 0.25 * filt(noise(d), 500, 1800)
+    x += 0.25 * np.sin(2 * np.pi * np.cumsum(62 + 6 * np.sin(2 * np.pi * 0.7 * t)) / SR)
+    for k, c in enumerate((0.18, 0.31, 1.18, 1.31)):
+        st = int(c * SR)
+        tt = T(0.09)
+        h = (np.sin(2 * np.pi * 180 * tt) + 0.6 * filt(noise(0.09), 300, 2500)) * np.exp(-tt * 45)
+        x[st:st + len(h)] += 1.4 * h[: len(x) - st]
+    e = np.minimum(1, t / 0.3) * np.minimum(1, (d - t) / 0.3)
+    return norm(x * e) * 0.5
+
+
+def s_brake_squeal():
+    """train brakes: wobbling high metal squeal + friction hiss, fading out (0.9 s)."""
+    d = 0.9
+    t = T(d)
+    f = 2600 + 180 * np.sin(2 * np.pi * 9 * t) - 500 * t / d
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.35 * np.sin(2 * np.pi * np.cumsum(f * 1.5) / SR)
+    x = x * 0.6 + 0.5 * filt(noise(d), 1500, 6000)
+    x += 0.5 * filt(noise(d), 60, 400)
+    e = np.minimum(1, t / 0.04) * (1 - t / d) ** 1.4
+    return norm(x * e) * 0.7
+
+
+def s_metro_door():
+    """pneumatic metro door: air hiss + slide rumble + rubber thunk (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    hiss = filt(noise(d), 2500, 9000) * np.exp(-t * 7) * 0.9
+    slide = filt(noise(d), 120, 800) * np.sin(np.pi * np.minimum(1, t / 0.5)) * 0.7
+    x = hiss + slide
+    st = int(0.48 * SR)
+    k = T(d - 0.48)
+    x[st:] += 1.1 * np.sin(2 * np.pi * 95 * k) * np.exp(-k * 35)
+    return norm(x) * 0.65
+
+
+def s_metro_chime():
+    """metro 'doors' chime: three bright tones going up (ding-ding-DING)."""
+    def tone(f, d):
+        t = T(d)
+        y = np.sin(2 * np.pi * f * t) + 0.25 * np.sin(2 * np.pi * 2 * f * t)
+        return y * np.exp(-t * 4.5) * np.minimum(1, t / 0.004)
+    x = np.zeros(int(SR * 1.2))
+    for k, f in enumerate((784, 988, 1319)):
+        a = tone(f, 0.7)
+        st = int(k * 0.16 * SR)
+        x[st:st + len(a)] += a[: len(x) - st]
+    return norm(x) * 0.6
+
+
 def sweep_f(f0, f1, t, d):
     return np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR
 

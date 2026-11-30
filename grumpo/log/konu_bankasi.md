@@ -38,7 +38,7 @@ her listeye 30+ yeni madde ekle.
 26. Kuaför
 27. Diş hekimi koltuğu
 28. Tren kompartımanı
-29. Metro vagonu
+29. Metro vagonu ✔29
 30. Benzin istasyonu
 31. Bowling salonu ✔28
 32. Golf sahası
@@ -127,7 +127,7 @@ her listeye 30+ yeni madde ekle.
 11. Bozuk otomat makinesi (para yuttu) ✔04
 12. Sinir bozucu sinek
 13. Rüzgârda uçan şapka
-14. Son sandalye (müzikli sandalye ama müziksiz – SFX ile)
+14. Son sandalye (müzikli sandalye ama müziksiz – SFX ile) ✔29 (metroda tek boş koltuk + fren/kalkış savrulması)
 15. Doğum günü sürprizi bozuluyor
 16. Hediye paketini önceden açma
 17. Selfie'de öne çıkma
@@ -253,7 +253,7 @@ her listeye 30+ yeni madde ekle.
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
-- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20
+- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27
@@ -262,7 +262,7 @@ her listeye 30+ yeni madde ekle.
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24
-- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19
+- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
 - 31 Ekim Cadılar Bayramı (kostüm, balkabağı, şeker)
