@@ -1,0 +1,39 @@
+{
+ "nn": 21,
+ "file": "rollo/out/rollo-21.mp4",
+ "title": "Country Marble Race! Pick Your Country 🌍 #21",
+ "title_tpl": "Country Marble Race! Pick Your Country 🌍 #{nn}",
+ "description": "Pick your country before the race starts! 🌍\n8 countries, 1 winner. Which one did you choose? 👇\nComment your country and subscribe for new races every day! 🏆\n\n#marblerace #countryballs #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, country race, country marble race, countryballs, japan, sweden, nigeria, argentina",
+ "comment": "Which country did you pick? 🌍👇",
+ "theme": "football",
+ "world": "football",
+ "palette": null,
+ "start": "shelf",
+ "fmt": "country",
+ "parts": [
+  "zigzag",
+  "spinners",
+  "pads",
+  "bumpers"
+ ],
+ "names": [
+  "JAPAN",
+  "SWEDEN",
+  "NIGERIA",
+  "ARGENTINA",
+  "FRANCE",
+  "CANADA",
+  "USA",
+  "ITALY"
+ ],
+ "winner": "USA",
+ "layout": 372031,
+ "seed": 8,
+ "first": 14.02,
+ "gap": 0.28,
+ "changes": 7,
+ "dur": 18.5,
+ "mb": 7.8,
+ "summary": "country race, world football, start shelf, parts zigzag+spinners+pads+bumpers; USA wins by 0.28s"
+}
