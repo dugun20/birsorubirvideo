@@ -37,6 +37,18 @@ Kuyrukta zaten **10 veya daha fazla 'kuyrukta' satırı** (yedek tampon: kullan�
    TEK istisna aşağıdaki **başlık kancası** ve **sayaç** katmanı (ekran üstü, kısa İngilizce, sayılar rakamla).
 8. **Bol ve senkron ses efekti** (`kit/sfx.py`; gerekirse yeni ses fonksiyonu ekle, eklediğin sesleri commit et).
 
+## VERİYE GÖRE ÖNCELİK (1 Aralık 2026 istatistikleri — EN ÖNEMLİ KURAL)
+Tutan bölümler hep aynı yapıda: **"1 şey, 2 kişi"** — tek bir kıt şey var, ikisi de istiyor, ilk saniyede anlaşılıyor, izleyici taraf tutuyor.
+Kanıt: Only 1 Outlet (21) 1 günde 66 B · Only 1 Umbrella 34 B · Last Slice 31 B · Airplane Armrest 30 B · Pool / Pancake / 3 AM Snack 27–30 B.
+Tutmayanlar (<150): ortak düşman (sivrisinek, martı), tek cümlede anlaşılmayan fikir (koşu bandı hızı, "3 kez uyardı", termostat).
+- **Her 2 bölümden 1'i (yaklaşık %50) "1 şey, 2 kişi" olmalı.** Seçim yapmadan önce indeks.md'deki son 2 bölüme bak: ikisi de bu yapıda değilse bu bölüm KESİNLİKLE bu yapıda olsun.
+  Kıt şey günlük ve evrensel olsun: son koltuk, tek kumanda, son kurabiye, tek şarj aleti, tek battaniye, son tuvalet kâğıdı, tek kahve makinesi, son park yeri, tek hamak, son pizza dilimi, tek duş/sıcak su, tek klima…
+  Başlık kancası ve YouTube başlığı bunu söylesin: "Only 1 ___", "1 ___, 2 ___", "The Last ___", "Who Gets the ___?".
+- Diğer %50 yeni deneme olabilir ama ortak düşman/soyut fikirlerden kaçın; çatışma yine Grumpo ↔ Nibbo arasında ve tek cümlede anlaşılır olsun.
+- **Hit devamı:** Bir bölüm 1–2 günde diğerlerinin 2 katını geçerse (Cihan bildirir ya da log'a "HIT" yazılır) aynı fikrin "Part 2" devamı yapılabilir: aynı kıt şey teması, TAMAMEN yeni mekân/gag/son. Başlıkta "Part 2". Aynı hit için en fazla 1 devam.
+- **SIRADAKİ BÖLÜM ZORUNLU:** "Only 1 Outlet" (21) devamı — bekleyen ilk üretim çalışması bunu yapar, sonra bu satırı RUNBOOK'tan silip commit eder.
+  Fikir: "Only 1 Charger… Part 2" — örn. uzun yolculukta arabada tek USB, ya da otel odasında yatağın ardındaki tek priz; hook: "Part 2: Only 1" / "CHARGER!". Kafe, %1 telefon kalıbı ve gizlice yaklaşma gag'i TEKRAR EDİLMEZ.
+
 ## İzlenme kuralları (SEEDPIT gibi büyüyen kanallardan öğrenilen — kopyalama, kalıbı uygula)
 A. **Başlık kancası ZORUNLU:** her bölümde `kit/hook.py` → `overlay(svg, hook_title(t, ÜST, ANA))`.
    0. saniyede patlayarak gelir, video boyunca üstte kalır, ilk kare kapak gibi okunur.
