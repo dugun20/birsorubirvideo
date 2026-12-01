@@ -41,7 +41,7 @@ her listeye 30+ yeni madde ekle.
 29. Metro vagonu ✔29
 30. Benzin istasyonu
 31. Bowling salonu ✔28
-32. Golf sahası
+32. Golf sahası ✔31
 33. Futbol sahası / penaltı
 34. Basketbol potası
 35. Buz pateni pisti
@@ -182,7 +182,7 @@ her listeye 30+ yeni madde ekle.
 66. Penaltı atışı
 67. Basket atışı
 68. Bowling'de son atış ✔28 (taklitçi Nibbo ile bowling ritüeli)
-69. Golf topu suya düşüyor
+69. Golf topu suya düşüyor ✔31
 70. Masa tenisi
 71. Langırt
 72. Satranç – hile
@@ -241,7 +241,7 @@ her listeye 30+ yeni madde ekle.
 125. Zamanlayıcılı fotoğrafta photobomb – biri tek başına ciddi portre istiyor ✔25
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
-- A. 3 deneme + final ✔01 ✔14
+- A. 3 deneme + final ✔01 ✔14 ✔31
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
@@ -257,7 +257,7 @@ her listeye 30+ yeni madde ekle.
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27
-- Grumpo kazanır ✔07 ✔16 ✔23
+- Grumpo kazanır ✔07 ✔16 ✔23 ✔31
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25

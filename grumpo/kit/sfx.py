@@ -1770,6 +1770,56 @@ def sweep_f(f0, f1, t, d):
     return np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR
 
 
+
+def s_golf_hit():
+    """crisp golf driver 'tik-THOCK': hard click + hollow body + air."""
+    d = 0.22
+    t = T(d)
+    x = 0.9 * filt(noise(d), 2500, 9000) * np.exp(-t * 260)
+    x += sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, a, k in [(1850, 0.8, 70), (2900, 0.45, 90), (760, 0.6, 40)])
+    return norm(x) * 0.75
+
+
+def s_quack():
+    """grumpy duck 'QUACK': nasal buzzy tone, quick fall."""
+    d = 0.26
+    t = T(d)
+    f = 520 * (1 + 0.5 * np.exp(-t * 18)) * (1 - 0.25 * t / d)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.tanh(3 * np.sin(ph)) + 0.5 * np.sin(2 * ph) + 0.3 * np.sin(3 * ph)
+    x = filt(x, 500, 3800) * (1 + 0.3 * np.sin(2 * np.pi * 55 * t))
+    return norm(x * env(len(t), 0.01, curve=0.9)) * 0.6
+
+
+def s_clap():
+    """one hand clap (use several in a row)."""
+    d = 0.09
+    t = T(d)
+    x = filt(noise(d), 800, 5000) * np.exp(-t * 70)
+    return norm(x) * 0.5
+
+
+def s_cup_plunk():
+    """ball drops into the cup: tok + hollow rattle."""
+    out = np.zeros(int(SR * 0.4))
+    for k, (dt, a, f) in enumerate([(0.0, 1.0, 1250), (0.09, 0.55, 1100), (0.15, 0.35, 1050), (0.19, 0.2, 1000)]):
+        d = 0.12
+        t = T(d)
+        y = a * (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 1.7 * t)) * np.exp(-t * 45)
+        y += a * 0.3 * filt(noise(d), 1500, 6000) * np.exp(-t * 150)
+        st = int(dt * SR)
+        out[st:st + len(y)] += y[: len(out) - st]
+    return norm(out) * 0.6
+
+
+def s_skip():
+    """stone-skip water slap: short wet 'plip'."""
+    d = 0.16
+    t = T(d)
+    x = filt(noise(d), 900, 5000) * np.exp(-t * 40)
+    x += 0.7 * sweep(1400, 2600, d) * np.exp(-t * 35)
+    return norm(x) * 0.5
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
