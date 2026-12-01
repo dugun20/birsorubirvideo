@@ -44,7 +44,7 @@ her listeye 30+ yeni madde ekle.
 32. Golf sahası ✔31
 33. Futbol sahası / penaltı
 34. Basketbol potası
-35. Buz pateni pisti
+35. Buz pateni pisti ✔32
 36. Kayak teleferiği
 37. Kamp ateşi gecesi ✔17
 38. Balıkçı iskelesi ✔24
@@ -174,7 +174,7 @@ her listeye 30+ yeni madde ekle.
 58. Kartopu savaşı
 59. Kardan adam yarışması ✔16
 60. Kızak yarışı
-61. Buz pateninde dengede durma
+61. Buz pateninde dengede durma ✔32
 62. Spor salonunda ağırlık gösterisi
 63. Koşu bandı hız savaşı ✔23
 64. Yoga pozu rekabeti
@@ -243,7 +243,7 @@ her listeye 30+ yeni madde ekle.
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
-- C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25
+- C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
@@ -260,7 +260,7 @@ her listeye 30+ yeni madde ekle.
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26
-- Barışırlar / paylaşırlar ✔05 ✔17 ✔25
+- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29
 

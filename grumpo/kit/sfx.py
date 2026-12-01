@@ -1820,6 +1820,54 @@ def s_skip():
     x += 0.7 * sweep(1400, 2600, d) * np.exp(-t * 35)
     return norm(x) * 0.5
 
+
+def s_skate_glide():
+    """ice-skate blade gliding: airy metallic swish (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    x = filt(noise(d), 2500, 7500) * (np.sin(np.pi * t / d) ** 1.5)
+    x += 0.25 * filt(noise(d), 600, 1500) * np.sin(np.pi * t / d)
+    return norm(x) * 0.55
+
+
+def s_ice_spray():
+    """hockey stop: bright crunchy spray of ice shavings (0.4 s)."""
+    d = 0.4
+    t = T(d)
+    x = filt(noise(d), 3000, 11000) * np.minimum(1, t / 0.02) * np.exp(-t * 7)
+    r = np.random.default_rng(11)
+    for _ in range(18):
+        st = int(r.uniform(0, d - 0.03) * SR)
+        k = filt(r.standard_normal(int(SR * 0.01)), 2000, 8000) * np.exp(-T(0.01) * 300)
+        x[st:st + len(k)] += k * r.uniform(0.4, 1.0)
+    return norm(x) * 0.7
+
+
+def s_blade_clack():
+    """skate blade hitting ice: short metallic tick."""
+    d = 0.12
+    t = T(d)
+    x = (np.sin(2 * np.pi * 3100 * t) + 0.6 * np.sin(2 * np.pi * 4630 * t)) * np.exp(-t * 60)
+    x += 0.5 * filt(noise(d), 1500, 6000) * np.exp(-t * 120)
+    return norm(x) * 0.6
+
+
+def s_ice_crack():
+    """big ice crack: sharp snap + low boom + spreading creaks (0.9 s)."""
+    d = 0.9
+    t = T(d)
+    snap = filt(noise(d), lo=1500) * np.exp(-t * 60)
+    boom = np.sin(2 * np.pi * np.cumsum(90 * np.exp(-t * 4) + 40) / SR) * np.exp(-t * 6)
+    cr = np.zeros(len(t))
+    r = np.random.default_rng(21)
+    for _ in range(22):
+        st = int(r.uniform(0.03, 0.7) * SR)
+        f = r.uniform(900, 2600)
+        tt = T(0.04)
+        k = np.sin(2 * np.pi * f * tt * (1 - 2 * tt)) * np.exp(-tt * 90)
+        cr[st:st + len(k)] += k[: len(cr) - st] * r.uniform(0.2, 0.6)
+    return norm(snap * 0.9 + boom * 0.9 + cr * 0.6) * 0.9
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
