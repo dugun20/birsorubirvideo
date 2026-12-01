@@ -1744,6 +1744,28 @@ def s_metro_chime():
     return norm(x) * 0.6
 
 
+
+def s_jet():
+    """airplane passing outside the terminal window: filtered roar swelling then fading (2.4 s)."""
+    d = 2.4
+    t = T(d)
+    n = noise(d)
+    x = filt(n, 150, 1800) * 0.7 + filt(n, 2500, 6000) * 0.25
+    whine = np.sin(2 * np.pi * np.cumsum(1900 - 500 * t / d) / SR) * 0.12
+    e = np.exp(-((t - 1.0) / 0.55) ** 2)
+    return norm((x + whine) * e) * 0.55
+
+
+def s_pan_bong():
+    """cast-iron frying pan hitting a head: bright metallic BONG with long ring (1.2 s)."""
+    d = 1.2
+    t = T(d)
+    x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-k * t) for f, a, k in
+            ((523, 1.0, 3.0), (1187, 0.6, 4.5), (1903, 0.4, 6.0), (2810, 0.25, 9.0)))
+    hit = filt(noise(0.03), 800, 6000) * env(int(0.03 * SR), 0.001, curve=3)
+    x[: len(hit)] += hit * 1.5
+    return norm(x * np.minimum(1, t / 0.002)) * 0.6
+
 def sweep_f(f0, f1, t, d):
     return np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR
 

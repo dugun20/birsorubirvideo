@@ -87,7 +87,7 @@ her listeye 30+ yeni madde ekle.
 75. Pizza fırını
 76. Pazar yeri
 77. Havalimanı güvenlik kontrolü
-78. Bagaj bandı
+78. Bagaj bandı ✔30 (check-in tartısı + konveyör)
 79. Otel resepsiyonu / lobi
 80. Otel odası (minibar) ✔13
 81. Taksi
@@ -156,7 +156,7 @@ her listeye 30+ yeni madde ekle.
 40. Bisiklet tamiri
 41. Lastik patladı
 42. Benzin bitti
-43. Tatile bavul sığmıyor
+43. Tatile bavul sığmıyor ✔30 (bavul fazla kilo – kıyafetleri üst üste giyme)
 44. Uçakta kolçak savaşı ✔14
 45. Uçakta cam kenarı
 46. Kayıp bavul
@@ -245,7 +245,7 @@ her listeye 30+ yeni madde ekle.
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
-- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22
+- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
@@ -261,7 +261,7 @@ her listeye 30+ yeni madde ekle.
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25
-- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24
+- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
