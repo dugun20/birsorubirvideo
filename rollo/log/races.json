@@ -511,5 +511,29 @@
   "seed": 0,
   "first": 16.81,
   "gap": 0.01
+ },
+ {
+  "nn": 23,
+  "title": "Only 1 Marble Can Win! Pick Your Color 🏆 #23",
+  "title_tpl": "Only 1 Marble Can Win! Pick Your Color 🏆 #{nn}",
+  "theme": "pastel:sky",
+  "world": "pastel",
+  "palette": "sky",
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "plinko",
+   "sliders",
+   "funnel",
+   "zigzag",
+   "scatter",
+   "spinners",
+   "bumpers"
+  ],
+  "winner": "CYAN",
+  "layout": 57725,
+  "seed": 12,
+  "first": 16.7,
+  "gap": 0.39
  }
 ]
