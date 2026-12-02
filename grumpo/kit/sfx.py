@@ -1915,6 +1915,46 @@ def s_pothole():
     x[st:st + len(cl_)] += 0.35 * cl_
     return norm(x) * 0.9
 
+def s_knit():
+    """knitting needles at cartoon speed: rapid bright wooden/metal clicks (1.0 s)."""
+    d = 1.0
+    x = np.zeros(int(SR * d))
+    k = T(0.025)
+    tk = (np.sin(2 * np.pi * 2600 * k) + 0.7 * np.sin(2 * np.pi * 3900 * k) + 0.4 * filt(noise(0.025), 2000, 9000)) * np.exp(-k * 260)
+    tt = 0.0
+    i = 0
+    while tt < d - 0.03:
+        st = int(tt * SR)
+        g = 0.55 + 0.45 * ((i * 7) % 3) / 2
+        x[st:st + len(tk)] += g * tk * (1 if i % 2 == 0 else 0.8)
+        tt += 0.034 + 0.012 * ((i * 5) % 3) / 2
+        i += 1
+    return norm(x) * 0.6
+
+
+def s_unravel():
+    """yarn being yanked out of a knit: soft fibrous zippy rasp with a rising pitch (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    rasp = filt(noise(d), 900, 5000) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * np.cumsum(40 + 90 * t / d) / SR)))
+    tone = 0.25 * np.sin(2 * np.pi * np.cumsum(500 + 900 * t / d) / SR)
+    return norm((rasp + tone) * env(len(t), 0.01, curve=1.5)) * 0.55
+
+
+def s_penguin():
+    """small penguin honk: nasal double 'hnk-hnk' (0.35 s)."""
+    o = []
+    for f0 in (620, 760):
+        d = 0.13
+        t = T(d)
+        ph = np.cumsum(f0 + 60 * np.sin(2 * np.pi * 30 * t)) / SR
+        x = 2 * (ph * 1 % 1) - 1
+        x = filt(x, 500, 3500) * env(len(t), 0.008, curve=2)
+        o.append(x)
+        o.append(np.zeros(int(0.04 * SR)))
+    return norm(cat(*o)) * 0.55
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

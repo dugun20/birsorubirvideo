@@ -113,6 +113,7 @@ her listeye 30+ yeni madde ekle.
 101. Yemek odası / bayram sofrası (Thanksgiving) ✔05
 102. Elektronik mağazası – Black Friday açılışı (kepenk, alışveriş arabası, ıslak zemin, top havuzu, TV kaidesi) ✔06
 103. Araba içi – uzun yolculuk (ön görünüm: iki ön koltuk, direksiyon, torpido, arka camda uzaklaşan yol, tünel) ✔33
+104. İglo (kesit görünüm, gece, aurora, kemerli giriş) ✔34
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
@@ -143,7 +144,7 @@ her listeye 30+ yeni madde ekle.
 26. Dondurma eriyor
 27. Kahve sırası
 28. Tek şemsiye – yağmur ✔09
-29. Tek battaniye – soğuk
+29. Tek battaniye – soğuk ✔34 (iglo gecesi, sökülen battaniye, penguen kazanır)
 30. Battaniye/yorgan çekişmesi
 31. Ranzada üst kat kavgası
 32. Banyo sırası
@@ -252,7 +253,7 @@ her listeye 30+ yeni madde ekle.
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
-- K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21
+- K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29
 
@@ -260,7 +261,7 @@ her listeye 30+ yeni madde ekle.
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28
-- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26
+- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29
