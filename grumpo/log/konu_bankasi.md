@@ -112,13 +112,14 @@ her listeye 30+ yeni madde ekle.
 100. Rüya dünyası (sürreal)
 101. Yemek odası / bayram sofrası (Thanksgiving) ✔05
 102. Elektronik mağazası – Black Friday açılışı (kepenk, alışveriş arabası, ıslak zemin, top havuzu, TV kaidesi) ✔06
+103. Araba içi – uzun yolculuk (ön görünüm: iki ön koltuk, direksiyon, torpido, arka camda uzaklaşan yol, tünel) ✔33
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
 2. Wi-Fi şifresi ✔02
 3. Son dilim pizza
 4. TV kumandası
-5. Telefon şarj kablosu / tek priz ✔21
+5. Telefon şarj kablosu / tek priz ✔21 ✔33 (Part 2: arabada tek USB + izleyicinin gördüğü gizli 2. port)
 6. Sabah alarmı – biri uyumak istiyor ✔07
 7. Klima sıcaklığı ✔22
 8. Park yeri
@@ -249,14 +250,14 @@ her listeye 30+ yeni madde ekle.
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
-- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27
+- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
-- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27
+- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26

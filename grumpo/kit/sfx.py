@@ -1868,6 +1868,53 @@ def s_ice_crack():
         cr[st:st + len(k)] += k[: len(cr) - st] * r.uniform(0.2, 0.6)
     return norm(snap * 0.9 + boom * 0.9 + cr * 0.6) * 0.9
 
+
+def s_road():
+    """car interior road hum: low tyre rumble + soft wind, 2.4 s with soft edges (overlap copies every ~2 s)."""
+    d = 2.4
+    t = T(d)
+    x = filt(noise(d), 40, 260) + 0.35 * filt(noise(d), 300, 1400)
+    x += 0.2 * np.sin(2 * np.pi * 48 * t) * (1 + 0.3 * np.sin(2 * np.pi * 3 * t))
+    e = np.minimum(1, t / 0.4) * np.minimum(1, (d - t) / 0.4)
+    return norm(x * e) * 0.3
+
+
+def s_fizz():
+    """soda fizz: dense tiny bubble pops + hiss, fading (1.0 s)."""
+    d = 1.0
+    t = T(d)
+    x = 0.4 * filt(noise(d), 3000, 9000) * np.exp(-t * 3)
+    r = np.random.default_rng(33)
+    for _ in range(70):
+        st = int(r.uniform(0, 0.85) * SR)
+        f = r.uniform(1800, 4200)
+        tt = T(0.015)
+        k = np.sin(2 * np.pi * f * tt) * np.exp(-tt * 300)
+        x[st:st + len(k)] += k[: len(x) - st] * r.uniform(0.2, 0.6) * (1 - st / len(x))
+    return norm(x) * 0.6
+
+
+def s_shock():
+    """cartoon electric shock: buzzing 60 Hz square + crackle, 0.5 s."""
+    d = 0.5
+    t = T(d)
+    x = np.sign(np.sin(2 * np.pi * 120 * t)) * 0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 183 * t))
+    x = filt(x, 100, 4000) + 0.6 * filt(noise(d), 2000, 8000) * (np.sin(2 * np.pi * 23 * t) > 0)
+    return norm(x * env(len(t), 0.005, curve=0.8)) * 0.7
+
+
+def s_pothole():
+    """car hitting a pothole: heavy low thump + suspension clank (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    x = np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 6) + 35) / SR) * np.exp(-t * 9)
+    x += 0.5 * filt(noise(d), 60, 500) * np.exp(-t * 14)
+    k = T(0.12)
+    cl_ = (np.sin(2 * np.pi * 820 * k) + 0.6 * np.sin(2 * np.pi * 1230 * k)) * np.exp(-k * 40)
+    st = int(0.06 * SR)
+    x[st:st + len(cl_)] += 0.35 * cl_
+    return norm(x) * 0.9
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

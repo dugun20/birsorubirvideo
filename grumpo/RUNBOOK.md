@@ -47,8 +47,6 @@ Tutmayanlar (<150): ortak düşman (sivrisinek, martı), tek cümlede anlaşılm
 - Diğer %50 yeni deneme olabilir ama ortak düşman/soyut fikirlerden kaçın; çatışma yine Grumpo ↔ Nibbo arasında ve tek cümlede anlaşılır olsun.
 - **Hit devamı:** Bir bölüm 1–2 günde diğerlerinin 2 katını geçerse (Cihan bildirir ya da log'a "HIT" yazılır) aynı fikrin "Part 2" devamı yapılabilir: aynı kıt şey teması, TAMAMEN yeni mekân/gag/son. Başlıkta "Part 2". Aynı hit için en fazla 1 devam.
 - **Kuyruk sırası ASLA değiştirilmez:** yeni/öncelikli bölümler de kuyruğun SONUNA eklenir; 'kuyrukta' satırları silinmez, atlanmaz, sırası değişmez (Cihan'ın isteği). Make en eski 'kuyrukta' satırını paylaşır.
-- **SIRADAKİ ÜRETİLECEK BÖLÜM ZORUNLU:** "Only 1 Outlet" (21) devamı — bekleyen ilk üretim çalışması bunu yapar (kuyruğun sonuna ekler), sonra bu satırı RUNBOOK'tan silip commit eder.
-  Fikir: "Only 1 Charger… Part 2" — örn. uzun yolculukta arabada tek USB, ya da otel odasında yatağın ardındaki tek priz; hook: "Part 2: Only 1" / "CHARGER!". Kafe, %1 telefon kalıbı ve gizlice yaklaşma gag'i TEKRAR EDİLMEZ.
 
 ## İzlenme kuralları (SEEDPIT gibi büyüyen kanallardan öğrenilen — kopyalama, kalıbı uygula)
 A. **Başlık kancası ZORUNLU:** her bölümde `kit/hook.py` → `overlay(svg, hook_title(t, ÜST, ANA))`.
