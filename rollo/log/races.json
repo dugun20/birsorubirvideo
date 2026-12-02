@@ -485,5 +485,31 @@
   "seed": 8,
   "first": 14.02,
   "gap": 0.28
+ },
+ {
+  "nn": 22,
+  "title": "Which Country Wins? 🌍 Marble Race #22",
+  "title_tpl": "Which Country Wins? 🌍 Marble Race #{nn}",
+  "theme": "candy",
+  "world": "candy",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "country",
+  "parts": [
+   "spinners",
+   "split",
+   "scatter",
+   "bumpers",
+   "plinko",
+   "sliders",
+   "pads",
+   "windmill",
+   "funnel"
+  ],
+  "winner": "SWEDEN",
+  "layout": 963028,
+  "seed": 0,
+  "first": 16.81,
+  "gap": 0.01
  }
 ]
