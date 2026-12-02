@@ -58,7 +58,7 @@ her listeye 30+ yeni madde ekle.
 46. Mağara
 47. Volkan eteği
 48. Kuzey kutbu / buzul
-49. Ada (ıssız)
+49. Ada (ıssız) ✔35 (iki palmiye arasında tek hamak, kesit deniz)
 50. Korsan gemisi
 51. Denizaltı
 52. Akvaryum
@@ -241,6 +241,7 @@ her listeye 30+ yeni madde ekle.
 123. Tek çalışan çamaşır makinesi – beyazlara karışan kırmızı çorap ✔18
 124. Konveyör bantta dönen son altın sushi ✔20
 125. Zamanlayıcılı fotoğrafta photobomb – biri tek başına ciddi portre istiyor ✔25
+126. Tek hamak – kim uyuyacak (1 şey, 2 kişi) ✔35
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31
@@ -255,12 +256,12 @@ her listeye 30+ yeni madde ekle.
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
-- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29
+- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30
