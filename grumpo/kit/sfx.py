@@ -1955,6 +1955,61 @@ def s_penguin():
     return norm(cat(*o)) * 0.55
 
 
+def s_lick():
+    """big wet tongue swipe: slurpy rising 'shlurrp' with a smacky end (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    wet = filt(noise(d), 700, 4200) * (0.55 + 0.45 * np.sin(2 * np.pi * 22 * t) ** 2)
+    tone = 0.35 * np.sin(2 * np.pi * np.cumsum(260 + 520 * t / d) / SR)
+    x = (wet + tone) * env(len(t), 0.03, curve=1.2)
+    k = T(0.05)
+    sm = filt(noise(0.05), 1500, 6000) * np.exp(-k * 90)
+    st = int(0.36 * SR)
+    x[st:st + len(sm)] += 0.8 * sm[: len(x) - st]
+    return norm(x) * 0.65
+
+
+def s_bleh():
+    """disgusted tongue-out raspberry 'blehh' (0.6 s, wordless)."""
+    d = 0.6
+    t = T(d)
+    f = 150 + 30 * np.sin(2 * np.pi * 5 * t)
+    ph = np.cumsum(f) / SR
+    x = np.tanh(4 * np.sin(2 * np.pi * ph)) * (0.55 + 0.45 * np.sin(2 * np.pi * 41 * t))
+    x = filt(x, 120, 3000) + 0.25 * filt(noise(d), 800, 4000)
+    return norm(x * env(len(t), 0.02, curve=1.1)) * 0.7
+
+
+def s_chomp():
+    """teeth snapping shut on food: hard click + crunchy bite (0.2 s)."""
+    d = 0.2
+    t = T(d)
+    clk = (np.sin(2 * np.pi * 1900 * t) + 0.6 * np.sin(2 * np.pi * 2700 * t)) * np.exp(-t * 120)
+    cr = filt(noise(d), 900, 5000) * np.exp(-t * 28) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 70 * t)))
+    return norm(0.8 * clk + cr) * 0.8
+
+
+def s_oven_bell():
+    """pizza-oven counter bell: bright double 'ding-ding' with long ring (1.0 s)."""
+    o = np.zeros(int(SR * 1.0))
+    for st_t, g in ((0.0, 1.0), (0.16, 0.8)):
+        d = 0.8
+        t = T(d)
+        x = (np.sin(2 * np.pi * 1760 * t) + 0.5 * np.sin(2 * np.pi * 4410 * t) + 0.3 * np.sin(2 * np.pi * 2640 * t)) * np.exp(-t * 5)
+        st = int(st_t * SR)
+        o[st:st + len(x)] += g * x[: len(o) - st]
+    return norm(o) * 0.6
+
+
+def s_chute():
+    """pizza sliding down a metal chute: smooth rising/falling metallic swish (0.4 s)."""
+    d = 0.4
+    t = T(d)
+    x = filt(noise(d), 1200, 6000) * env(len(t), 0.08, curve=1.0)
+    x += 0.25 * np.sin(2 * np.pi * np.cumsum(900 - 500 * t / d) / SR) * env(len(t), 0.05, curve=1.0)
+    return norm(x) * 0.5
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

@@ -84,7 +84,7 @@ her listeye 30+ yeni madde ekle.
 72. Kafe ✔21
 73. Fast-food sırası ✔27
 74. Sushi bandı ✔20
-75. Pizza fırını
+75. Pizza fırını ✔36 (pizzacı: konveyörlü fırın + oluk + masa)
 76. Pazar yeri
 77. Havalimanı güvenlik kontrolü
 78. Bagaj bandı ✔30 (check-in tartısı + konveyör)
@@ -118,7 +118,7 @@ her listeye 30+ yeni madde ekle.
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
 2. Wi-Fi şifresi ✔02
-3. Son dilim pizza
+3. Son dilim pizza ✔36 (8 dilim yeme yarışı + son dilimi yalayıp sahiplenme)
 4. TV kumandası
 5. Telefon şarj kablosu / tek priz ✔21 ✔33 (Part 2: arabada tek USB + izleyicinin gördüğü gizli 2. port)
 6. Sabah alarmı – biri uyumak istiyor ✔07
@@ -250,7 +250,7 @@ her listeye 30+ yeni madde ekle.
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
-- G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23
+- G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
@@ -264,7 +264,7 @@ her listeye 30+ yeni madde ekle.
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32
-- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30
+- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
