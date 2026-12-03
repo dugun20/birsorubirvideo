@@ -1,0 +1,43 @@
+{
+ "nn": 25,
+ "file": "rollo/out/rollo-25.mp4",
+ "title": "Pick a Marble Before the Race Starts! 🏁 #25",
+ "title_tpl": "Pick a Marble Before the Race Starts! 🏁 #{nn}",
+ "description": "Pick your color before the race starts! 🏁\n8 marbles, 1 winner. Which one did you choose? 👇\nComment your color and subscribe for new races every day! 🏆\n\n#marblerace #whowins #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, color race, pick your color",
+ "comment": "Which color did you pick? 👇",
+ "theme": "candy",
+ "world": "candy",
+ "palette": null,
+ "start": "v",
+ "fmt": "classic",
+ "parts": [
+  "spinners",
+  "windmill",
+  "plinko",
+  "split",
+  "bumpers",
+  "scatter",
+  "pads",
+  "sliders"
+ ],
+ "names": [
+  "PINK",
+  "PURPLE",
+  "RED",
+  "GREEN",
+  "CYAN",
+  "YELLOW",
+  "ORANGE",
+  "BLUE"
+ ],
+ "winner": "YELLOW",
+ "layout": 119967,
+ "seed": 11,
+ "first": 13.35,
+ "gap": 0.29,
+ "changes": 12,
+ "dur": 17.9,
+ "mb": 8.3,
+ "summary": "classic race, world candy, start v, parts spinners+windmill+plinko+split+bumpers+scatter+pads+sliders; YELLOW wins by 0.29s"
+}
