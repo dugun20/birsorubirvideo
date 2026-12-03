@@ -535,5 +535,30 @@
   "seed": 12,
   "first": 16.7,
   "gap": 0.39
+ },
+ {
+  "nn": 24,
+  "title": "Country Ball Race – Who Wins? 🌍 #24",
+  "title_tpl": "Country Ball Race – Who Wins? 🌍 #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "country",
+  "parts": [
+   "plinko",
+   "spinners",
+   "split",
+   "bumpers",
+   "pads",
+   "funnel",
+   "scatter",
+   "windmill"
+  ],
+  "winner": "INDIA",
+  "layout": 384004,
+  "seed": 9,
+  "first": 14.71,
+  "gap": 0.32
  }
 ]
