@@ -73,7 +73,7 @@ her listeye 30+ yeni madde ekle.
 61. İnşaat alanı / vinç
 62. Çatı katı ✔22
 63. Bodrum katı
-64. Banyo
+64. Banyo ✔37 (kış sabahı, duş teknesi + klozet + şofben göstergesi)
 65. Yatak odası (ranza) ✔07
 66. Merdiven boşluğu
 67. Apartman koridoru / komşu kapısı
@@ -242,9 +242,10 @@ her listeye 30+ yeni madde ekle.
 124. Konveyör bantta dönen son altın sushi ✔20
 125. Zamanlayıcılı fotoğrafta photobomb – biri tek başına ciddi portre istiyor ✔25
 126. Tek hamak – kim uyuyacak (1 şey, 2 kişi) ✔35
+127. Tek duşluk sıcak su – şofben göstergesi (1 şey, 2 kişi) ✔37
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
-- A. 3 deneme + final ✔01 ✔14 ✔31
+- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
@@ -260,7 +261,7 @@ her listeye 30+ yeni madde ekle.
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33
-- Grumpo kazanır ✔07 ✔16 ✔23 ✔31
+- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32

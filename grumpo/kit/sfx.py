@@ -2010,6 +2010,76 @@ def s_chute():
     return norm(x) * 0.5
 
 
+def s_flush():
+    """toilet flush: lever clunk + roaring swirl + gurgling drain (1.6 s)."""
+    d = 1.6
+    t = T(d)
+    cl = filt(noise(0.05), 400, 2500) * env(int(SR * 0.05), 0.001, curve=6)
+    rush = filt(noise(d), 300, 3500) * np.minimum(1, t / 0.12) * (1 - t / d) ** 1.3
+    rush *= 0.8 + 0.2 * np.sin(2 * np.pi * 6 * t)
+    gur = np.zeros(len(t))
+    r = np.random.default_rng(31)
+    for _ in range(22):
+        st = int(r.uniform(0.3, d - 0.12) * SR)
+        g = sweep(r.uniform(180, 320), r.uniform(500, 800), 0.07) * np.exp(-T(0.07) * 30)
+        gur[st:st + len(g)] += g * r.uniform(0.3, 0.8)
+    x = rush + 0.6 * gur
+    x[: len(cl)] += cl * 2
+    return norm(x) * 0.8
+
+
+def s_shower():
+    """shower spray hiss (1.5 s, loopable bed)."""
+    d = 1.5
+    t = T(d)
+    x = filt(noise(d), 1500, 9000) * (0.85 + 0.15 * np.sin(2 * np.pi * 9 * t))
+    x += 0.3 * filt(noise(d), 300, 1200)
+    e = np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.08)
+    return norm(x * e) * 0.35
+
+
+def s_sputter():
+    """empty shower head coughing: air + spits of water (0.9 s)."""
+    d = 0.9
+    x = np.zeros(int(SR * d))
+    for k, st in enumerate((0.0, 0.18, 0.31, 0.52, 0.7)):
+        n = filt(noise(0.07), 600, 5000) * env(int(SR * 0.07), 0.002, curve=2)
+        lo = sweep(140, 70, 0.07) * env(int(SR * 0.07), 0.002, curve=2)
+        s = int(st * SR)
+        x[s:s + len(n)] += (n + 0.7 * lo) * (1 - 0.12 * k)
+    return norm(x) * 0.7
+
+
+def s_plunger():
+    """plunger suction pop 'THWOP' (0.35 s)."""
+    d = 0.35
+    t = T(d)
+    pop = sweep(700, 160, 0.09) * np.exp(-T(0.09) * 25)
+    suck = filt(noise(d), 200, 1500) * np.exp(-t * 14)
+    x = suck * 0.5
+    x[: len(pop)] += pop
+    return norm(x) * 0.85
+
+
+def s_yelp():
+    """high cartoon yelp of shock (0.4 s)."""
+    d = 0.4
+    t = T(d)
+    f = 500 + 900 * np.sin(np.pi * np.minimum(1, t / 0.25)) ** 0.7
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (np.sin(ph) + 0.4 * np.sin(2 * ph) + 0.2 * np.sin(3 * ph)) * (1 + 0.2 * np.sin(2 * np.pi * 30 * t))
+    return norm(x * env(len(t), 0.01, curve=1.2)) * 0.6
+
+
+def s_hairdryer():
+    """hair dryer whirr: motor whine + airy hiss (1.6 s bed)."""
+    d = 1.6
+    t = T(d)
+    x = 0.5 * np.sin(2 * np.pi * 330 * t) + 0.25 * np.sin(2 * np.pi * 660 * t) + 0.6 * filt(noise(d), 800, 6000)
+    e = np.minimum(1, t / 0.12) * np.minimum(1, (d - t) / 0.1)
+    return norm(x * e) * 0.4
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
