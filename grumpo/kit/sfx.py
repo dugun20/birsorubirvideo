@@ -2101,6 +2101,61 @@ def s_pillow():
     return norm(0.9 * thump + 0.6 * swish) * 0.85
 
 
+
+def s_car_horn():
+    """small car horn 'meep': two detuned square-ish tones (0.22 s)."""
+    d = 0.22
+    t = T(d)
+    x = sum(np.tanh(4 * np.sin(2 * np.pi * f * t)) for f in (440, 554))
+    x = filt(x, 250, 4000) * np.minimum(1, t / 0.008) * np.minimum(1, (d - t) / 0.03)
+    return norm(x) * 0.75
+
+
+def s_rev():
+    """engine rev 'vroom': rising then falling growl (0.9 s)."""
+    d = 0.9
+    t = T(d)
+    f = 60 + 120 * np.sin(np.pi * np.minimum(1, t / 0.75)) ** 1.5
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.tanh(3 * np.sin(ph)) + 0.6 * np.tanh(2 * np.sin(2 * ph + 0.4)) + 0.3 * np.sin(3 * ph)
+    x = filt(x, 40, 2200) + 0.3 * filt(noise(d), 100, 900)
+    e = np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.25)
+    return norm(x * e) * 0.8
+
+
+def s_car_alarm():
+    """car alarm 'woo-woo' siren sweep (1.2 s)."""
+    d = 1.2
+    t = T(d)
+    f = 900 + 500 * np.abs(np.sin(2 * np.pi * 1.6 * t))
+    x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.6
+    x = filt(x, 300, 5000) * np.minimum(1, t / 0.02) * np.minimum(1, (d - t) / 0.08)
+    return norm(x) * 0.5
+
+
+def s_tire_screech():
+    """tyre screech: noisy high squeal sliding down (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    f = 1500 - 500 * t / d + 60 * np.sin(2 * np.pi * 23 * t)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.7 + 0.7 * filt(noise(d), 1200, 5000)
+    e = np.minimum(1, t / 0.02) * (1 - t / d) ** 1.2
+    return norm(x * e) * 0.65
+
+
+def s_glug():
+    """deep underwater glug-glug (0.8 s)."""
+    d = 0.8
+    t = T(d)
+    x = np.zeros(len(t))
+    for k, (st, f0) in enumerate([(0.0, 160), (0.22, 130), (0.45, 110)]):
+        n0 = int(st * SR)
+        tt = T(0.25)
+        g = np.sin(2 * np.pi * np.cumsum(f0 + 260 * tt) / SR) * np.exp(-tt * 14)
+        x[n0:n0 + len(g)] += g[: len(x) - n0]
+    x += 0.2 * filt(noise(d), 80, 500) * np.exp(-t * 3)
+    return norm(x) * 0.85
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

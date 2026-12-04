@@ -28,7 +28,7 @@ her listeye 30+ yeni madde ekle.
 16. Uzay istasyonu
 17. Kütüphane ✔15
 18. Çamaşırhane ✔18
-19. Otopark
+19. Otopark ✔40 (sokak kenarı park yeri: iki sedan arası tek boşluk, yan görünüm)
 20. Lunapark
 21. Hayvanat bahçesi
 22. Müze (lazer güvenlik)
@@ -125,7 +125,7 @@ her listeye 30+ yeni madde ekle.
 5. Telefon şarj kablosu / tek priz ✔21 ✔33 (Part 2: arabada tek USB + izleyicinin gördüğü gizli 2. port)
 6. Sabah alarmı – biri uyumak istiyor ✔07
 7. Klima sıcaklığı ✔22
-8. Park yeri
+8. Park yeri ✔40 (son park yeri: yeri yayan tutma, sahte gidiş, arabayı kaldırıp tavana koyma, birikinti çukuru)
 9. Sırada öne geçme ✔27
 10. Diyet – gizli tatlı ✔13
 11. Bozuk otomat makinesi (para yuttu) ✔04
@@ -257,7 +257,7 @@ her listeye 30+ yeni madde ekle.
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
-- K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34
+- K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar)
 
@@ -268,7 +268,7 @@ her listeye 30+ yeni madde ekle.
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36
-- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29
+- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
 - 31 Ekim Cadılar Bayramı (kostüm, balkabağı, şeker)
