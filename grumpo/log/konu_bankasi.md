@@ -115,6 +115,7 @@ her listeye 30+ yeni madde ekle.
 103. Araba içi – uzun yolculuk (ön görünüm: iki ön koltuk, direksiyon, torpido, arka camda uzaklaşan yol, tünel) ✔33
 104. İglo (kesit görünüm, gece, aurora, kemerli giriş) ✔34
 105. Kamp kulübesi içi (kütük duvar, ranza + merdiven, sarkan lamba, gece penceresi) ✔38
+106. Otel kahvaltı büfesi (büfe masası, ısıtma lambası, hasır ekmek sepeti, boş ısıtma kapları) ✔39
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
@@ -164,7 +165,7 @@ her listeye 30+ yeni madde ekle.
 45. Uçakta cam kenarı
 46. Kayıp bavul
 47. Otel minibarı fiyatı
-48. Kahvaltı büfesinde son kruvasan
+48. Kahvaltı büfesinde son kruvasan ✔39 (maşa savaşı, her turda büyüyen maşa)
 49. Güneşlenme yeri (havlu ile yer kapma) ✔12
 50. Kum kalesi yarışması
 51. Martı patates çalıyor ✔24
@@ -251,7 +252,7 @@ her listeye 30+ yeni madde ekle.
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38
-- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
+- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33
@@ -261,7 +262,7 @@ her listeye 30+ yeni madde ekle.
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
-- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33
+- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34
