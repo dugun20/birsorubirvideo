@@ -114,6 +114,7 @@ her listeye 30+ yeni madde ekle.
 102. Elektronik mağazası – Black Friday açılışı (kepenk, alışveriş arabası, ıslak zemin, top havuzu, TV kaidesi) ✔06
 103. Araba içi – uzun yolculuk (ön görünüm: iki ön koltuk, direksiyon, torpido, arka camda uzaklaşan yol, tünel) ✔33
 104. İglo (kesit görünüm, gece, aurora, kemerli giriş) ✔34
+105. Kamp kulübesi içi (kütük duvar, ranza + merdiven, sarkan lamba, gece penceresi) ✔38
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
@@ -146,7 +147,7 @@ her listeye 30+ yeni madde ekle.
 28. Tek şemsiye – yağmur ✔09
 29. Tek battaniye – soğuk ✔34 (iglo gecesi, sökülen battaniye, penguen kazanır)
 30. Battaniye/yorgan çekişmesi
-31. Ranzada üst kat kavgası
+31. Ranzada üst kat kavgası ✔38 (tek üst ranza; ranza yıkılıp iki yatağa döner)
 32. Banyo sırası
 33. Son tuvalet kâğıdı ✔19
 34. Buzdolabındaki etiketli yemek
@@ -249,7 +250,7 @@ her listeye 30+ yeni madde ekle.
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
-- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30
+- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
@@ -264,7 +265,7 @@ her listeye 30+ yeni madde ekle.
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34
-- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32
+- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29
 

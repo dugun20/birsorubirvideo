@@ -2080,6 +2080,27 @@ def s_hairdryer():
     return norm(x * e) * 0.4
 
 
+
+def s_xylo():
+    """single wooden xylophone/marimba bar (bed slat note)."""
+    d = 0.5
+    t = T(d)
+    f = 660
+    x = (np.sin(2 * np.pi * f * t) * np.exp(-t * 9) + 0.35 * np.sin(2 * np.pi * f * 3.9 * t) * np.exp(-t * 30)
+         + 0.15 * np.sin(2 * np.pi * f * 9.2 * t) * np.exp(-t * 60))
+    x *= np.minimum(1, t / 0.002)
+    return norm(x) * 0.6
+
+
+def s_pillow():
+    """soft pillow WHUMP (muffled thump + fabric swish)."""
+    d = 0.32
+    t = T(d)
+    thump = np.sin(2 * np.pi * (90 + 60 * np.exp(-t * 30)) * t) * np.exp(-t * 18)
+    swish = filt(noise(d), 400, 2500) * np.exp(-t * 14) * np.minimum(1, t / 0.02)
+    return norm(0.9 * thump + 0.6 * swish) * 0.85
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
