@@ -608,5 +608,30 @@
   "seed": 1,
   "first": 16.36,
   "gap": 0.55
+ },
+ {
+  "nn": 27,
+  "title": "Which Country Wins? 🌍 Marble Race #27",
+  "title_tpl": "Which Country Wins? 🌍 Marble Race #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "v",
+  "fmt": "country",
+  "parts": [
+   "spinners",
+   "funnel",
+   "plinko",
+   "windmill",
+   "scatter",
+   "bumpers",
+   "pads",
+   "sliders"
+  ],
+  "winner": "BRAZIL",
+  "layout": 247991,
+  "seed": 12,
+  "first": 15.14,
+  "gap": 0.03
  }
 ]
