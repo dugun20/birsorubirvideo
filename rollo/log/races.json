@@ -633,5 +633,29 @@
   "seed": 12,
   "first": 15.14,
   "gap": 0.03
+ },
+ {
+  "nn": 28,
+  "title": "Pick Your Country! WHO WINS? 🏆 #28",
+  "title_tpl": "Pick Your Country! WHO WINS? 🏆 #{nn}",
+  "theme": "beach",
+  "world": "beach",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "country",
+  "parts": [
+   "split",
+   "zigzag",
+   "bumpers",
+   "spinners",
+   "sliders",
+   "funnel",
+   "windmill"
+  ],
+  "winner": "ARGENTINA",
+  "layout": 991634,
+  "seed": 5,
+  "first": 18.76,
+  "gap": 0.31
  }
 ]
