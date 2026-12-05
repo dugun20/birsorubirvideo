@@ -33,7 +33,7 @@ her listeye 30+ yeni madde ekle.
 21. Hayvanat bahçesi
 22. Müze (lazer güvenlik)
 23. Restoran / garson masası
-24. Fırın-pastane
+24. Fırın-pastane ✔42 (kapanış sonrası tezgâh: pirinç terazi, boş vitrin, sepetler)
 25. Dondurma arabası
 26. Kuaför
 27. Diş hekimi koltuğu
@@ -116,6 +116,8 @@ her listeye 30+ yeni madde ekle.
 104. İglo (kesit görünüm, gece, aurora, kemerli giriş) ✔34
 105. Kamp kulübesi içi (kütük duvar, ranza + merdiven, sarkan lamba, gece penceresi) ✔38
 106. Otel kahvaltı büfesi (büfe masası, ısıtma lambası, hasır ekmek sepeti, boş ısıtma kapları) ✔39
+
+107. Pastane tezgâhı + iki kefeli pirinç terazi (kapanış sonrası, boş camlı vitrin, kara tahtada 'tükendi' ikonları, sarkan lamba) ✔42
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
@@ -245,6 +247,7 @@ her listeye 30+ yeni madde ekle.
 125. Zamanlayıcılı fotoğrafta photobomb – biri tek başına ciddi portre istiyor ✔25
 126. Tek hamak – kim uyuyacak (1 şey, 2 kişi) ✔35
 127. Tek duşluk sıcak su – şofben göstergesi (1 şey, 2 kişi) ✔37
+128. Son kurabiyeyi terazide 'tam eşit' bölme – ağır tarafı ısırarak eşitleme (1 şey, 2 kişi) ✔42
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37
@@ -259,12 +262,12 @@ her listeye 30+ yeni madde ekle.
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
-- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar)
+- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36
