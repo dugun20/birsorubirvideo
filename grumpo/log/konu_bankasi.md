@@ -13,7 +13,7 @@ her listeye 30+ yeni madde ekle.
 1. Açık hava havuzu ✔01
 2. Oturma odası ✔02
 3. Mutfak ✔03
-4. Ofis / iki masa yan yana ✔04
+4. Ofis / iki masa yan yana ✔04 ✔41 (ofis mutfağı: tek mikrodalga, çöp kovası, fare deliği)
 5. Sinema salonu ✔08
 6. Otobüs durağı (yağmur) ✔09
 7. Kamp alanı / çadır
@@ -152,7 +152,7 @@ her listeye 30+ yeni madde ekle.
 32. Banyo sırası
 33. Son tuvalet kâğıdı ✔19
 34. Buzdolabındaki etiketli yemek
-35. Mikrodalga sırası
+35. Mikrodalga sırası ✔41 (tek mikrodalga, iki donuk yemek; üst üste koyup birlikte ısıtma → fare yer)
 36. Robot süpürge saldırısı
 37. Akıllı ev asistanı yanlış anlıyor
 38. Navigasyon yanlış yol
@@ -256,7 +256,7 @@ her listeye 30+ yeni madde ekle.
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33
-- J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19
+- J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar)
@@ -265,7 +265,7 @@ her listeye 30+ yeni madde ekle.
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35
-- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34
+- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40

@@ -2156,6 +2156,57 @@ def s_glug():
     x += 0.2 * filt(noise(d), 80, 500) * np.exp(-t * 3)
     return norm(x) * 0.85
 
+def s_micro_hum():
+    """microwave running (2 s, loopable bed): mains buzz + fan hiss + slow turntable wobble."""
+    d = 2.0
+    t = T(d)
+    x = 0.45 * np.tanh(3 * np.sin(2 * np.pi * 120 * t)) + 0.25 * np.sin(2 * np.pi * 240 * t)
+    x = filt(x, 60, 1200) * (0.85 + 0.15 * np.sin(2 * np.pi * 1.3 * t))
+    x += 0.35 * filt(noise(d), 400, 2500)
+    e = np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.08)
+    return norm(x * e) * 0.32
+
+
+def s_tummy():
+    """hungry stomach growl: wobbly gurgling low groan with bubbly pops (1.0 s)."""
+    d = 1.0
+    t = T(d)
+    f = 70 + 45 * np.sin(2 * np.pi * 1.6 * t) + 20 * np.sin(2 * np.pi * 7 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = filt(np.tanh(2 * np.sin(ph)) + 0.5 * np.sin(2 * ph), 50, 700)
+    x *= 0.55 + 0.45 * np.abs(np.sin(2 * np.pi * 4.5 * t))
+    r = np.random.default_rng(41)
+    for k in range(7):
+        st = r.uniform(0.05, 0.9)
+        tt = T(0.06)
+        g = np.sin(2 * np.pi * np.cumsum(300 + 700 * tt / 0.06) / SR) * np.exp(-tt * 70)
+        n0 = int(st * SR)
+        x[n0:n0 + len(g)] += 0.35 * g[: len(x) - n0]
+    return norm(x * env(len(t), 0.08, curve=0.7)) * 0.9
+
+
+def s_scuffle():
+    """cartoon fight-cloud loop (1.2 s): fast random slaps, thumps and whooshes."""
+    d = 1.2
+    x = np.zeros(int(SR * d))
+    r = np.random.default_rng(17)
+    tt = 0.0
+    while tt < d - 0.1:
+        k = r.integers(0, 3)
+        n = int(0.09 * SR)
+        t = np.arange(n) / SR
+        if k == 0:
+            g = filt(r.standard_normal(n), 900, 6000) * np.exp(-t * 60)
+        elif k == 1:
+            g = np.sin(2 * np.pi * (160 - 400 * t) * t) * np.exp(-t * 35)
+        else:
+            g = filt(r.standard_normal(n), 300, 1500) * np.sin(np.pi * t / t[-1]) * 0.6
+        n0 = int(tt * SR)
+        x[n0:n0 + n] += g[: len(x) - n0] * r.uniform(0.5, 1.0)
+        tt += r.uniform(0.05, 0.11)
+    return norm(x) * 0.8
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
