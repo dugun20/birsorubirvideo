@@ -657,5 +657,30 @@
   "seed": 5,
   "first": 18.76,
   "gap": 0.31
+ },
+ {
+  "nn": 29,
+  "title": "Only 1 Marble Can Win! Pick Your Color 🏆 #29",
+  "title_tpl": "Only 1 Marble Can Win! Pick Your Color 🏆 #{nn}",
+  "theme": "jungle",
+  "world": "jungle",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "classic",
+  "parts": [
+   "plinko",
+   "sliders",
+   "pads",
+   "spinners",
+   "scatter",
+   "windmill",
+   "funnel",
+   "split"
+  ],
+  "winner": "PURPLE",
+  "layout": 798824,
+  "seed": 3,
+  "first": 14.91,
+  "gap": 0.18
  }
 ]
