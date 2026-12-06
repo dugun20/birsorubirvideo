@@ -11,7 +11,7 @@ her listeye 30+ yeni madde ekle.
 
 ## MEKÂN
 1. Açık hava havuzu ✔01
-2. Oturma odası ✔02
+2. Oturma odası ✔02 ✔43 (gece: TV dolabı + iki kişilik kanepe + sehpa + tavan vantilatörü)
 3. Mutfak ✔03
 4. Ofis / iki masa yan yana ✔04 ✔41 (ofis mutfağı: tek mikrodalga, çöp kovası, fare deliği)
 5. Sinema salonu ✔08
@@ -123,7 +123,7 @@ her listeye 30+ yeni madde ekle.
 1. Havuza girme yasağı ✔01
 2. Wi-Fi şifresi ✔02
 3. Son dilim pizza ✔36 (8 dilim yeme yarışı + son dilimi yalayıp sahiplenme)
-4. TV kumandası
+4. TV kumandası ✔43 (kumandanın üstüne oturma — kanalı poposu değiştiriyor)
 5. Telefon şarj kablosu / tek priz ✔21 ✔33 (Part 2: arabada tek USB + izleyicinin gördüğü gizli 2. port)
 6. Sabah alarmı – biri uyumak istiyor ✔07
 7. Klima sıcaklığı ✔22
@@ -258,7 +258,7 @@ her listeye 30+ yeni madde ekle.
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
-- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33
+- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor)
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
@@ -266,7 +266,7 @@ her listeye 30+ yeni madde ekle.
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39
-- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37
+- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38

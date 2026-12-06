@@ -2207,6 +2207,60 @@ def s_scuffle():
     return norm(x) * 0.8
 
 
+
+def s_tv_static():
+    """TV channel-change static burst (short hiss + blip)."""
+    d = 0.32
+    t = T(d)
+    nz = filt(noise(d), 1500, 9000) * np.exp(-t * 9)
+    bl = np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 40) * 0.4
+    return norm(nz + bl) * 0.55
+
+
+def s_crowd_roar():
+    """stadium crowd 'GOAL' roar: swelling filtered noise + many cheering voices."""
+    d = 1.8
+    t = T(d)
+    sw = np.minimum(1, t / 0.15) * np.exp(-np.maximum(0, t - 0.6) * 1.6)
+    nz = filt(noise(d), 300, 2600) * sw
+    ch = np.zeros(len(t))
+    for k in range(30):
+        st = int(rng.uniform(0, 0.9) * SR)
+        dd = rng.uniform(0.25, 0.6)
+        f0 = rng.uniform(250, 600)
+        y = sweep(f0, f0 * rng.uniform(1.1, 1.5), dd, wave="saw") * env(int(SR * dd), 0.03, curve=1.2)
+        y = filt(y, 200, 2500)[: len(ch) - st]
+        ch[st:st + len(y)] += y * rng.uniform(0.2, 0.5)
+    return norm(nz * 0.8 + ch * 0.6) * 0.9
+
+
+def s_tv_blare():
+    """TV volume at MAX: loud distorted buzzing blare."""
+    d = 0.9
+    t = T(d)
+    y = np.tanh(6 * (np.sin(2 * np.pi * 180 * t) + 0.6 * np.sin(2 * np.pi * 361 * t) + 0.4 * np.sin(2 * np.pi * 543 * t)))
+    y = y * (0.7 + 0.3 * np.sin(2 * np.pi * 9 * t)) * env(len(t), 0.01, curve=0.6)
+    return norm(y + 0.3 * filt(noise(d), 800, 6000) * env(len(t), 0.01, curve=1)) * 0.8
+
+
+def s_sofa_spring():
+    """couch spring 'boing-creak' when someone bounces on a cushion."""
+    d = 0.45
+    t = T(d)
+    b = np.sin(2 * np.pi * (220 + 60 * np.sin(2 * np.pi * 14 * t)) * t) * np.exp(-t * 7)
+    cr = filt(noise(d), 600, 2400) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 34 * t))) * np.exp(-t * 10) * 0.5
+    th = np.sin(2 * np.pi * 70 * t) * np.exp(-t * 25)
+    return norm(b + cr + th) * 0.8
+
+
+def s_fan_spin():
+    """ceiling fan blades whooshing round (periodic whoosh)."""
+    d = 1.6
+    t = T(d)
+    nz = filt(noise(d), 200, 1400)
+    am = 0.35 + 0.65 * (0.5 + 0.5 * np.sin(2 * np.pi * 3.2 * t)) ** 2
+    return norm(nz * am * env(len(t), 0.1, curve=0.5)) * 0.6
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
