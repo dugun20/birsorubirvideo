@@ -2261,6 +2261,69 @@ def s_fan_spin():
     am = 0.35 + 0.65 * (0.5 + 0.5 * np.sin(2 * np.pi * 3.2 * t)) ** 2
     return norm(nz * am * env(len(t), 0.1, curve=0.5)) * 0.6
 
+def s_yawn():
+    """big sleepy yawn: breathy rising-falling 'haaa-ahh' (1.0 s)."""
+    d = 1.0
+    t = T(d)
+    f = 180 + 120 * np.sin(np.pi * t / d) ** 1.5
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    v = (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph)) * 0.35
+    br = filt(noise(d), 500, 3000) * 0.6
+    e = np.minimum(1, t / 0.25) * np.minimum(1, (d - t) / 0.35)
+    return norm((v + br) * e) * 0.5
+
+
+def s_brew():
+    """capsule coffee machine: pump buzz + gurgle + hiss (1.6 s)."""
+    d = 1.6
+    t = T(d)
+    pump = np.tanh(3 * np.sin(2 * np.pi * 100 * t)) * 0.25 * (0.7 + 0.3 * np.sin(2 * np.pi * 7 * t))
+    gur = np.zeros_like(t)
+    r = np.random.default_rng(11)
+    for k in range(26):
+        st = r.uniform(0.1, d - 0.15)
+        tt = t - st
+        m = (tt > 0) & (tt < 0.06)
+        gur[m] += np.sin(2 * np.pi * (300 + 900 * tt[m] / 0.06 + r.uniform(0, 300)) * tt[m]) * np.exp(-tt[m] * 50)
+    hiss = filt(noise(d), 2500, 9000) * 0.25 * np.minimum(1, t / 0.6)
+    e = np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.2)
+    return norm((pump + 0.6 * gur + hiss) * e) * 0.6
+
+
+def s_toaster_pop():
+    """toaster spring pop: metallic 'sproing' + clack (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    cl = filt(noise(0.03), 1500, 7000)
+    cl = np.concatenate([cl * np.linspace(1, 0, len(cl)), np.zeros(len(t) - len(cl))])
+    f = 520 + 260 * np.sin(2 * np.pi * 18 * t) * np.exp(-t * 6)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    sp = np.sin(ph) * np.exp(-t * 7) * 0.6 + 0.3 * np.sin(2.7 * ph) * np.exp(-t * 12)
+    return norm(cl * 1.2 + sp) * 0.75
+
+
+def s_vibrate():
+    """phone-on-vibrate style rattling buzz (1.0 s)."""
+    d = 1.0
+    t = T(d)
+    x = np.tanh(5 * np.sin(2 * np.pi * 150 * t)) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 23 * t)))
+    x += 0.4 * filt(noise(d), 1800, 6000) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 31 * t)))
+    e = np.minimum(1, t / 0.03) * np.minimum(1, (d - t) / 0.06)
+    return norm(filt(x, 80, 7000) * e) * 0.55
+
+
+def s_tick_tock():
+    """toaster timer ticking (0.9 s)."""
+    d = 0.9
+    t = T(d)
+    x = np.zeros_like(t)
+    for k in range(9):
+        st = int(k * 0.1 * SR)
+        n = int(0.015 * SR)
+        x[st:st + n] += np.sin(2 * np.pi * (2400 if k % 2 else 1900) * t[:n]) * np.exp(-t[:n] * 300)
+    return norm(x) * 0.5
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

@@ -12,7 +12,7 @@ her listeye 30+ yeni madde ekle.
 ## MEKÂN
 1. Açık hava havuzu ✔01
 2. Oturma odası ✔02 ✔43 (gece: TV dolabı + iki kişilik kanepe + sehpa + tavan vantilatörü)
-3. Mutfak ✔03
+3. Mutfak ✔03 ✔44 (sabah 7: kapsül kahve makinesi + ekmek kızartma makinesi + duş başlıklı musluk)
 4. Ofis / iki masa yan yana ✔04 ✔41 (ofis mutfağı: tek mikrodalga, çöp kovası, fare deliği)
 5. Sinema salonu ✔08
 6. Otobüs durağı (yağmur) ✔09
@@ -248,13 +248,14 @@ her listeye 30+ yeni madde ekle.
 126. Tek hamak – kim uyuyacak (1 şey, 2 kişi) ✔35
 127. Tek duşluk sıcak su – şofben göstergesi (1 şey, 2 kişi) ✔37
 128. Son kurabiyeyi terazide 'tam eşit' bölme – ağır tarafı ısırarak eşitleme (1 şey, 2 kişi) ✔42
+129. Son kahve kapsülü – uykulu sabah, kavga uyandırır (1 şey, 2 kişi) ✔44
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
-- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38
+- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır)
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
@@ -269,7 +270,7 @@ her listeye 30+ yeni madde ekle.
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare)
-- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38
+- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40
 
