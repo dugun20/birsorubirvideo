@@ -682,5 +682,30 @@
   "seed": 3,
   "first": 14.91,
   "gap": 0.18
+ },
+ {
+  "nn": 30,
+  "title": "Country Marble Race! Pick Your Country 🌍 #30",
+  "title_tpl": "Country Marble Race! Pick Your Country 🌍 #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "v",
+  "fmt": "country",
+  "parts": [
+   "windmill",
+   "sliders",
+   "spinners",
+   "plinko",
+   "funnel",
+   "bumpers",
+   "scatter",
+   "split"
+  ],
+  "winner": "INDIA",
+  "layout": 125304,
+  "seed": 8,
+  "first": 12.58,
+  "gap": 0.24
  }
 ]
