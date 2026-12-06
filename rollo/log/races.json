@@ -707,5 +707,26 @@
   "seed": 8,
   "first": 12.58,
   "gap": 0.24
+ },
+ {
+  "nn": 31,
+  "title": "Pick Your Color! WHO WINS? 🏆 Marble Race #31",
+  "title_tpl": "Pick Your Color! WHO WINS? 🏆 Marble Race #{nn}",
+  "theme": "beach",
+  "world": "beach",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "split",
+   "windmill",
+   "zigzag",
+   "funnel"
+  ],
+  "winner": "PINK",
+  "layout": 761086,
+  "seed": 13,
+  "first": 17.61,
+  "gap": 0.75
  }
 ]
