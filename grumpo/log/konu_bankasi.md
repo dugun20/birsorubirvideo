@@ -76,7 +76,7 @@ her listeye 30+ yeni madde ekle.
 64. Banyo ✔37 (kış sabahı, duş teknesi + klozet + şofben göstergesi)
 65. Yatak odası (ranza) ✔07
 66. Merdiven boşluğu
-67. Apartman koridoru / komşu kapısı
+67. Apartman koridoru / komşu kapısı ✔45 (banyo kapısı + 'dolu' lambası + su sebili)
 68. Balkon
 69. Çamaşır ipi olan avlu
 70. Çocuk parkı (salıncak, kaydırak)
@@ -151,7 +151,7 @@ her listeye 30+ yeni madde ekle.
 29. Tek battaniye – soğuk ✔34 (iglo gecesi, sökülen battaniye, penguen kazanır)
 30. Battaniye/yorgan çekişmesi
 31. Ranzada üst kat kavgası ✔38 (tek üst ranza; ranza yıkılıp iki yatağa döner)
-32. Banyo sırası
+32. Banyo sırası ✔45 (banyo dolu, ikisi de sıkışmış; yavaş kaplumbağa çıkar, Nibbo içeri dalar)
 33. Son tuvalet kâğıdı ✔19
 34. Buzdolabındaki etiketli yemek
 35. Mikrodalga sırası ✔41 (tek mikrodalga, iki donuk yemek; üst üste koyup birlikte ısıtma → fare yer)
@@ -251,7 +251,7 @@ her listeye 30+ yeni madde ekle.
 129. Son kahve kapsülü – uykulu sabah, kavga uyandırır (1 şey, 2 kişi) ✔44
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
-- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37
+- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
@@ -266,7 +266,7 @@ her listeye 30+ yeni madde ekle.
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
-- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39
+- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare)
