@@ -753,5 +753,28 @@
   "seed": 12,
   "first": 12.87,
   "gap": 0.25
+ },
+ {
+  "nn": 33,
+  "title": "Satisfying Marble Race – Who Wins? 🔴🟢🔵 #33",
+  "title_tpl": "Satisfying Marble Race – Who Wins? 🔴🟢🔵 #{nn}",
+  "theme": "jungle",
+  "world": "jungle",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "classic",
+  "parts": [
+   "plinko",
+   "zigzag",
+   "pads",
+   "scatter",
+   "sliders",
+   "bumpers"
+  ],
+  "winner": "ORANGE",
+  "layout": 911973,
+  "seed": 3,
+  "first": 13.84,
+  "gap": 0.08
  }
 ]
