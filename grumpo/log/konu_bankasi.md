@@ -90,7 +90,7 @@ her listeye 30+ yeni madde ekle.
 78. Bagaj bandı ✔30 (check-in tartısı + konveyör)
 79. Otel resepsiyonu / lobi
 80. Otel odası (minibar) ✔13
-81. Taksi
+81. Taksi ✔46 (karlı gece sokağı, sürgülü kapılı robotaksi, kar yığınları)
 82. Trafik sıkışıklığı
 83. Araba yıkama
 84. Bisiklet yolu
@@ -249,6 +249,7 @@ her listeye 30+ yeni madde ekle.
 127. Tek duşluk sıcak su – şofben göstergesi (1 şey, 2 kişi) ✔37
 128. Son kurabiyeyi terazide 'tam eşit' bölme – ağır tarafı ısırarak eşitleme (1 şey, 2 kişi) ✔42
 129. Son kahve kapsülü – uykulu sabah, kavga uyandırır (1 şey, 2 kişi) ✔44
+130. Son taksi – karlı gece, kavga ederken taksimetre işliyor (1 şey, 2 kişi) ✔46
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45
@@ -256,7 +257,7 @@ her listeye 30+ yeni madde ekle.
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır)
-- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8)
+- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor)
@@ -271,7 +272,7 @@ her listeye 30+ yeni madde ekle.
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44
-- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36
+- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)

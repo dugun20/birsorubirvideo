@@ -2324,6 +2324,38 @@ def s_tick_tock():
     return norm(x) * 0.5
 
 
+def s_snow_thump():
+    """landing in deep snow: soft low thump + crunchy granular hiss (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    x = np.sin(2 * np.pi * np.cumsum(110 * np.exp(-t * 5) + 45) / SR) * np.exp(-t * 14)
+    gr = filt(noise(d), 1200, 7000) * (rng.random(len(t)) > 0.82) * np.exp(-t * 7)
+    x += 0.7 * gr + 0.35 * filt(noise(d), 300, 1500) * np.exp(-t * 10)
+    return norm(x * np.minimum(1, t / 0.004)) * 0.6
+
+
+def s_snow_crunch():
+    """single crunchy footstep in snow (0.18 s)."""
+    d = 0.18
+    t = T(d)
+    x = filt(noise(d), 900, 6000) * (rng.random(len(t)) > 0.7) * np.exp(-t * 22)
+    x += 0.3 * filt(noise(d), 200, 800) * np.exp(-t * 30)
+    return norm(x) * 0.45
+
+
+def s_ka_ching():
+    """cash register: drawer clunk + bright double bell (0.8 s)."""
+    d = 0.8
+    t = T(d)
+    clunk = filt(noise(d), 200, 1500) * np.exp(-t * 40) * 0.8
+    b = np.zeros_like(t)
+    for st, f in ((0.06, 2637), (0.16, 3520)):
+        k = t >= st
+        tt = t[k] - st
+        b[k] += sum(a * np.sin(2 * np.pi * f * m * tt) * np.exp(-tt * dk) for m, a, dk in [(1, 1, 5), (2.01, 0.4, 8), (3.02, 0.2, 12)])
+    return norm(clunk + b) * 0.6
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
