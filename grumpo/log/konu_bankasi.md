@@ -80,7 +80,7 @@ her listeye 30+ yeni madde ekle.
 68. Balkon
 69. Çamaşır ipi olan avlu
 70. Çocuk parkı (salıncak, kaydırak)
-71. Piknik alanı
+71. Piknik alanı ✔48 (piknik masası + kareli örtü, masada yapboz)
 72. Kafe ✔21
 73. Fast-food sırası ✔27
 74. Sushi bandı ✔20
@@ -193,7 +193,7 @@ her listeye 30+ yeni madde ekle.
 71. Langırt
 72. Satranç – hile
 73. Video oyunu – kablo çekme
-74. Yapboz son parça
+74. Yapboz son parça ✔48 (kim koyacak – her turda daha büyük sarsıntı; parça kendiliğinden düşer)
 75. Domino dizisi
 76. Kart kulesi
 77. Sihirbaz numarası ters gidiyor
@@ -264,12 +264,12 @@ her listeye 30+ yeni madde ekle.
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
-- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır)
+- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46
