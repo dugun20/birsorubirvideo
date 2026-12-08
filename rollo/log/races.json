@@ -801,5 +801,29 @@
   "seed": 6,
   "first": 16.84,
   "gap": 0.22
+ },
+ {
+  "nn": 35,
+  "title": "Pick a Marble Before the Race Starts! 🏁 #35",
+  "title_tpl": "Pick a Marble Before the Race Starts! 🏁 #{nn}",
+  "theme": "candy",
+  "world": "candy",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "classic",
+  "parts": [
+   "split",
+   "plinko",
+   "spinners",
+   "windmill",
+   "funnel",
+   "bumpers",
+   "zigzag"
+  ],
+  "winner": "PURPLE",
+  "layout": 218791,
+  "seed": 1,
+  "first": 18.65,
+  "gap": 0.36
  }
 ]
