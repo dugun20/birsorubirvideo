@@ -37,7 +37,7 @@ her listeye 30+ yeni madde ekle.
 25. Dondurma arabası
 26. Kuaför
 27. Diş hekimi koltuğu
-28. Tren kompartımanı
+28. Tren kompartımanı ✔47 (vagon içi ön görünüm: iki kırmızı koltuk, sol duvarda büyük pencere + stor perde, karşıda bavul rafı)
 29. Metro vagonu ✔29
 30. Benzin istasyonu
 31. Bowling salonu ✔28
@@ -164,7 +164,7 @@ her listeye 30+ yeni madde ekle.
 42. Benzin bitti
 43. Tatile bavul sığmıyor ✔30 (bavul fazla kilo – kıyafetleri üst üste giyme)
 44. Uçakta kolçak savaşı ✔14
-45. Uçakta cam kenarı
+45. Uçakta cam kenarı ✔47 (trende tek cam kenarı koltuk, 8 saatlik yolculuk)
 46. Kayıp bavul
 47. Otel minibarı fiyatı
 48. Kahvaltı büfesinde son kruvasan ✔39 (maşa savaşı, her turda büyüyen maşa)
@@ -263,7 +263,7 @@ her listeye 30+ yeni madde ekle.
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor)
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
-- L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26
+- L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
@@ -273,7 +273,7 @@ her listeye 30+ yeni madde ekle.
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46
-- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40
+- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
 - 31 Ekim Cadılar Bayramı (kostüm, balkabağı, şeker)

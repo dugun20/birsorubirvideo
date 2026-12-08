@@ -2356,6 +2356,31 @@ def s_ka_ching():
     return norm(clunk + b) * 0.6
 
 
+def s_blind_snap():
+    """roller blind let go: fast ratchet rattle spinning up + a hard top 'clack' (0.55 s)."""
+    d = 0.55
+    t = T(d)
+    rate = 30 + 90 * (t / d)
+    ph = np.cumsum(rate) / SR
+    ticks = (np.sin(2 * np.pi * ph) > 0.92).astype(float)
+    x = filt(noise(d), 1500, 7000) * ticks * 0.8
+    x += 0.25 * filt(noise(d), 300, 1500) * (t / d)
+    k = t >= 0.42
+    tt = t[k] - 0.42
+    x[k] += filt(noise(d)[: k.sum()], 400, 4000) * np.exp(-tt * 60) * 2.2
+    return norm(x) * 0.7
+
+
+def s_blind_pull():
+    """blind pulled quickly (fabric zip + ratchet, 0.25 s)."""
+    d = 0.25
+    t = T(d)
+    ph = np.cumsum(40 + 0 * t) / SR
+    ticks = (np.sin(2 * np.pi * ph) > 0.85).astype(float)
+    x = filt(noise(d), 1200, 6000) * (0.35 + ticks) * env(len(t), 0.01, curve=2.0)
+    return norm(x) * 0.5
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
