@@ -849,5 +849,30 @@
   "seed": 5,
   "first": 18.19,
   "gap": 0.27
+ },
+ {
+  "nn": 37,
+  "title": "Country Marble Race! Pick Your Country 🌍 #37",
+  "title_tpl": "Country Marble Race! Pick Your Country 🌍 #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "v",
+  "fmt": "country",
+  "parts": [
+   "windmill",
+   "plinko",
+   "spinners",
+   "funnel",
+   "split",
+   "bumpers",
+   "scatter",
+   "sliders"
+  ],
+  "winner": "USA",
+  "layout": 675652,
+  "seed": 6,
+  "first": 13.77,
+  "gap": 0.15
  }
 ]
