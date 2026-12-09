@@ -2381,6 +2381,47 @@ def s_blind_pull():
     return norm(x) * 0.5
 
 
+def s_bark():
+    """small happy dog 'arf!' (0.22 s, wordless)."""
+    d = 0.22
+    t = T(d)
+    f = 520 + 380 * np.sin(np.pi * np.minimum(1, t / 0.12)) - 300 * t / d
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.tanh(3 * (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.3 * np.sin(3 * ph)))
+    x = filt(x, 300, 4500) + 0.25 * filt(noise(d), 1000, 5000)
+    return norm(x * env(len(t), 0.004, curve=1.6)) * 0.75
+
+
+def s_sniff():
+    """three quick dog sniffs (0.45 s)."""
+    d = 0.45
+    o = np.zeros(int(SR * d))
+    for k in range(3):
+        n = filt(noise(0.09), 1800, 7000) * env(int(SR * 0.09), 0.01, curve=2.2)
+        st = int(k * 0.14 * SR)
+        o[st:st + len(n)] += n * (0.8 + 0.2 * k)
+    return norm(o) * 0.5
+
+
+def s_fall_whistle():
+    """long falling-bomb whistle, high to low (1.6 s)."""
+    d = 1.6
+    t = T(d)
+    f = 2200 * (700 / 2200) ** (t / d)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.06 * filt(noise(d), 1500, 6000)
+    e = np.minimum(1, t / 0.3) * (1 - 0.3 * t / d)
+    return norm(x * e) * 0.45
+
+
+def s_cone_snap():
+    """crisp waffle-cone snap: dry crack + crumbly tail (0.3 s)."""
+    d = 0.3
+    t = T(d)
+    crack = filt(noise(d), 1500, 8000) * np.exp(-t * 60)
+    crumbs = filt(noise(d), 2500, 9000) * np.exp(-t * 14) * (np.random.default_rng(7).random(len(t)) > 0.93)
+    return norm(crack + 0.8 * crumbs) * 0.8
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
