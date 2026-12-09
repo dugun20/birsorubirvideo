@@ -79,7 +79,7 @@ her listeye 30+ yeni madde ekle.
 67. Apartman koridoru / komşu kapısı ✔45 (banyo kapısı + 'dolu' lambası + su sebili)
 68. Balkon
 69. Çamaşır ipi olan avlu
-70. Çocuk parkı (salıncak, kaydırak)
+70. Çocuk parkı (salıncak, kaydırak) ✔49 (A-çerçeve salıncak yan görünüm, kum havuzu, kırık 2. salıncak, çöp kovası)
 71. Piknik alanı ✔48 (piknik masası + kareli örtü, masada yapboz)
 72. Kafe ✔21
 73. Fast-food sırası ✔27
@@ -250,6 +250,7 @@ her listeye 30+ yeni madde ekle.
 128. Son kurabiyeyi terazide 'tam eşit' bölme – ağır tarafı ısırarak eşitleme (1 şey, 2 kişi) ✔42
 129. Son kahve kapsülü – uykulu sabah, kavga uyandırır (1 şey, 2 kişi) ✔44
 130. Son taksi – karlı gece, kavga ederken taksimetre işliyor (1 şey, 2 kişi) ✔46
+131. Tek çalışan salıncak – biri inmiyor, öteki 'iterek' indirmeye çalışıyor (1 şey, 2 kişi) ✔49
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45
@@ -264,11 +265,12 @@ her listeye 30+ yeni madde ekle.
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
+- N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma)
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45
-- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43
+- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44
