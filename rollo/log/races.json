@@ -825,5 +825,29 @@
   "seed": 1,
   "first": 18.65,
   "gap": 0.36
+ },
+ {
+  "nn": 36,
+  "title": "Can Your Color Win? Marble Race #36 🏆",
+  "title_tpl": "Can Your Color Win? Marble Race #{nn} 🏆",
+  "theme": "jungle",
+  "world": "jungle",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "sliders",
+   "zigzag",
+   "windmill",
+   "split",
+   "bumpers",
+   "plinko",
+   "spinners"
+  ],
+  "winner": "PINK",
+  "layout": 730435,
+  "seed": 5,
+  "first": 18.19,
+  "gap": 0.27
  }
 ]
