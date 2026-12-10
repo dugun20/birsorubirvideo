@@ -20,7 +20,7 @@ her listeye 30+ yeni madde ekle.
 8. Hastane-doktor bekleme salonu
 9. Uçak koltukları ✔14
 10. Düğün salonu
-11. Karlı tepe ✔16
+11. Karlı tepe ✔16 ✔51 (kızak tepesi: kornişli kar rafı + dik yokuş + rampa + dipte toz kar yığını)
 12. Plaj ✔12
 13. Süpermarket reyonu ✔19
 14. Spor salonu ✔23
@@ -252,9 +252,10 @@ her listeye 30+ yeni madde ekle.
 130. Son taksi – karlı gece, kavga ederken taksimetre işliyor (1 şey, 2 kişi) ✔46
 131. Tek çalışan salıncak – biri inmiyor, öteki 'iterek' indirmeye çalışıyor (1 şey, 2 kişi) ✔49
 132. Son dondurma külahı – tek top her kavgada daha yükseğe fırlar (1 şey, 2 kişi) ✔50
+133. Tek kızak – Grumpo çok ağır, kızak altında kımıldamıyor ve her denemede daha derine gömülüyor (1 şey, 2 kişi) ✔51
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
-- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45
+- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
@@ -274,7 +275,7 @@ her listeye 30+ yeni madde ekle.
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek)
-- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44
+- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47
 

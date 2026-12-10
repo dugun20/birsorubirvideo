@@ -2422,6 +2422,27 @@ def s_cone_snap():
     return norm(crack + 0.8 * crumbs) * 0.8
 
 
+def s_sled_run():
+    """sled racing downhill on packed snow: rising granular hiss + low rumble + runner scrape (3.4 s)."""
+    d = 3.4
+    t = T(d)
+    sw = np.minimum(1, t / 1.2) * (1 - 0.15 * t / d)
+    hiss = filt(noise(d), 1800, 7500) * (0.35 + 0.65 * sw)
+    rum = filt(noise(d), 40, 220) * sw * (0.8 + 0.2 * np.sin(2 * np.pi * 7 * t))
+    gr = filt(noise(d), 900, 3000) * (rng.random(len(t)) > 0.9) * sw
+    return norm(0.6 * hiss + 0.9 * rum + 0.5 * gr) * 0.7
+
+
+def s_slab_crack():
+    """thick snow shelf breaking off: deep crunching crack + creak + heavy slump (1.0 s)."""
+    d = 1.0
+    t = T(d)
+    crack = filt(noise(d), 600, 5000) * np.exp(-t * 18)
+    crunch = filt(noise(d), 1200, 6000) * (rng.random(len(t)) > 0.75) * np.exp(-t * 4)
+    boom = np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 3) + 35) / SR) * np.exp(-t * 3.5)
+    return norm(0.8 * crack + 0.6 * crunch + 1.0 * boom) * 0.8
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
