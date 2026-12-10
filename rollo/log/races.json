@@ -874,5 +874,30 @@
   "seed": 6,
   "first": 13.77,
   "gap": 0.15
+ },
+ {
+  "nn": 38,
+  "title": "Country Ball Race – Who Wins? 🌍 #38",
+  "title_tpl": "Country Ball Race – Who Wins? 🌍 #{nn}",
+  "theme": "winter",
+  "world": "winter",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "country",
+  "parts": [
+   "pads",
+   "split",
+   "plinko",
+   "scatter",
+   "funnel",
+   "windmill",
+   "sliders",
+   "bumpers"
+  ],
+  "winner": "TURKEY",
+  "layout": 275193,
+  "seed": 8,
+  "first": 14.0,
+  "gap": 0.05
  }
 ]
