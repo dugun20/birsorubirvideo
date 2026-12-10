@@ -85,7 +85,7 @@ her listeye 30+ yeni madde ekle.
 73. Fast-food sırası ✔27
 74. Sushi bandı ✔20
 75. Pizza fırını ✔36 (pizzacı: konveyörlü fırın + oluk + masa)
-76. Pazar yeri
+76. Pazar yeri ✔52 (Noel ağacı pazarı: gece, ampul dizisi, tükendi panosu, boş ayaklıklar, kar yığını)
 77. Havalimanı güvenlik kontrolü
 78. Bagaj bandı ✔30 (check-in tartısı + konveyör)
 79. Otel resepsiyonu / lobi
@@ -253,6 +253,7 @@ her listeye 30+ yeni madde ekle.
 131. Tek çalışan salıncak – biri inmiyor, öteki 'iterek' indirmeye çalışıyor (1 şey, 2 kişi) ✔49
 132. Son dondurma külahı – tek top her kavgada daha yükseğe fırlar (1 şey, 2 kişi) ✔50
 133. Tek kızak – Grumpo çok ağır, kızak altında kımıldamıyor ve her denemede daha derine gömülüyor (1 şey, 2 kişi) ✔51
+134. Son Noel ağacı – kavga ettikçe ağaç dal döker, kaybeden dallardan yenisini kurar (1 şey, 2 kişi) ✔52
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51
@@ -260,7 +261,7 @@ her listeye 30+ yeni madde ekle.
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü)
-- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre)
+- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor)
@@ -271,7 +272,7 @@ her listeye 30+ yeni madde ekle.
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
-- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45
+- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek)

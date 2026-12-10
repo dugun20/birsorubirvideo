@@ -2443,6 +2443,32 @@ def s_slab_crack():
     return norm(0.8 * crack + 0.6 * crunch + 1.0 * boom) * 0.8
 
 
+def s_jingle():
+    """string of lights / bells landing: bright tinkly bell shake, no melody (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    x = np.zeros(len(t))
+    r = np.random.default_rng(11)
+    for k in range(16):
+        st = r.uniform(0, 0.42)
+        f = r.choice([2637, 3136, 3520, 3951, 4699])
+        e = np.clip((t - st) / 0.002, 0, 1) * np.exp(-np.clip(t - st, 0, None) * 14)
+        x += np.sin(2 * np.pi * f * t) * e * (0.6 + 0.4 * r.random())
+        x += 0.5 * np.sin(2 * np.pi * f * 1.51 * t) * e
+    x += 0.2 * filt(noise(d), 5000, 12000) * env(len(t), 0.01, curve=4)
+    return norm(x) * 0.55
+
+
+def s_needles():
+    """fir branch ripping off: crackly snap + needle shower hiss (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    snap = filt(noise(d), 1200, 7000) * np.exp(-t * 40)
+    hiss = filt(noise(d), 3500, 11000) * np.exp(-t * 7) * (0.5 + 0.5 * (np.random.default_rng(4).random(len(t)) > 0.6))
+    knock = np.sin(2 * np.pi * np.cumsum(180 * np.exp(-t * 8) + 60) / SR) * np.exp(-t * 18)
+    return norm(0.9 * snap + 0.6 * hiss + 0.5 * knock) * 0.8
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
