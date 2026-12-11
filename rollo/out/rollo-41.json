@@ -1,0 +1,42 @@
+{
+ "nn": 41,
+ "file": "rollo/out/rollo-41.mp4",
+ "title": "Pick Your Color! WHO WINS? 🏆 Marble Race #41",
+ "title_tpl": "Pick Your Color! WHO WINS? 🏆 Marble Race #{nn}",
+ "description": "Pick your color before the race starts! 🏁\n8 marbles, 1 winner. Which one did you choose? 👇\nComment your color and subscribe for new races every day! 🏆\n\n#marblerace #whowins #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, color race, pick your color",
+ "comment": "Which color did you pick? 👇",
+ "theme": "beach",
+ "world": "beach",
+ "palette": null,
+ "start": "shelf",
+ "fmt": "classic",
+ "parts": [
+  "scatter",
+  "zigzag",
+  "pads",
+  "windmill",
+  "bumpers",
+  "split",
+  "spinners"
+ ],
+ "names": [
+  "PINK",
+  "PURPLE",
+  "RED",
+  "GREEN",
+  "CYAN",
+  "YELLOW",
+  "ORANGE",
+  "BLUE"
+ ],
+ "winner": "RED",
+ "layout": 179167,
+ "seed": 7,
+ "first": 18.4,
+ "gap": 0.02,
+ "changes": 7,
+ "dur": 22.9,
+ "mb": 9.8,
+ "summary": "classic race, world beach, start shelf, parts scatter+zigzag+pads+windmill+bumpers+split+spinners; RED wins by 0.02s"
+}
