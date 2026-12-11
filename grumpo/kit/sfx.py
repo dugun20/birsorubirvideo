@@ -2469,6 +2469,38 @@ def s_needles():
     return norm(0.9 * snap + 0.6 * hiss + 0.5 * knock) * 0.8
 
 
+def s_paper_slide():
+    """a paper slip shoved across a tablecloth: short soft 'shff' (0.22 s)."""
+    d = 0.22
+    t = T(d)
+    x = filt(noise(d), 1800, 7000) * np.sin(np.pi * t / d) ** 0.8
+    x += 0.4 * filt(noise(d), 300, 1200) * np.sin(np.pi * t / d)
+    return norm(x) * 0.5
+
+
+def s_paper_fold():
+    """quick paper folding: three crisp creases (0.4 s)."""
+    out = []
+    for k in range(3):
+        d = 0.07
+        x = filt(noise(d), 2500, 9000) * env(int(d * SR), 0.002, curve=3)
+        out += [x, np.zeros(int(0.06 * SR))]
+    return norm(cat(*out)) * 0.5
+
+
+def s_fwoosh():
+    """paper catching fire: rising airy whoosh + crackle (0.8 s)."""
+    d = 0.8
+    t = T(d)
+    x = filt(noise(d), 200, 2500) * (np.minimum(1, t / 0.08)) * np.exp(-t * 2.5)
+    r = np.random.default_rng(21)
+    for _ in range(14):
+        st = int(r.uniform(0.05, d - 0.03) * SR)
+        tt = T(r.uniform(0.004, 0.015))
+        x[st:st + len(tt)] += r.uniform(0.3, 0.8) * filt(rng.standard_normal(len(tt)), 2000, 8000) * np.exp(-tt * 300)
+    return norm(x) * 0.7
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

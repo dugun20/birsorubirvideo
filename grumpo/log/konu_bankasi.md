@@ -32,7 +32,7 @@ her listeye 30+ yeni madde ekle.
 20. Lunapark
 21. Hayvanat bahçesi
 22. Müze (lazer güvenlik)
-23. Restoran / garson masası
+23. Restoran / garson masası ✔54 (gece; yuvarlak masa + beyaz örtü + mum, EXIT kapısı, sallanan mutfak kapısı)
 24. Fırın-pastane ✔42 (kapanış sonrası tezgâh: pirinç terazi, boş vitrin, sepetler)
 25. Dondurma arabası ✔50 (park yolu, çizgili şemsiyeli el arabası, araba altında uyuyan köpek)
 26. Kuaför
@@ -255,6 +255,7 @@ her listeye 30+ yeni madde ekle.
 133. Tek kızak – Grumpo çok ağır, kızak altında kımıldamıyor ve her denemede daha derine gömülüyor (1 şey, 2 kişi) ✔51
 134. Son Noel ağacı – kavga ettikçe ağaç dal döker, kaybeden dallardan yenisini kurar (1 şey, 2 kişi) ✔52
 135. Son jeton – tek pençe makinesi; oynayanı öteki sabote eder, sonra roller değişir (1 şey, 2 kişi) ✔53
+136. Hesabı kim ödeyecek – tek fiş, ikisi de istemiyor; fiş hep geri geliyor (ters 1 şey, 2 kişi) ✔54
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51
@@ -270,12 +271,13 @@ her listeye 30+ yeni madde ekle.
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
 - N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma)
+- O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır)
