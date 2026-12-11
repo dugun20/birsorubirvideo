@@ -66,7 +66,7 @@ her listeye 30+ yeni madde ekle.
 54. Sihirbaz sahnesi
 55. Konser sahnesi
 56. Karaoke barı
-57. Oyun salonu (arcade)
+57. Oyun salonu (arcade) ✔53 (gece arcade, pembe pençe makinesi: cam kabin, peluş yığını, ödül deliği, ödül kapağı)
 58. Bilgisayar başı / oyun turnuvası
 59. Laboratuvar
 60. Fabrika bandı
@@ -254,11 +254,12 @@ her listeye 30+ yeni madde ekle.
 132. Son dondurma külahı – tek top her kavgada daha yükseğe fırlar (1 şey, 2 kişi) ✔50
 133. Tek kızak – Grumpo çok ağır, kızak altında kımıldamıyor ve her denemede daha derine gömülüyor (1 şey, 2 kişi) ✔51
 134. Son Noel ağacı – kavga ettikçe ağaç dal döker, kaybeden dallardan yenisini kurar (1 şey, 2 kişi) ✔52
+135. Son jeton – tek pençe makinesi; oynayanı öteki sabote eder, sonra roller değişir (1 şey, 2 kişi) ✔53
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
-- C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32
+- C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü)
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar)
@@ -277,7 +278,7 @@ her listeye 30+ yeni madde ekle.
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51
-- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46
+- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır)
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
