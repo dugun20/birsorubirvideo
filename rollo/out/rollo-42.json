@@ -1,0 +1,41 @@
+{
+ "nn": 42,
+ "file": "rollo/out/rollo-42.mp4",
+ "title": "Which Country Wins? 🌍 Marble Race #42",
+ "title_tpl": "Which Country Wins? 🌍 Marble Race #{nn}",
+ "description": "Pick your country before the race starts! 🌍\n8 countries, 1 winner. Which one did you choose? 👇\nComment your country and subscribe for new races every day! 🏆\n\n#marblerace #countryballs #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, country race, country marble race, countryballs, italy, spain, india, nigeria",
+ "comment": "Which country did you pick? 🌍👇",
+ "theme": "football",
+ "world": "football",
+ "palette": null,
+ "start": "v",
+ "fmt": "country",
+ "parts": [
+  "split",
+  "zigzag",
+  "scatter",
+  "pads",
+  "plinko",
+  "spinners"
+ ],
+ "names": [
+  "ITALY",
+  "SPAIN",
+  "INDIA",
+  "NIGERIA",
+  "GERMANY",
+  "ARGENTINA",
+  "USA",
+  "UKRAINE"
+ ],
+ "winner": "ITALY",
+ "layout": 249835,
+ "seed": 4,
+ "first": 18.31,
+ "gap": 0.25,
+ "changes": 17,
+ "dur": 22.8,
+ "mb": 11.4,
+ "summary": "country race, world football, start v, parts split+zigzag+scatter+pads+plinko+spinners; ITALY wins by 0.25s"
+}

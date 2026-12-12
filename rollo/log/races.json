@@ -972,5 +972,28 @@
   "seed": 7,
   "first": 18.4,
   "gap": 0.02
+ },
+ {
+  "nn": 42,
+  "title": "Which Country Wins? 🌍 Marble Race #42",
+  "title_tpl": "Which Country Wins? 🌍 Marble Race #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "v",
+  "fmt": "country",
+  "parts": [
+   "split",
+   "zigzag",
+   "scatter",
+   "pads",
+   "plinko",
+   "spinners"
+  ],
+  "winner": "ITALY",
+  "layout": 249835,
+  "seed": 4,
+  "first": 18.31,
+  "gap": 0.25
  }
 ]
