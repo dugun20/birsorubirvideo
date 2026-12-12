@@ -118,6 +118,7 @@ her listeye 30+ yeni madde ekle.
 106. Otel kahvaltı büfesi (büfe masası, ısıtma lambası, hasır ekmek sepeti, boş ısıtma kapları) ✔39
 
 107. Pastane tezgâhı + iki kefeli pirinç terazi (kapanış sonrası, boş camlı vitrin, kara tahtada 'tükendi' ikonları, sarkan lamba) ✔42
+108. Kayak evi / kütük kulübe içi (tipili kapı, tek kırmızı berjer + halı, taş şömine = aslında TV, prize giden kablo) ✔55
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
@@ -256,6 +257,7 @@ her listeye 30+ yeni madde ekle.
 134. Son Noel ağacı – kavga ettikçe ağaç dal döker, kaybeden dallardan yenisini kurar (1 şey, 2 kişi) ✔52
 135. Son jeton – tek pençe makinesi; oynayanı öteki sabote eder, sonra roller değişir (1 şey, 2 kişi) ✔53
 136. Hesabı kim ödeyecek – tek fiş, ikisi de istemiyor; fiş hep geri geliyor (ters 1 şey, 2 kişi) ✔54
+137. Şömine önündeki tek sıcak koltuk – kayaktan donmuş dönüş; şömine aslında TV'de şömine videosu (1 şey, 2 kişi) ✔55
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51
@@ -266,7 +268,7 @@ her listeye 30+ yeni madde ekle.
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
-- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor)
+- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür)
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
@@ -281,7 +283,7 @@ her listeye 30+ yeni madde ekle.
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır)
-- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47
+- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş)
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
 - 31 Ekim Cadılar Bayramı (kostüm, balkabağı, şeker)
