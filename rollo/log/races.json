@@ -995,5 +995,29 @@
   "seed": 4,
   "first": 18.31,
   "gap": 0.25
+ },
+ {
+  "nn": 43,
+  "title": "Which Color Wins This Marble Race? 🏁 #43",
+  "title_tpl": "Which Color Wins This Marble Race? 🏁 #{nn}",
+  "theme": "jungle",
+  "world": "jungle",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "sliders",
+   "pads",
+   "zigzag",
+   "split",
+   "spinners",
+   "windmill",
+   "scatter"
+  ],
+  "winner": "PURPLE",
+  "layout": 419347,
+  "seed": 9,
+  "first": 17.97,
+  "gap": 0.87
  }
 ]

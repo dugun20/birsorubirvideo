@@ -1,0 +1,42 @@
+{
+ "nn": 43,
+ "file": "rollo/out/rollo-43.mp4",
+ "title": "Which Color Wins This Marble Race? 🏁 #43",
+ "title_tpl": "Which Color Wins This Marble Race? 🏁 #{nn}",
+ "description": "Pick your color before the race starts! 🏁\n8 marbles, 1 winner. Which one did you choose? 👇\nComment your color and subscribe for new races every day! 🏆\n\n#marblerace #whowins #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, color race, pick your color",
+ "comment": "Which color did you pick? 👇",
+ "theme": "jungle",
+ "world": "jungle",
+ "palette": null,
+ "start": "v",
+ "fmt": "classic",
+ "parts": [
+  "sliders",
+  "pads",
+  "zigzag",
+  "split",
+  "spinners",
+  "windmill",
+  "scatter"
+ ],
+ "names": [
+  "PINK",
+  "PURPLE",
+  "RED",
+  "GREEN",
+  "CYAN",
+  "YELLOW",
+  "ORANGE",
+  "BLUE"
+ ],
+ "winner": "PURPLE",
+ "layout": 419347,
+ "seed": 9,
+ "first": 17.97,
+ "gap": 0.87,
+ "changes": 9,
+ "dur": 22.5,
+ "mb": 7.0,
+ "summary": "classic race, world jungle, start v, parts sliders+pads+zigzag+split+spinners+windmill+scatter; PURPLE wins by 0.87s"
+}
