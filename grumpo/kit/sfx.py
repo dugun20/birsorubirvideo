@@ -2501,6 +2501,62 @@ def s_fwoosh():
     return norm(x) * 0.7
 
 
+
+def s_squirt():
+    """squeeze bottle: wet sputtery 'splort' (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    am = 0.55 + 0.45 * np.abs(np.sin(2 * np.pi * 23 * t))
+    x = filt(noise(d), 150, 1600) * am + 0.35 * sweep(320, 140, d, wave="tri")
+    r = np.random.default_rng(31)
+    for _ in range(7):
+        st = int(r.uniform(0.02, d - 0.05) * SR)
+        tt = T(0.03)
+        x[st:st + len(tt)] += r.uniform(0.6, 1.2) * np.sin(2 * np.pi * r.uniform(90, 160) * tt) * np.exp(-tt * 120)
+    return norm(x * env(len(t), 0.01, curve=1.2)) * 0.7
+
+
+def s_crinkle():
+    """chip bags crinkling / tumbling (0.9 s)."""
+    d = 0.9
+    x = np.zeros(int(SR * d))
+    r = np.random.default_rng(41)
+    for _ in range(60):
+        st = int(r.uniform(0, d - 0.03) * SR)
+        tt = T(r.uniform(0.006, 0.025))
+        x[st:st + len(tt)] += r.uniform(0.3, 1.0) * filt(rng.standard_normal(len(tt)), 2500, 11000) * np.exp(-tt * 180)
+    for k in range(4):
+        st = int((0.05 + k * 0.2) * SR)
+        tt = T(0.08)
+        x[st:st + len(tt)] += 0.5 * filt(rng.standard_normal(len(tt)), 120, 700) * np.exp(-tt * 40)
+    return norm(x * env(len(x), 0.005, curve=0.8)) * 0.65
+
+
+def s_roller():
+    """roller grill motor whine, steady (1.0 s, loop by repeating events; pitch = speed)."""
+    d = 1.0
+    t = T(d)
+    x = 0.5 * np.sin(2 * np.pi * 180 * t) + 0.3 * np.sin(2 * np.pi * 360 * t + 0.4) + 0.25 * filt(noise(d), 600, 3000)
+    x *= 0.8 + 0.2 * np.sin(2 * np.pi * 14 * t)
+    x *= np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.08)
+    return norm(x) * 0.35
+
+
+def s_blow():
+    """blowing on burnt fingers: 'fffoo' breath (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    x = filt(noise(d), 500, 4500) * np.sin(np.pi * t / d) ** 1.5
+    return norm(x) * 0.5
+
+
+def s_launch():
+    """rocket-ish launch: rising whistle + airy whoosh (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    x = 0.5 * sweep(300, 2400, d, wave="sine") + 0.6 * filt(noise(d), 400, 5000) * np.exp(-t * 2)
+    return norm(x * env(len(t), 0.01, curve=1.3)) * 0.75
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

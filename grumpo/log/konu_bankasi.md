@@ -39,7 +39,7 @@ her listeye 30+ yeni madde ekle.
 27. Diş hekimi koltuğu
 28. Tren kompartımanı ✔47 (vagon içi ön görünüm: iki kırmızı koltuk, sol duvarda büyük pencere + stor perde, karşıda bavul rafı)
 29. Metro vagonu ✔29
-30. Benzin istasyonu
+30. Benzin istasyonu ✔56 (gece market içi: sosis ızgarası + hız düğmesi, cips rafı, slush makinesi)
 31. Bowling salonu ✔28
 32. Golf sahası ✔31
 33. Futbol sahası / penaltı
@@ -258,13 +258,14 @@ her listeye 30+ yeni madde ekle.
 135. Son jeton – tek pençe makinesi; oynayanı öteki sabote eder, sonra roller değişir (1 şey, 2 kişi) ✔53
 136. Hesabı kim ödeyecek – tek fiş, ikisi de istemiyor; fiş hep geri geliyor (ters 1 şey, 2 kişi) ✔54
 137. Şömine önündeki tek sıcak koltuk – kayaktan donmuş dönüş; şömine aslında TV'de şömine videosu (1 şey, 2 kişi) ✔55
+138. Izgarada dönen son sosis – her uzanışta öteki silindir hızını artırır (1 şey, 2 kişi) ✔56
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
-- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü)
+- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi)
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
@@ -278,7 +279,7 @@ her listeye 30+ yeni madde ekle.
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52
-- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49
+- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51
