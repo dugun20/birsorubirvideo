@@ -119,6 +119,7 @@ her listeye 30+ yeni madde ekle.
 
 107. Pastane tezgâhı + iki kefeli pirinç terazi (kapanış sonrası, boş camlı vitrin, kara tahtada 'tükendi' ikonları, sarkan lamba) ✔42
 108. Kayak evi / kütük kulübe içi (tipili kapı, tek kırmızı berjer + halı, taş şömine = aslında TV, prize giden kablo) ✔55
+109. İkiz ev verandası (iki komşu ön kapı yan yana, ortada pencere pervazı, paspaslar, kapı zilleri, posta yarığı) ✔57
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
@@ -145,7 +146,7 @@ her listeye 30+ yeni madde ekle.
 22. Kayıp anahtar ✔11
 23. Kilitli kapı / anahtar içeride
 24. Komşunun gürültüsü
-25. Kargo kutusu kimin
+25. Kargo kutusu kimin ✔57 (iki komşu kapının ortasına bırakılan tek paket; etikette pati → kedinin)
 26. Dondurma eriyor
 27. Kahve sırası
 28. Tek şemsiye – yağmur ✔09
@@ -275,13 +276,13 @@ her listeye 30+ yeni madde ekle.
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
 - N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma)
 - O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
-- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES)
+- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54
-- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek)
+- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır)
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş)

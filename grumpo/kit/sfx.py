@@ -2557,7 +2557,48 @@ def s_launch():
     x = 0.5 * sweep(300, 2400, d, wave="sine") + 0.6 * filt(noise(d), 400, 5000) * np.exp(-t * 2)
     return norm(x * env(len(t), 0.01, curve=1.3)) * 0.75
 
+
+
+def s_doorbell():
+    """classic two-tone 'ding-dong' doorbell chime (1.1 s)."""
+    d = 1.1
+    t = T(d)
+    x = np.zeros(len(t))
+    for st, f in ((0.0, 659.3), (0.42, 523.3)):
+        e = np.clip((t - st) / 0.003, 0, 1) * np.exp(-np.clip(t - st, 0, None) * 3.2)
+        x += (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 2.01 * t) + 0.15 * np.sin(2 * np.pi * f * 3.0 * t)) * e
+    return norm(x * np.minimum(1, (d - t) / 0.15)) * 0.6
+
+
+def s_meow():
+    """short cartoon cat 'mrrow' (0.5 s): pitch rise-fall with nasal formant."""
+    d = 0.5
+    t = T(d)
+    f = 520 + 380 * np.sin(np.pi * np.clip(t / d, 0, 1)) ** 1.5
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.3 * np.sin(3 * ph)
+    x = filt(x, 300, 3200) * env(len(t), 0.04, curve=1.2)
+    return norm(x) * 0.6
+
+
+def s_peanuts():
+    """styrofoam packing peanuts raining: dry squeaky rustle (1.0 s)."""
+    d = 1.0
+    t = T(d)
+    x = np.zeros(len(t))
+    r = np.random.default_rng(23)
+    for k in range(70):
+        st = r.uniform(0, 0.85)
+        n = int(r.uniform(0.01, 0.03) * SR)
+        i = int(st * SR)
+        tt = np.arange(n) / SR
+        g = np.sin(2 * np.pi * r.uniform(1800, 4200) * tt) * np.exp(-tt * 160) * r.uniform(0.3, 1.0)
+        x[i:i + n] += g[: len(x) - i]
+    x += 0.35 * filt(noise(d), 2500, 9000) * env(len(t), 0.02, curve=2)
+    return norm(x) * 0.55
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
+
 
 
 def repitch(x, p):
