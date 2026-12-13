@@ -29,7 +29,7 @@ her listeye 30+ yeni madde ekle.
 17. Kütüphane ✔15
 18. Çamaşırhane ✔18
 19. Otopark ✔40 (sokak kenarı park yeri: iki sedan arası tek boşluk, yan görünüm)
-20. Lunapark
+20. Lunapark ✔58 (gece çarpışan araba pisti: çizgili tente + tavan teli, lastik uç duvarlar, dönme dolap; tek çalışan araba + bozuk araba)
 21. Hayvanat bahçesi
 22. Müze (lazer güvenlik)
 23. Restoran / garson masası ✔54 (gece; yuvarlak masa + beyaz örtü + mum, EXIT kapısı, sallanan mutfak kapısı)
@@ -260,9 +260,10 @@ her listeye 30+ yeni madde ekle.
 136. Hesabı kim ödeyecek – tek fiş, ikisi de istemiyor; fiş hep geri geliyor (ters 1 şey, 2 kişi) ✔54
 137. Şömine önündeki tek sıcak koltuk – kayaktan donmuş dönüş; şömine aslında TV'de şömine videosu (1 şey, 2 kişi) ✔55
 138. Izgarada dönen son sosis – her uzanışta öteki silindir hızını artırır (1 şey, 2 kişi) ✔56
+139. Tek çalışan çarpışan araba – öbürü bozuk; direği tavandan çekince elektrik kesilir (1 şey, 2 kişi) ✔58
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
-- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51
+- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme)
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
@@ -279,7 +280,7 @@ her listeye 30+ yeni madde ekle.
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
-- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52
+- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi)

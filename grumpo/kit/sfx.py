@@ -2597,6 +2597,46 @@ def s_peanuts():
     x += 0.35 * filt(noise(d), 2500, 9000) * env(len(t), 0.02, curve=2)
     return norm(x) * 0.55
 
+def s_bumper_hum():
+    """bumper car electric drive: buzzy motor whine + ceiling-contact crackle (2.0 s, loopable bed)."""
+    d = 2.0
+    t = T(d)
+    f = 118 + 6 * np.sin(2 * np.pi * 0.7 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = 0.6 * np.sign(np.sin(ph)) * 0.5 + 0.4 * np.sin(2 * ph) + 0.25 * np.sin(3.01 * ph)
+    x = filt(x, 80, 2400)
+    r = np.random.default_rng(58)
+    cr = np.zeros(len(t))
+    for k in range(26):
+        i = int(r.uniform(0, d - 0.03) * SR)
+        n = int(0.012 * SR)
+        cr[i:i + n] += filt(noise(0.012), 2500, 9000)[:n] * r.uniform(0.3, 1.0)
+    x = x + 0.55 * cr
+    fade = np.minimum(1, np.minimum(t / 0.12, (d - t) / 0.12))
+    return norm(x * fade) * 0.45
+
+
+def s_rubber_bump():
+    """bumper car rubber ring hit: deep rubbery 'bwomp' with a short wobble."""
+    d = 0.5
+    t = T(d)
+    f = 95 + 60 * np.exp(-t * 18) + 8 * np.sin(2 * np.pi * 14 * t) * np.exp(-t * 6)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.35 * np.sin(2 * ph)
+    x = x * np.exp(-t * 7) * np.clip(t / 0.004, 0, 1)
+    k = filt(noise(0.04), 300, 2500) * np.exp(-T(0.04) * 90)
+    x[:len(k)] += 0.6 * k
+    return norm(x) * 0.85
+
+
+def s_power_up():
+    """electric power coming back on: quick rising whine + zap tick (0.5 s)."""
+    a = sweep(120, 900, 0.45, wave="tri") * env(int(SR * 0.45), 0.01, curve=1.2)
+    c = filt(noise(0.05), 2000, 9000) * np.exp(-T(0.05) * 80)
+    x = np.concatenate([a, np.zeros(int(SR * 0.05))])
+    x[:len(c)] += 0.5 * c
+    return norm(x) * 0.6
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
