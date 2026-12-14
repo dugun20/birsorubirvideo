@@ -1,0 +1,43 @@
+{
+ "nn": 47,
+ "file": "rollo/out/rollo-47.mp4",
+ "title": "Satisfying Marble Race – Who Wins? 🔴🟢🔵 #47",
+ "title_tpl": "Satisfying Marble Race – Who Wins? 🔴🟢🔵 #{nn}",
+ "description": "Pick your color before the race starts! 🏁\n8 marbles, 1 winner. Which one did you choose? 👇\nComment your color and subscribe for new races every day! 🏆\n\n#marblerace #whowins #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, color race, pick your color",
+ "comment": "Which color did you pick? 👇",
+ "theme": "beach",
+ "world": "beach",
+ "palette": null,
+ "start": "v",
+ "fmt": "classic",
+ "parts": [
+  "split",
+  "funnel",
+  "scatter",
+  "bumpers",
+  "spinners",
+  "pads",
+  "windmill",
+  "plinko"
+ ],
+ "names": [
+  "PINK",
+  "PURPLE",
+  "RED",
+  "GREEN",
+  "CYAN",
+  "YELLOW",
+  "ORANGE",
+  "BLUE"
+ ],
+ "winner": "PURPLE",
+ "layout": 74643,
+ "seed": 2,
+ "first": 14.2,
+ "gap": 0.17,
+ "changes": 12,
+ "dur": 18.7,
+ "mb": 9.4,
+ "summary": "classic race, world beach, start v, parts split+funnel+scatter+bumpers+spinners+pads+windmill+plinko; PURPLE wins by 0.17s"
+}
