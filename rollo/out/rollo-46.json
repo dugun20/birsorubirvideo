@@ -1,0 +1,42 @@
+{
+ "nn": 46,
+ "file": "rollo/out/rollo-46.mp4",
+ "title": "Country Ball Race – Who Wins? 🌍 #46",
+ "title_tpl": "Country Ball Race – Who Wins? 🌍 #{nn}",
+ "description": "Pick your country before the race starts! 🌍\n8 countries, 1 winner. Which one did you choose? 👇\nComment your country and subscribe for new races every day! 🏆\n\n#marblerace #countryballs #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, country race, country marble race, countryballs, usa, sweden, nigeria, italy",
+ "comment": "Which country did you pick? 🌍👇",
+ "theme": "winter",
+ "world": "winter",
+ "palette": null,
+ "start": "v",
+ "fmt": "country",
+ "parts": [
+  "pads",
+  "plinko",
+  "funnel",
+  "scatter",
+  "spinners",
+  "split",
+  "zigzag"
+ ],
+ "names": [
+  "USA",
+  "SWEDEN",
+  "NIGERIA",
+  "ITALY",
+  "SPAIN",
+  "ARGENTINA",
+  "TURKEY",
+  "UKRAINE"
+ ],
+ "winner": "TURKEY",
+ "layout": 869622,
+ "seed": 9,
+ "first": 18.18,
+ "gap": 0.86,
+ "changes": 10,
+ "dur": 22.7,
+ "mb": 8.6,
+ "summary": "country race, world winter, start v, parts pads+plinko+funnel+scatter+spinners+split+zigzag; TURKEY wins by 0.86s"
+}
