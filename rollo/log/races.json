@@ -1118,5 +1118,30 @@
   "seed": 2,
   "first": 14.2,
   "gap": 0.17
+ },
+ {
+  "nn": 48,
+  "title": "Country Marble Race! Pick Your Country 🌍 #48",
+  "title_tpl": "Country Marble Race! Pick Your Country 🌍 #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "country",
+  "parts": [
+   "windmill",
+   "pads",
+   "plinko",
+   "scatter",
+   "split",
+   "spinners",
+   "funnel",
+   "sliders"
+  ],
+  "winner": "SWEDEN",
+  "layout": 952944,
+  "seed": 0,
+  "first": 16.41,
+  "gap": 0.06
  }
 ]
