@@ -1168,5 +1168,28 @@
   "seed": 7,
   "first": 11.7,
   "gap": 1.05
+ },
+ {
+  "nn": 50,
+  "title": "Pick Your Color! WHO WINS? 🏆 Marble Race #50",
+  "title_tpl": "Pick Your Color! WHO WINS? 🏆 Marble Race #{nn}",
+  "theme": "candy",
+  "world": "candy",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "pads",
+   "sliders",
+   "plinko",
+   "scatter",
+   "spinners",
+   "windmill"
+  ],
+  "winner": "PURPLE",
+  "layout": 708752,
+  "seed": 3,
+  "first": 12.93,
+  "gap": 0.21
  }
 ]
