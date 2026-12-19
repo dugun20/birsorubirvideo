@@ -1240,5 +1240,30 @@
   "seed": 10,
   "first": 13.55,
   "gap": 0.57
+ },
+ {
+  "nn": 53,
+  "title": "Can Your Color Win? Marble Race #53 🏆",
+  "title_tpl": "Can Your Color Win? Marble Race #{nn} 🏆",
+  "theme": "winter",
+  "world": "winter",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "sliders",
+   "pads",
+   "windmill",
+   "scatter",
+   "bumpers",
+   "spinners",
+   "plinko",
+   "funnel"
+  ],
+  "winner": "BLUE",
+  "layout": 849020,
+  "seed": 12,
+  "first": 14.52,
+  "gap": 0.2
  }
 ]
