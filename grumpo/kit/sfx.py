@@ -2637,6 +2637,48 @@ def s_power_up():
     x[:len(c)] += 0.5 * c
     return norm(x) * 0.6
 
+def s_tape_peel():
+    """sticky tape peeling slowly: creaky crackle of tiny adhesive pops with a squeaky whine (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    x = np.zeros(len(t))
+    r = np.random.default_rng(60)
+    for k in range(55):
+        i = int(r.uniform(0, d - 0.01) * SR)
+        n = int(0.004 * SR)
+        x[i:i + n] += filt(noise(0.004), 1500, 7000)[:n] * r.uniform(0.3, 1.0)
+    f = 1400 + 500 * np.sin(2 * np.pi * 3 * t)
+    sq = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.25
+    x = (x + sq) * env(len(t), 0.03, curve=1.5)
+    return norm(x) * 0.6
+
+
+def s_sproing():
+    """jack-in-the-box spring: fast metallic 'SPROI-OI-OING' with long wobble (1.0 s)."""
+    d = 1.0
+    t = T(d)
+    f = 220 + 520 * np.exp(-t * 3) * (0.6 + 0.4 * np.sin(2 * np.pi * 11 * t))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.4 * np.sin(2.01 * ph) + 0.2 * np.sin(3.7 * ph)
+    x = x * np.exp(-t * 3.2) * np.clip(t / 0.003, 0, 1)
+    k = filt(noise(0.03), 2000, 8000) * np.exp(-T(0.03) * 120)
+    x[:len(k)] += 0.7 * k
+    return norm(x) * 0.8
+
+
+def s_clock_dong():
+    """grandfather clock strike: deep bell 'DONNG' with metallic partials (1.6 s)."""
+    d = 1.6
+    t = T(d)
+    x = np.zeros(len(t))
+    for f, a, dec in ((196, 1.0, 1.6), (392.5, 0.5, 2.4), (523, 0.3, 3.0), (746, 0.2, 4.0), (1012, 0.12, 5.0)):
+        x += a * np.sin(2 * np.pi * f * t) * np.exp(-t * dec)
+    x *= np.clip(t / 0.002, 0, 1)
+    k = filt(noise(0.02), 1500, 6000) * np.exp(-T(0.02) * 150)
+    x[:len(k)] += 0.4 * k
+    return norm(x) * 0.8
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

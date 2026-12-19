@@ -121,6 +121,7 @@ her listeye 30+ yeni madde ekle.
 108. Kayak evi / kütük kulübe içi (tipili kapı, tek kırmızı berjer + halı, taş şömine = aslında TV, prize giden kablo) ✔55
 109. İkiz ev verandası (iki komşu ön kapı yan yana, ortada pencere pervazı, paspaslar, kapı zilleri, posta yarığı) ✔57
 110. Donmuş göl – buz balıkçılığı (yan görünüm + buz altı kesit: tek delik, su, göl tabanı; kar yığını, kovalar, uzakta balıkçı kulübesi) ✔59
+111. Noel arifesi salonu – ağaç köşesi (ışıklı ağaç + altında tek hediye, karlı pencere, sarkaçlı duvar saati, çoraplar) ✔60
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
@@ -138,7 +139,7 @@ her listeye 30+ yeni madde ekle.
 13. Rüzgârda uçan şapka
 14. Son sandalye (müzikli sandalye ama müziksiz – SFX ile) ✔29 (metroda tek boş koltuk + fren/kalkış savrulması)
 15. Doğum günü sürprizi bozuluyor
-16. Hediye paketini önceden açma
+16. Hediye paketini önceden açma ✔60 (Noel arifesi: sallama → el feneri röntgeni → bant sökme; içinden yaylı boks eldiveni)
 17. Selfie'de öne çıkma
 18. Sosyal medya beğeni yarışı
 19. Toplantıda uyuklama
@@ -274,7 +275,7 @@ her listeye 30+ yeni madde ekle.
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür)
-- J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41
+- J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41 ✔60 (+ sayaç saat 11:57→12:00: hediyeye gizlice bakma)
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
 - N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma)
@@ -284,7 +285,7 @@ her listeye 30+ yeni madde ekle.
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır)
@@ -294,7 +295,7 @@ her listeye 30+ yeni madde ekle.
 - 31 Ekim Cadılar Bayramı (kostüm, balkabağı, şeker)
 - 4. Perşembe Kasım – Thanksgiving (hindi, son dilim turta) ✔05 (2026: lades kemiği)
 - Kasım sonu Black Friday (indirim kapışması) ✔06 (2026: kepenk yarışı, %90 küçük TV)
-- 25 Aralık Christmas (ağaç süsleme, hediye, Noel Baba bacası)
+- 25 Aralık Christmas (ağaç süsleme, hediye, Noel Baba bacası) ✔60 (2026: hediyeye gece yarısından önce gizlice bakma)
 - 31 Aralık Yılbaşı (havai fişek, geri sayım)
 - 14 Şubat Sevgililer Günü (çikolata kutusu, ikisi de aynı kişiye hediye almış — romantik değil, komik)
 - Şubat Super Bowl (atıştırmalık masası, kanepede yer)
