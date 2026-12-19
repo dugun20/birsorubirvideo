@@ -22,16 +22,23 @@ def plan(nn, log, rng):
     fmts = [x["fmt"] for x in log[-2:]]
     fmt = "country" if (rng.random() < 0.35 and fmts != ["country", "country"]) else "classic"
     fmt = os.environ.get("FORCE_FMT", fmt)
-    recent_worlds = [x.get("world", "pastel") for x in log[-2:]]
+    recent_worlds = [x.get("world", "pastel") for x in log[-3:]]
+    import datetime
+    month = datetime.date.today().month
+    seasonal_ok = lambda w: w != "christmas" or month in (12, 1)
     if fmt == "country":
         world = "football" if (rng.random() < 0.8 and "football" not in recent_worlds[-1:]) else \
-            rng.choice([w for w in WD.WORLDS if w not in recent_worlds and w != "football"])
+            rng.choice([w for w in WD.WORLDS if w not in recent_worlds and w != "football" and seasonal_ok(w)])
     else:
-        world = rng.choice([w for w in WD.WORLDS if w not in recent_worlds and w != "football"])
+        pool = [w for w in WD.WORLDS if w not in recent_worlds and w != "football" and seasonal_ok(w)]
+        fresh = [w for w in pool if w in ("christmas", "underwater", "desert", "city")]
+        # new worlds get extra weight while they are new / in season
+        world = rng.choice(pool + fresh)
     world = os.environ.get("FORCE_WORLD", world)
     palette = rng.choice([pname for pname in WD.PASTELS if pname not in [x.get("palette") for x in log[-3:]]]) if world == "pastel" else None
     theme = world + (":" + palette if palette else "")
     start = rng.choice(["v", "shelf"])
+    skin = "gloss" if fmt == "country" else rng.choice(["gloss", "swirl", "dots", "band"])
     if fmt == "classic":
         names = [n for n, _ in RD.CLASSIC]; cols = [RD.hx(c) for _, c in RD.CLASSIC]; flags = [None] * 8
         header, ask = "Pick your color!", "Did you pick {}?"
@@ -54,7 +61,7 @@ def plan(nn, log, rng):
                 parts.append(n)
         if tuple(sorted(parts)) not in used:
             break
-    return dict(nn=nn, theme=theme, world=world, palette=palette, start=start, fmt=fmt, names=names, colors=cols, flags=flags,
+    return dict(nn=nn, theme=theme, world=world, palette=palette, start=start, skin=skin, fmt=fmt, names=names, colors=cols, flags=flags,
                 header=header, ask=ask, parts=parts)
 
 
@@ -169,7 +176,7 @@ def run(nn):
         info = dict(info, first=round(min(x for x in r["finish"] if x is not None), 2))
     tag = f"rollo-{nn:02d}"
     mp4 = os.path.join(OUTD, tag + ".mp4")
-    meta = dict(slow=slow, world=p["world"], palette=p["palette"], names=p["names"], colors=p["colors"], flags=p["flags"], header=p["header"], ask=p["ask"])
+    meta = dict(slow=slow, skin=p["skin"], world=p["world"], palette=p["palette"], names=p["names"], colors=p["colors"], flags=p["flags"], header=p["header"], ask=p["ask"])
     # check sheet stills first
     ft = info["first"]
     stills = [0.8, 2.0, ft * 0.3, ft * 0.5, ft * 0.7, ft * 0.9, ft + 0.6, ft + 3.0]

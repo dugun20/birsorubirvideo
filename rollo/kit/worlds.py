@@ -451,10 +451,236 @@ class Jungle(World):
         rod_wood(ctx, a, b, 26)
 
 
+# ======================= new worlds (Dec 2026) =======================
+def bauble(ctx, x, y, r, col):
+    ctx.set_source_rgb(*OUT); ctx.arc(x, y, r + 3.5, 0, 7); ctx.fill()
+    g = cairo.RadialGradient(x - r * .35, y - r * .35, r * .1, x, y, r)
+    g.add_color_stop_rgb(0, *lerpc(col, (1, 1, 1), .55)); g.add_color_stop_rgb(1, *col)
+    ctx.set_source(g); ctx.arc(x, y, r, 0, 7); ctx.fill()
+    ctx.set_source_rgb(*hx("#ffd23f")); ctx.rectangle(x - r * .3, y - r - 5, r * .6, 6); ctx.fill()
+    ctx.set_source_rgba(1, 1, 1, .5); ctx.set_line_width(2.5); ctx.arc(x, y, r * .62, 3.5, 5.6); ctx.stroke()
+
+
+def gift(ctx, x, y, r, col):
+    s = r * 1.5
+    ctx.save(); ctx.translate(x, y)
+    ctx.set_source_rgb(*OUT); ctx.rectangle(-s / 2 - 4, -s / 2 - 4, s + 8, s + 8); ctx.fill()
+    ctx.set_source_rgb(*col); ctx.rectangle(-s / 2, -s / 2, s, s); ctx.fill()
+    ctx.set_source_rgb(*hx("#ffd23f")); ctx.rectangle(-s * .08, -s / 2, s * .16, s); ctx.fill(); ctx.rectangle(-s / 2, -s * .08, s, s * .16); ctx.fill()
+    for d in (-1, 1):
+        ctx.save(); ctx.translate(0, -s / 2); ctx.scale(d, 1); ctx.set_source_rgb(*hx("#ffd23f"))
+        ctx.move_to(0, 0); ctx.curve_to(s * .25, -s * .35, s * .45, -s * .05, 0, 0); ctx.fill(); ctx.restore()
+    ctx.restore()
+
+
+class Christmas(World):
+    name = "christmas"
+    spin_col = hx("#e53b3b")
+    header_grad = ("#ffffff", "#ffd23f")
+
+    def background(self, ctx, W, H, camx, camy, Z, p, t):
+        bg_gradient(ctx, W, H, hx("#e9f6ff"), hx("#d6ecfa"))
+        rng = random.Random(31)
+        for _ in range(16):     # little pine trees far behind
+            bx, by, s = rng.uniform(0, W), rng.uniform(0, 3000), rng.uniform(60, 120)
+            yy = (by - camy * Z * 0.3) % 3000 - 500; xx = (bx - camx * Z * 0.3) % (W + 200) - 100
+            if -150 < yy < H + 150:
+                ctx.set_source_rgba(*hx("#7cc79a"), 0.35)
+                for k in range(3):
+                    w = s * (1 - k * .25); top = yy - s * .5 + k * s * .35
+                    ctx.move_to(xx, top - s * .35); ctx.line_to(xx - w * .5, top + s * .25); ctx.line_to(xx + w * .5, top + s * .25); ctx.close_path(); ctx.fill()
+        # string lights at the top
+        for k in range(14):
+            x = 40 + k * 76; y = 30 + 14 * math.sin(k * 1.3)
+            on = (int(t * 4) + k) % 3 != 0
+            col = [hx("#ff4d6d"), hx("#ffd23f"), hx("#3cc24a"), hx("#3b9bf6")][k % 4]
+            ctx.set_source_rgba(*col, 0.95 if on else 0.35); ctx.arc(x, y, 9, 0, 7); ctx.fill()
+
+    def overlay(self, ctx, W, H, t):
+        rng = random.Random(41)
+        ctx.set_source_rgba(1, 1, 1, 0.85)
+        for _ in range(45):
+            x0, sp, r, ph = rng.uniform(0, W), rng.uniform(50, 130), rng.uniform(2.5, 6), rng.uniform(0, 6.28)
+            y = (rng.uniform(0, H) + sp * t) % (H + 20) - 10
+            ctx.arc(x0 + 15 * math.sin(t + ph), y, r, 0, 7); ctx.fill()
+
+    def rod(self, ctx, a, b, kind):
+        if kind == "pad":
+            rod_plain(ctx, a, b, hx("#3cc24a"), 18)
+        else:
+            rod_striped(ctx, a, b, (1, 1, 1), hx("#e53b3b"))
+
+    def peg(self, ctx, x, y, r, kind, t):
+        rng = random.Random(int(x * 5 + y * 3))
+        col = rng.choice([hx("#e53b3b"), hx("#3cc24a"), hx("#3b9bf6"), hx("#ffb703"), hx("#b25cf6")])
+        if kind == "peg":
+            bauble(ctx, x, y, r, col)
+        else:
+            gift(ctx, x, y, r, col)
+
+    def spinner(self, ctx, a, b):
+        rod_striped(ctx, a, b, (1, 1, 1), hx("#3cc24a"), 24)
+
+    def finish(self, ctx, fy, L, R):
+        World.finish(self, ctx, fy, L, R)
+        ctx.set_source_rgb(*hx("#3cc24a")); ctx.set_line_width(10)
+        ctx.move_to(L, fy - 48)
+        for x in range(L, R + 1, 40):
+            ctx.line_to(x, fy - 48 + 8 * math.sin(x / 25))
+        ctx.stroke()
+
+
+class Underwater(World):
+    name = "underwater"
+    spin_col = hx("#ff8c42")
+    header_grad = ("#ffffff", "#7ff0ff")
+
+    def background(self, ctx, W, H, camx, camy, Z, p, t):
+        stops = [hx("#9ff0ff"), hx("#6fd6f2"), hx("#4fc0ea"), hx("#3aa9de")]
+        def col(q):
+            q = max(0, min(0.999, q)) * 3; i = int(q); return lerpc(stops[i], stops[i + 1], q - i)
+        bg_gradient(ctx, W, H, col(p - .05), col(p + .12))
+        # light rays
+        for k in range(5):
+            x = (k * 260 + 80 - camx * Z * .1) % (W + 300) - 150
+            ctx.set_source_rgba(1, 1, 1, 0.08)
+            ctx.move_to(x, 0); ctx.line_to(x + 120, 0); ctx.line_to(x + 320, H); ctx.line_to(x + 160, H); ctx.close_path(); ctx.fill()
+        # rising bubbles
+        rng = random.Random(51)
+        for _ in range(40):
+            x0, sp, r = rng.uniform(0, W), rng.uniform(60, 160), rng.uniform(5, 16)
+            y = H - ((rng.uniform(0, H) + sp * t + camy * Z * .2) % (H + 40))
+            ctx.set_source_rgba(1, 1, 1, 0.5); ctx.set_line_width(2.5); ctx.arc(x0 + 10 * math.sin(t * 2 + x0), y, r, 0, 7); ctx.stroke()
+
+    def rod(self, ctx, a, b, kind):
+        if kind == "pad":
+            rod_plain(ctx, a, b, hx("#ff6fae"), 18)
+        else:
+            rod_plain(ctx, a, b, hx("#ffd9a0"), 22, .35)      # sandy rock bars
+
+    def peg(self, ctx, x, y, r, kind, t):
+        if kind == "peg":
+            # sea urchin-ish coral bead
+            ctx.set_source_rgb(*OUT); ctx.arc(x, y, r + 3.5, 0, 7); ctx.fill()
+            ctx.set_source_rgb(*hx("#ff7f7f")); ctx.arc(x, y, r, 0, 7); ctx.fill()
+            ctx.set_source_rgb(*hx("#ffb3b3"))
+            for k in range(6):
+                a = k * 1.047; ctx.arc(x + r * .55 * math.cos(a), y + r * .55 * math.sin(a), r * .16, 0, 7); ctx.fill()
+        else:
+            # starfish
+            ctx.save(); ctx.translate(x, y); ctx.rotate(t * 0.8 + x)
+            ctx.new_path()
+            for k in range(10):
+                a = k * math.pi / 5 - math.pi / 2; rr = r * (1.15 if k % 2 == 0 else 0.5)
+                (ctx.move_to if k == 0 else ctx.line_to)(rr * math.cos(a), rr * math.sin(a))
+            ctx.close_path()
+            ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_source_rgb(*OUT); ctx.set_line_width(9); ctx.stroke_preserve()
+            ctx.set_source_rgb(*hx("#ffb84d")); ctx.fill()
+            ctx.set_source_rgb(*hx("#fff0c2"))
+            for k in range(5):
+                a = k * 2 * math.pi / 5 - math.pi / 2
+                ctx.arc(r * .55 * math.cos(a), r * .55 * math.sin(a), r * .08, 0, 7); ctx.fill()
+            ctx.restore()
+
+    def spinner(self, ctx, a, b):
+        rod_plain(ctx, a, b, hx("#3cc28a"), 26, .3)     # seaweed bar
+
+
+class Desert(World):
+    name = "desert"
+    spin_col = hx("#3aa0e0")
+    header_grad = ("#fff3c4", "#ff8a3d")
+
+    def background(self, ctx, W, H, camx, camy, Z, p, t):
+        bg_gradient(ctx, W, H, hx("#ffe9b8"), hx("#ffd08a"))
+        rng = random.Random(61)
+        for _ in range(10):        # far pyramids & dunes
+            bx, by, s = rng.uniform(0, W), rng.uniform(0, 3000), rng.uniform(90, 170)
+            yy = (by - camy * Z * 0.25) % 3000 - 500; xx = (bx - camx * Z * 0.25) % (W + 300) - 150
+            if -200 < yy < H + 200:
+                if rng.random() < .5:
+                    ctx.set_source_rgba(*hx("#e7a95a"), 0.35)
+                    ctx.move_to(xx - s, yy + s * .6); ctx.line_to(xx, yy - s * .5); ctx.line_to(xx + s, yy + s * .6); ctx.close_path(); ctx.fill()
+                else:
+                    ctx.set_source_rgba(*hx("#f3bd6e"), 0.35); ctx.save(); ctx.translate(xx, yy); ctx.scale(1, .3)
+                    ctx.arc(0, 0, s * 1.3, math.pi, 2 * math.pi); ctx.fill(); ctx.restore()
+        ctx.set_source_rgba(1, 1, 1, .55); ctx.arc(W - 160, 210 - (camy * Z * .05) % 60, 70, 0, 7); ctx.fill()
+
+    def rod(self, ctx, a, b, kind):
+        if kind == "pad":
+            rod_plain(ctx, a, b, hx("#3aa0e0"), 18)
+        else:
+            # sandstone blocks
+            rod_plain(ctx, a, b, hx("#d99a52"), 24, .25)
+            dx, dy = b[0] - a[0], b[1] - a[1]; n = math.hypot(dx, dy) or 1; ux, uy = dx / n, dy / n
+            ctx.set_source_rgba(*OUT, .45); ctx.set_line_width(3)
+            k = 55.0
+            while k < n - 20:
+                c = (a[0] + ux * k, a[1] + uy * k)
+                ctx.move_to(c[0] - uy * 11, c[1] + ux * 11); ctx.line_to(c[0] + uy * 11, c[1] - ux * 11); ctx.stroke(); k += 70
+
+    def peg(self, ctx, x, y, r, kind, t):
+        if kind == "peg":
+            peg_plain(ctx, x, y, r, hx("#ffd23f"))      # gold coin
+            ctx.set_source_rgba(*hx("#c98a00"), .8); ctx.set_line_width(2.5); ctx.arc(x, y, r * .6, 0, 7); ctx.stroke()
+        else:
+            # round cactus
+            ctx.set_source_rgb(*OUT); ctx.arc(x, y, r + 5, 0, 7); ctx.fill()
+            ctx.set_source_rgb(*hx("#4cb86a")); ctx.arc(x, y, r, 0, 7); ctx.fill()
+            ctx.set_source_rgba(*hx("#2f8a4b"), .8); ctx.set_line_width(3)
+            for k in (-.5, 0, .5):
+                ctx.save(); ctx.translate(x + k * r, y); ctx.scale(.35, 1); ctx.arc(0, 0, r * .9, 0, 7); ctx.restore(); ctx.stroke()
+            ctx.set_source_rgb(*hx("#ff5d8f")); ctx.arc(x, y - r * .9, r * .18, 0, 7); ctx.fill()
+
+
+class City(World):
+    name = "city"
+    spin_col = hx("#ff8c2a")
+    header_grad = ("#ffe35a", "#ff9420")
+
+    def background(self, ctx, W, H, camx, camy, Z, p, t):
+        bg_gradient(ctx, W, H, hx("#bfe6ff"), hx("#e8f4ff"))
+        rng = random.Random(71)
+        for layer, (alpha, par, col) in enumerate([(0.35, 0.15, "#9ab8d6"), (0.5, 0.3, "#7fa3c8")]):
+            x = -((camx * Z * par) % 160) - 80
+            k = 0
+            while x < W + 100:
+                h = 380 + 260 * ((math.sin(k * 7.1 + layer * 3) + 1) / 2); w = 120 + 40 * ((k * 13 + layer) % 3)
+                top = H - h + (camy * Z * par * .2) % 40
+                ctx.set_source_rgba(*hx(col), alpha); ctx.rectangle(x, top, w - 10, h); ctx.fill()
+                ctx.set_source_rgba(1, 1, .85, alpha)
+                for wy in range(int(top) + 20, H, 46):
+                    for wx in range(int(x) + 14, int(x + w - 24), 30):
+                        if (wx * 3 + wy) % 7 < 4:
+                            ctx.rectangle(wx, wy, 12, 18); ctx.fill()
+                x += w; k += 1
+
+    def rod(self, ctx, a, b, kind):
+        if kind == "pad":
+            rod_plain(ctx, a, b, hx("#3cc24a"), 18)
+        else:
+            rod_striped(ctx, a, b, hx("#ffcc00"), hx("#222222"), 22, 40)   # hazard-tape girders
+
+    def peg(self, ctx, x, y, r, kind, t):
+        if kind == "peg":
+            peg_plain(ctx, x, y, r, hx("#9aa7b8"))     # rivet
+            ctx.set_source_rgba(1, 1, 1, .6); ctx.set_line_width(2); ctx.move_to(x - r * .5, y); ctx.line_to(x + r * .5, y); ctx.stroke()
+        else:
+            # traffic cone from above / round sign
+            ctx.set_source_rgb(*OUT); ctx.arc(x, y, r + 5, 0, 7); ctx.fill()
+            ctx.set_source_rgb(*hx("#ff7a1a")); ctx.arc(x, y, r, 0, 7); ctx.fill()
+            ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(r * .22); ctx.arc(x, y, r * .62, 0, 7); ctx.stroke()
+            ctx.set_source_rgb(*hx("#ff7a1a")); ctx.arc(x, y, r * .3, 0, 7); ctx.fill()
+
+    def spinner(self, ctx, a, b):
+        rod_striped(ctx, a, b, hx("#ff8c2a"), (1, 1, 1), 24, 40)
+
+
 def make(name, palette=None):
     if name == "pastel":
         return Pastel(palette or "sky")
-    return {"football": Football, "candy": Candy, "beach": Beach, "winter": Winter, "jungle": Jungle}[name]()
+    return {"football": Football, "candy": Candy, "beach": Beach, "winter": Winter, "jungle": Jungle,
+            "christmas": Christmas, "underwater": Underwater, "desert": Desert, "city": City}[name]()
 
 
-WORLDS = ["pastel", "football", "candy", "beach", "winter", "jungle"]
+WORLDS = ["pastel", "football", "candy", "beach", "winter", "jungle", "christmas", "underwater", "desert", "city"]

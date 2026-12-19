@@ -147,7 +147,7 @@ def draw_flag(ctx, spec, x, y, r):
     ctx.restore()
 
 
-def marble(ctx, x, y, c, vx=0, vy=0, happy=False, rad=C.RAD, face=True, flag=None):
+def marble(ctx, x, y, c, vx=0, vy=0, happy=False, rad=C.RAD, face=True, flag=None, skin="gloss", ang=0.0):
     ctx.set_source_rgb(*OUT); ctx.arc(x, y, rad + 3, 0, 7); ctx.fill()
     if flag:
         draw_flag(ctx, flag, x, y, rad)
@@ -158,6 +158,18 @@ def marble(ctx, x, y, c, vx=0, vy=0, happy=False, rad=C.RAD, face=True, flag=Non
         g = cairo.RadialGradient(x - rad * .35, y - rad * .4, rad * .1, x, y, rad)
         g.add_color_stop_rgb(0, *lerpc(c, (1, 1, 1), 0.45)); g.add_color_stop_rgb(0.6, *c); g.add_color_stop_rgb(1, *lerpc(c, (0, 0, 0), 0.22))
         ctx.set_source(g); ctx.arc(x, y, rad, 0, 7); ctx.fill()
+        if skin != "gloss":                      # rolling pattern (shows the spin)
+            ctx.save(); ctx.arc(x, y, rad, 0, 7); ctx.clip(); ctx.translate(x, y); ctx.rotate(ang)
+            if skin == "swirl":
+                ctx.set_source_rgba(1, 1, 1, 0.45); ctx.set_line_width(rad * .28)
+                ctx.arc(0, 0, rad * .62, 0.3, 2.6); ctx.stroke(); ctx.arc(0, 0, rad * .62, 3.4, 5.7); ctx.stroke()
+            elif skin == "dots":
+                ctx.set_source_rgba(1, 1, 1, 0.55)
+                for (dx, dy, rr) in [(.5, -.35, .16), (-.55, .3, .2), (.2, .62, .13), (-.3, -.6, .12), (.7, .35, .1)]:
+                    ctx.arc(dx * rad, dy * rad, rr * rad, 0, 7); ctx.fill()
+            elif skin == "band":
+                ctx.set_source_rgba(1, 1, 1, 0.5); ctx.rectangle(-rad, -rad * .16, 2 * rad, rad * .32); ctx.fill()
+            ctx.restore()
     ctx.save(); ctx.translate(x - rad * .42, y - rad * .5); ctx.rotate(-0.6); ctx.scale(1, 0.55)
     ctx.set_source_rgba(1, 1, 1, 0.7); ctx.arc(0, 0, rad * .24, 0, 7); ctx.fill(); ctx.restore()
     if not face:
@@ -179,6 +191,9 @@ def marble(ctx, x, y, c, vx=0, vy=0, happy=False, rad=C.RAD, face=True, flag=Non
             ctx.save(); ctx.translate(x + ex + lx, y - 3 * s + ly); ctx.scale(1, 1.3)
             ctx.set_source_rgb(*OUT); ctx.arc(0, 0, 5.5 * s, 0, 7); ctx.fill(); ctx.restore()
             ctx.set_source_rgb(1, 1, 1); ctx.arc(x + ex + lx + 1.8 * s, y - 6 * s + ly, 1.9 * s, 0, 7); ctx.fill()
+    if not happy and n > 780:                  # flying fast: little "o" mouth
+        ctx.save(); ctx.translate(x + lx * .6, y + 9 * s + ly * .6); ctx.scale(1, 1.25)
+        ctx.set_source_rgb(*OUT); ctx.arc(0, 0, 3.6 * s, 0, 7); ctx.fill(); ctx.restore()
     if happy:
         ctx.set_source_rgb(*OUT); ctx.set_line_width(4 * s)
         ctx.arc(x, y + 6 * s, 9 * s, 0.25 * math.pi, 0.75 * math.pi); ctx.stroke()
@@ -326,7 +341,8 @@ def render(r, meta, out_mp4, stills=None, crf=21):
         for k in range(n):
             x, y, _ = bs[k]
             vx, vy = (x - prev[k][0]) * FPS, (y - prev[k][1]) * FPS
-            marble(ctx, x, y, cols[k], vx, vy, k == winner and t >= first_t, flag=flags[k])
+            marble(ctx, x, y, cols[k], vx, vy, k == winner and t >= first_t, flag=flags[k],
+                   skin=meta.get("skin", "gloss"), ang=bs[k][2])
             if k == lead_k and t > C.GO_T + 0.3:
                 crown(ctx, x, y - C.RAD - 22, 0.9)
         ctx.restore()
@@ -352,7 +368,8 @@ def render(r, meta, out_mp4, stills=None, crf=21):
             ctx.set_source(g); ctx.paint()
         # header (pushed down HDR px, WHO WINS ~10% smaller than v1)
         text_c(ctx, meta["header"], 540, 192 + HDR, 58, (1, 1, 1), sw=11)
-        text_c(ctx, "WHO WINS?", 540, 292 + HDR, 135, None, sw=15, grad=(hx("#ffe35a"), hx("#ff9420")))
+        hg = getattr(wd, "header_grad", ("#ffe35a", "#ff9420"))
+        text_c(ctx, "WHO WINS?", 540, 292 + HDR, 135, None, sw=15, grad=(hx(hg[0]), hx(hg[1])))
         rrect(ctx, BAR_X0, 430 + HDR, BAR_W, 82, 41); ctx.set_source_rgba(*hx("#3b3552"), 0.88); ctx.fill()
         for k in range(n):
             marble(ctx, slot[k], 471 + HDR, cols[k], rad=19, face=False, flag=flags[k])

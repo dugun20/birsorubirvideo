@@ -1,7 +1,7 @@
 # Rollo Racing – otomatik yarış üretimi (@RolloRacingTV)
 
 Her zamanlanmış çalışma **1 yeni bilye yarışı** üretir ve kuyruğa ekler (günde 2 çalışma → günde 2 video).
-Make senaryosu 8708385 ("Rollo Racing - Kuyruktan YouTube Shorts yükle", her gün 14:00 ve 03:00 TR – izleyici Türkiye + Asya ve Amerika ağırlıklı) kuyruktaki sıradaki videoyu Rollo Racing kanalına yükler;
+Make senaryosu 8708385 ("Rollo Racing - Kuyruktan YouTube Shorts yükle", her gün 14:00 ve 20:00 TR – Cihan 19 Aralık 2026'da bu saatleri istedi) kuyruktaki sıradaki videoyu Rollo Racing kanalına yükler;
 video `https://dugun20.github.io/birsorubirvideo/rollo/out/rollo-<NN>.mp4` adresinden alınır (GitHub Pages).
 
 Cihan bu seri için tam otomatik üretime onay verdi: **kullanıcıya soru sorma**, render için onay bekleme.
@@ -19,7 +19,10 @@ Kuyrukta zaten **10 veya daha fazla 'kuyrukta' satırı** (yedek tampon: kullan�
 - Tarz: yüzlü sevimli bilyeler, liderde taç, üstte "Pick your color!/Pick your country!" + "WHO WINS?" + 8'li canlı sıralama çubuğu,
   final "<AD> WINS!" + konfeti + "Did you pick <AD>?". Başlık bloğu YouTube üst düğmelerinin altında (render.py `HDR=75`), yazılar taşmaz.
 - HER VİDEO FARKLI GÖRÜNMELİ: `worlds.py` dünyaları dönüşümlü – pastel (5 palet), candy (şeker), beach (plaj), winter (kar), jungle (orman),
-  football (çim saha + fileli kale + "GOAL!"). Ülke yarışları çoğunlukla football. Son 2 yarışın dünyası tekrar etmez. Karanlık/neon dünya YOK.
+  football (çim saha + fileli kale + "GOAL!"), ve Aralık 2026'da eklenenler: christmas (yılbaşı: şeker kamışı, süs topları, hediye kutuları,
+  ışıklar – sadece Aralık/Ocak), underwater (su altı: baloncuklar, deniz yıldızı), desert (çöl: piramitler, altın, kaktüs),
+  city (şehir: gökdelenler, sarı-siyah kirişler). Klasik yarışlarda bilye deseni de döner (gloss/swirl/dots/band);
+  bilyeler hızlı düşerken "o" şaşkın ağız yapar. "WHO WINS?" renk geçişi dünyaya göre değişir. Ülke yarışları çoğunlukla football. Son 2 yarışın dünyası tekrar etmez. Karanlık/neon dünya YOK.
 - AKSİYON: uzun kayma rampaları YOK (Cihan "aksiyonsuz" buldu). Parkur aksiyon parçalarından (zigzag çok nadir), bağlantı rampası yok,
   bilyelere hız sınırı (course.VMAX), duvar boyunca kenar engelleri (add_edge_guards) – kenardan serbest düşüş olmaz.
   Hedef: kazanan 11–19 sn, ilk iki arası < 1.3 sn, ≥4 lider değişimi. AĞIR ÇEKİM YOK (Cihan "mantık hatası" gibi buldu).
