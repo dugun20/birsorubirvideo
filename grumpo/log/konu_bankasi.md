@@ -107,7 +107,7 @@ her listeye 30+ yeni madde ekle.
 95. Banka / ATM sırası
 96. Sınav salonu
 97. Okul kantini (yetişkin bakışı, çocuk teması değil)
-98. Kar tanesi gecesi şehir meydanı
+98. Kar tanesi gecesi şehir meydanı ✔62 (gece; dev 4 katlı Noel ağacı + sönük ampuller, sırma süs zinciri, sola dayalı alüminyum merdiven, sağda kar yığını, ışıklı cepheler, sokak lambaları)
 99. Ay yüzeyi
 100. Rüya dünyası (sürreal)
 101. Yemek odası / bayram sofrası (Thanksgiving) ✔05
@@ -265,6 +265,7 @@ her listeye 30+ yeni madde ekle.
 139. Tek çalışan çarpışan araba – öbürü bozuk; direği tavandan çekince elektrik kesilir (1 şey, 2 kişi) ✔58
 140. Tek buz deliği – iki balıkçı; her av bir öncekinden büyük, sonunda dev balık ikisine de tokat atıp kaçar (1 şey, 2 kişi) ✔59
 141. Elektrik kesintisi – tek el feneri; karanlıkta sadece gözler, ışık kimdeyse öteki karanlıkta kazaya uğrar (1 şey, 2 kişi) ✔61
+142. Ağacın tepesine yıldızı kim takacak – tek tepe yıldızı; biri merdivenden, öteki dallardan yarışır (1 şey, 2 kişi) ✔62
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme)
@@ -273,7 +274,7 @@ her listeye 30+ yeni madde ekle.
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi)
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar)
-- G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı)
+- G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz)
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41 ✔60 (+ sayaç saat 11:57→12:00: hediyeye gizlice bakma)
@@ -285,7 +286,7 @@ her listeye 30+ yeni madde ekle.
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58
-- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56
+- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59
