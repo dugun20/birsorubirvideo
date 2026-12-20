@@ -2679,6 +2679,53 @@ def s_clock_dong():
     return norm(x) * 0.8
 
 
+def s_elec_hum():
+    """flickering light bulb: 60/120 Hz electric buzz with stutters (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    x = 0.6 * np.sign(np.sin(2 * np.pi * 120 * t)) + 0.4 * np.sin(2 * np.pi * 60 * t) + 0.25 * filt(noise(d), 2000, 6000)
+    gate = np.ones_like(t)
+    for a, b in ((0.12, 0.17), (0.3, 0.36), (0.42, 0.45)):
+        gate[(t > a) & (t < b)] = 0.1
+    x = filt(x, 50, 3000) * gate * np.minimum(1, t / 0.02) * np.minimum(1, (d - t) / 0.05)
+    return norm(x) * 0.35
+
+
+def s_breaker():
+    """heavy breaker lever: metallic CLACK + low thunk (0.3 s)."""
+    d = 0.3
+    t = T(d)
+    hit = filt(noise(d), 1200, 7000) * np.exp(-t * 60)
+    ring = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-k * t) for f, a, k in ((880, 0.5, 30), (1630, 0.35, 40), (2450, 0.2, 55)))
+    low = np.sin(2 * np.pi * 95 * t) * np.exp(-t * 25)
+    return norm(hit * 1.2 + ring + low * 0.9) * 0.8
+
+
+def s_growl():
+    """cartoon monster growl (0.7 s): low rough purr with rising-falling pitch."""
+    d = 0.7
+    t = T(d)
+    f = 70 + 40 * np.sin(np.pi * t / d)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    am = 0.55 + 0.45 * np.sin(2 * np.pi * 23 * t)
+    x = (np.tanh(4 * np.sin(ph)) + 0.5 * filt(noise(d), 80, 900)) * am
+    x = filt(x, 40, 1800) * env(len(t), 0.06, curve=1.0)
+    return norm(x) * 0.75
+
+
+def s_light_on():
+    """fluorescent-ish power-on: two stutter tinks + warm hum swell (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    hum = (0.5 * np.sin(2 * np.pi * 120 * t) + 0.2 * np.sin(2 * np.pi * 240 * t)) * np.minimum(1, t / 0.3)
+    x = hum * 0.6
+    for t0 in (0.0, 0.12, 0.2):
+        n0 = int(t0 * SR)
+        tk = np.sin(2 * np.pi * 3200 * T(0.04)) * np.exp(-T(0.04) * 90)
+        x[n0:n0 + len(tk)] += tk * 0.8
+    return norm(x * np.minimum(1, (d - t) / 0.05)) * 0.55
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
