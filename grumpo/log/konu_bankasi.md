@@ -74,7 +74,7 @@ her listeye 30+ yeni madde ekle.
 62. Çatı katı ✔22
 63. Bodrum katı ✔61 (gece: sigorta panosu + ana kol, çıplak ampul, küçük pencere + ay huzmesi, raf + kova, merdiven, sandık)
 64. Banyo ✔37 (kış sabahı, duş teknesi + klozet + şofben göstergesi)
-65. Yatak odası (ranza) ✔07
+65. Yatak odası (ranza) ✔07 ✔63 (gece, çift kişilik karyola: oyma başlık, yıldızlı yorgan, tek yastık)
 66. Merdiven boşluğu
 67. Apartman koridoru / komşu kapısı ✔45 (banyo kapısı + 'dolu' lambası + su sebili)
 68. Balkon
@@ -266,13 +266,14 @@ her listeye 30+ yeni madde ekle.
 140. Tek buz deliği – iki balıkçı; her av bir öncekinden büyük, sonunda dev balık ikisine de tokat atıp kaçar (1 şey, 2 kişi) ✔59
 141. Elektrik kesintisi – tek el feneri; karanlıkta sadece gözler, ışık kimdeyse öteki karanlıkta kazaya uğrar (1 şey, 2 kişi) ✔61
 142. Ağacın tepesine yıldızı kim takacak – tek tepe yıldızı; biri merdivenden, öteki dallardan yarışır (1 şey, 2 kişi) ✔62
+143. Tek yastık – yatma vakti; her kapışmada yastık daha çok tüy kaybeder, sonunda patlar (1 şey, 2 kişi) ✔63
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme)
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
-- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi)
+- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama)
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
@@ -291,7 +292,7 @@ her listeye 30+ yeni madde ekle.
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır)
-- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş)
+- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı)
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
 - 31 Ekim Cadılar Bayramı (kostüm, balkabağı, şeker)

@@ -2726,7 +2726,30 @@ def s_light_on():
     return norm(x * np.minimum(1, (d - t) / 0.05)) * 0.55
 
 
+def s_seam_rip():
+    """fabric seam tearing: stretched creak rising into a ripping zzzip (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    n = len(t)
+    zz = filt(noise(d), 900, 6000) * (0.55 + 0.45 * np.sign(np.sin(2 * np.pi * (60 + 140 * t / d) * t)))
+    e = np.minimum(1, t / 0.08) * (1 - t / d) ** 0.7
+    tone = sweep(300, 900, d, wave="saw") * 0.15 * np.exp(-t * 3)
+    return norm((zz + tone) * e) * 0.75
+
+
+def s_feather_burst():
+    """big soft pillow explosion: muffled pouf + long airy flutter tail (1.2 s)."""
+    d = 1.2
+    t = T(d)
+    pouf = np.sin(2 * np.pi * (70 + 80 * np.exp(-t * 25)) * t) * np.exp(-t * 10)
+    air = filt(noise(d), 300, 3000) * np.exp(-t * 5) * np.minimum(1, t / 0.01)
+    am = 0.6 + 0.4 * np.sin(2 * np.pi * 18 * t) ** 2
+    flut = filt(noise(d), 2000, 8000) * am * np.exp(-t * 2.2) * np.minimum(1, t / 0.15) * 0.35
+    return norm(pouf + 0.8 * air + flut) * 0.9
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
+
 
 
 
