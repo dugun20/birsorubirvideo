@@ -1,0 +1,43 @@
+{
+ "nn": 55,
+ "file": "rollo/out/rollo-55.mp4",
+ "title": "Country Ball Race – Who Wins? 🌍 #55",
+ "title_tpl": "Country Ball Race – Who Wins? 🌍 #{nn}",
+ "description": "Pick your country before the race starts! 🌍\n8 countries, 1 winner. Which one did you choose? 👇\nComment your country and subscribe for new races every day! 🏆\n\n#marblerace #countryballs #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, country race, country marble race, countryballs, ukraine, france, mexico, india",
+ "comment": "Which country did you pick? 🌍👇",
+ "theme": "christmas",
+ "world": "christmas",
+ "palette": null,
+ "start": "v",
+ "fmt": "country",
+ "parts": [
+  "funnel",
+  "windmill",
+  "sliders",
+  "spinners",
+  "scatter",
+  "bumpers",
+  "plinko",
+  "zigzag"
+ ],
+ "names": [
+  "UKRAINE",
+  "FRANCE",
+  "MEXICO",
+  "INDIA",
+  "JAPAN",
+  "SWEDEN",
+  "BRAZIL",
+  "TURKEY"
+ ],
+ "winner": "JAPAN",
+ "layout": 112909,
+ "seed": 2,
+ "first": 18.7,
+ "gap": 0.68,
+ "changes": 12,
+ "dur": 23.2,
+ "mb": 11.9,
+ "summary": "country race, world christmas, start v, parts funnel+windmill+sliders+spinners+scatter+bumpers+plinko+zigzag; JAPAN wins by 0.68s"
+}
