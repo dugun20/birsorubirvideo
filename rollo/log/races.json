@@ -1364,5 +1364,30 @@
   "seed": 10,
   "first": 13.0,
   "gap": 0.96
+ },
+ {
+  "nn": 58,
+  "title": "Which Color Wins This Marble Race? 🏁 #58",
+  "title_tpl": "Which Color Wins This Marble Race? 🏁 #{nn}",
+  "theme": "underwater",
+  "world": "underwater",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "spinners",
+   "bumpers",
+   "scatter",
+   "windmill",
+   "funnel",
+   "plinko",
+   "pads",
+   "split"
+  ],
+  "winner": "YELLOW",
+  "layout": 199806,
+  "seed": 13,
+  "first": 13.65,
+  "gap": 0.07
  }
 ]
