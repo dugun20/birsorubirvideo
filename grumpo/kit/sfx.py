@@ -2785,6 +2785,46 @@ def s_door_creak():
     return norm(np.nan_to_num(x) + 0.6 * bump, 0.7)
 
 
+def s_freefall():
+    """free-fall wind rushing past the ears: broadband roar with slow flutter (2 s, soft edges, overlap every 1.5 s)."""
+    d = 2.0
+    t = T(d)
+    x = filt(noise(d), 250, 1400) * (0.75 + 0.25 * np.sin(2 * np.pi * 5.3 * t)) + 0.35 * filt(noise(d), 1500, 4200) * (0.6 + 0.4 * np.sin(2 * np.pi * 8.1 * t))
+    return norm(x * np.minimum(1, np.minimum(t / 0.4, (d - t) / 0.4))) * 0.6
+
+
+def s_goose_honk():
+    """goose HONK: nasal double-reed tone that breaks upward then drops (0.34 s)."""
+    d = 0.34
+    t = T(d)
+    f = np.where(t < 0.07, 310 + 2400 * t, 480 - 330 * (t - 0.07))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.tanh(3 * np.sin(ph)) + 0.6 * np.sin(2 * ph + 0.6) + 0.4 * np.sin(3 * ph)
+    x = filt(x, 420, 3000) + 0.12 * filt(noise(d), 900, 3500)
+    return norm(x * np.minimum(1, t / 0.012) * np.clip((d - t) / 0.09, 0, 1))
+
+
+def s_chute_open():
+    """parachute snapping open: fabric crackle, big airy FWOOMP and rope creak (0.9 s)."""
+    d = 0.9
+    t = T(d)
+    x = filt(noise(d), 90, 500) * np.exp(-((t - 0.1) / 0.09) ** 2) * 1.6
+    x += 0.5 * filt(noise(d), 900, 5000) * np.exp(-t * 14)
+    x += np.sin(2 * np.pi * np.cumsum(60 + 90 * np.exp(-t * 14)) / SR) * np.exp(-t * 9)
+    x += 0.18 * filt(noise(d), 300, 1500) * (0.5 + 0.5 * np.sin(2 * np.pi * 17 * t)) * np.exp(-t * 4)
+    return norm(x)
+
+
+def s_castle_squash():
+    """heavy landing in an inflated bouncy castle: rubbery 'fwomp' + squeaky vinyl + air sigh (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    x = np.sin(2 * np.pi * np.cumsum(50 + 110 * np.exp(-t * 10)) / SR) * np.exp(-t * 7)
+    x += 0.45 * filt(noise(d), 200, 1100) * np.exp(-t * 8)
+    x += 0.16 * np.sin(2 * np.pi * np.cumsum(700 - 500 * t + 60 * np.sin(2 * np.pi * 23 * t)) / SR) * np.exp(-((t - 0.16) / 0.09) ** 2)
+    return norm(x)
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
