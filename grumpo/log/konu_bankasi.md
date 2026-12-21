@@ -122,6 +122,7 @@ her listeye 30+ yeni madde ekle.
 109. İkiz ev verandası (iki komşu ön kapı yan yana, ortada pencere pervazı, paspaslar, kapı zilleri, posta yarığı) ✔57
 110. Donmuş göl – buz balıkçılığı (yan görünüm + buz altı kesit: tek delik, su, göl tabanı; kar yığını, kovalar, uzakta balıkçı kulübesi) ✔59
 111. Noel arifesi salonu – ağaç köşesi (ışıklı ağaç + altında tek hediye, karlı pencere, sarkaçlı duvar saati, çoraplar) ✔60
+112. Karlı çatı + ev kesiti (tek tuğla baca + kesit kanal, uydu anteni, altta şömineli salon + ön kapı) ✔64
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
@@ -267,9 +268,10 @@ her listeye 30+ yeni madde ekle.
 141. Elektrik kesintisi – tek el feneri; karanlıkta sadece gözler, ışık kimdeyse öteki karanlıkta kazaya uğrar (1 şey, 2 kişi) ✔61
 142. Ağacın tepesine yıldızı kim takacak – tek tepe yıldızı; biri merdivenden, öteki dallardan yarışır (1 şey, 2 kişi) ✔62
 143. Tek yastık – yatma vakti; her kapışmada yastık daha çok tüy kaybeder, sonunda patlar (1 şey, 2 kişi) ✔63
+144. Tek baca – iki Noel Baba, aşağıdaki kakaoya kim önce inecek; Grumpo sıkışır, Nibbo ön kapıdan girer (1 şey, 2 kişi) ✔64
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
-- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme)
+- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma)
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
@@ -286,7 +288,7 @@ her listeye 30+ yeni madde ekle.
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
-- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58
+- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer)
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi)
@@ -298,7 +300,7 @@ her listeye 30+ yeni madde ekle.
 - 31 Ekim Cadılar Bayramı (kostüm, balkabağı, şeker)
 - 4. Perşembe Kasım – Thanksgiving (hindi, son dilim turta) ✔05 (2026: lades kemiği)
 - Kasım sonu Black Friday (indirim kapışması) ✔06 (2026: kepenk yarışı, %90 küçük TV)
-- 25 Aralık Christmas (ağaç süsleme, hediye, Noel Baba bacası) ✔60 (2026: hediyeye gece yarısından önce gizlice bakma)
+- 25 Aralık Christmas (ağaç süsleme, hediye, Noel Baba bacası) ✔60 (2026: hediyeye gece yarısından önce gizlice bakma) ✔62 ✔64 (2026: bacaya sıkışan Noel Baba Grumpo)
 - 31 Aralık Yılbaşı (havai fişek, geri sayım)
 - 14 Şubat Sevgililer Günü (çikolata kutusu, ikisi de aynı kişiye hediye almış — romantik değil, komik)
 - Şubat Super Bowl (atıştırmalık masası, kanepede yer)

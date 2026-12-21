@@ -2748,6 +2748,43 @@ def s_feather_burst():
     return norm(pouf + 0.8 * air + flut) * 0.9
 
 
+def s_rub_squeak():
+    """round body squeezed down a tight brick shaft: rubbery balloon-like squeak 'eeerk' (0.16 s)."""
+    n = int(SR * 0.16)
+    t = np.arange(n) / SR
+    f = 620 + 520 * (t / 0.16) + 60 * np.sin(2 * np.pi * 38 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.45 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph)
+    x *= 0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 74 * t))
+    e = np.minimum(1, t / 0.012) * np.minimum(1, (0.16 - t) / 0.04)
+    return norm(filt(x * e, 350, 5200), 0.6)
+
+
+def s_soot_fall():
+    """pile of soot dropping: soft low 'whumpf' + dry crumbly tail (1.0 s)."""
+    n = int(SR * 1.0)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(64)
+    low = np.sin(2 * np.pi * (52 + 60 * np.exp(-t * 18)) * t) * np.exp(-t * 9)
+    puff = filt(rng.standard_normal(n), 120, 900) * np.exp(-t * 6)
+    grain = filt(rng.standard_normal(n), 1800, 6500) * (rng.random(n) > 0.985) * np.exp(-t * 3.2) * 4
+    return norm(low * 1.2 + puff * 1.1 + filt(grain, 1200, 7000) * 0.9, 0.9)
+
+
+def s_door_creak():
+    """front door swinging open: latch-free wooden creak rising 'eeeek' + soft bump (0.5 s)."""
+    n = int(SR * 0.5)
+    t = np.arange(n) / SR
+    rate = 60 + 130 * (t / 0.5) ** 1.5
+    ph = np.cumsum(rate) / SR
+    pulses = (np.diff(np.floor(ph), prepend=0) > 0).astype(float)
+    k = np.arange(int(SR * 0.02)) / SR
+    ring = (np.sin(2 * np.pi * 780 * k) + 0.6 * np.sin(2 * np.pi * 1430 * k)) * np.exp(-k * 260)
+    x = np.convolve(pulses, ring)[:n] * np.sin(np.pi * np.minimum(1, t / 0.42)) ** 0.5
+    bump = np.sin(2 * np.pi * 90 * t) * np.exp(-np.abs(t - 0.42) * 40) * (t > 0.42)
+    return norm(np.nan_to_num(x) + 0.6 * bump, 0.7)
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
