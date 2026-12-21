@@ -2825,6 +2825,97 @@ def s_castle_squash():
     return norm(x)
 
 
+def s_laser_on():
+    """security lasers switching on: low 'VWOOM' rising into a buzzy hum (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    f = 90 + 130 * (1 - np.exp(-t * 9))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.tanh(3 * np.sin(ph)) * 0.6 + 0.4 * np.sin(2.01 * ph) + 0.3 * np.sin(8 * ph) * np.exp(-t * 6)
+    x = filt(x, 70, 2600) + 0.25 * filt(noise(d), 1500, 6000) * np.exp(-t * 16)
+    return norm(x * np.minimum(1, t / 0.03) * np.clip((d - t) / 0.45, 0, 1))
+
+
+def s_laser_hum():
+    """steady laser beam hum bed (1.1 s, soft edges, overlap every 0.9 s)."""
+    d = 1.1
+    t = T(d)
+    x = np.tanh(2 * np.sin(2 * np.pi * 120 * t)) * 0.5 + 0.4 * np.sin(2 * np.pi * 241 * t) + 0.12 * np.sin(2 * np.pi * 1450 * t) * (0.6 + 0.4 * np.sin(2 * np.pi * 9 * t))
+    return norm(filt(x, 90, 2600) * np.clip(t / 0.2, 0, 1) * np.clip((d - t) / 0.2, 0, 1), 0.35)
+
+
+def s_laser_sweep():
+    """laser beam sweeping past: doppler 'vwoo-wum' (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    f = 170 + 260 * np.exp(-((t - 0.2) / 0.1) ** 2)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.tanh(3 * np.sin(ph)) + 0.4 * np.sin(3 * ph)
+    return norm(filt(x, 120, 2800) * np.exp(-((t - 0.2) / 0.12) ** 2))
+
+
+def s_stone_grind():
+    """stone block sliding: low gritty rumble (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    x = filt(noise(d), 60, 420) * (0.7 + 0.3 * np.sign(np.sin(2 * np.pi * 31 * t))) + 0.25 * filt(noise(d), 900, 2600) * (0.5 + 0.5 * np.sin(2 * np.pi * 47 * t))
+    return norm(x * np.minimum(1, t / 0.03) * np.clip((d - t) / 0.08, 0, 1))
+
+
+def s_stone_tock():
+    """something turning to marble / stone on stone: dry heavy 'tock' (0.25 s)."""
+    d = 0.25
+    t = T(d)
+    x = np.sin(2 * np.pi * 330 * t) * np.exp(-t * 34) + 0.7 * np.sin(2 * np.pi * 870 * t) * np.exp(-t * 50) + 0.5 * np.sin(2 * np.pi * 120 * t) * np.exp(-t * 22)
+    return norm(x + 0.4 * filt(noise(d), 1500, 6000) * np.exp(-t * 120))
+
+
+def s_footstep():
+    """guard's heavy shoe on marble floor, with a little hall echo (0.4 s)."""
+    d = 0.4
+    n = int(SR * 0.4)
+    t = T(0.12)
+    c = np.sin(2 * np.pi * 95 * t) * np.exp(-t * 40) + 0.5 * filt(noise(0.12), 700, 3200) * np.exp(-t * 90)
+    x = np.zeros(n)
+    for dl, g in ((0, 1.0), (0.09, 0.28), (0.19, 0.12)):
+        i = int(dl * SR)
+        x[i:i + len(c)] += g * c[: n - i]
+    return norm(x)
+
+
+def s_prism():
+    """laser light splitting into a rainbow: airy glassy shimmer cloud, no melody (1.3 s)."""
+    d = 1.3
+    t = T(d)
+    x = np.zeros(len(t))
+    for k in range(26):
+        t0 = rng.uniform(0, 0.75)
+        f = rng.uniform(1700, 5200)
+        tt = np.maximum(0, t - t0)
+        x += (t >= t0) * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 7) * 0.4
+    x += 0.35 * filt(noise(d), 3000, 9000) * np.sin(np.pi * t / d) ** 2
+    return norm(x * np.minimum(1, t / 0.01) * np.clip((d - t) / 0.3, 0, 1))
+
+
+def s_siren():
+    """museum burglar alarm: harsh two-tone 'WEE-oo' (0.5 s, repeat every 0.5 s)."""
+    d = 0.5
+    t = T(d)
+    f = np.where(t < 0.25, 880, 620)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = filt(np.tanh(4 * np.sin(ph)) + 0.3 * np.sin(2 * ph), 350, 4000)
+    return norm(x * np.minimum(1, t / 0.01) * np.clip((d - t) / 0.02, 0, 1), 0.6)
+
+
+def s_glass_clang():
+    """big glass dome landing on stone: ringing glassy 'KLANNG' + low thump (1.1 s)."""
+    d = 1.1
+    t = T(d)
+    x = sum(a * np.sin(2 * np.pi * f * t + f) * np.exp(-t * k) for f, a, k in ((1180, 1, 4), (1875, 0.7, 5), (2930, 0.5, 7), (4210, 0.3, 10)))
+    x += 1.2 * np.sin(2 * np.pi * 70 * t) * np.exp(-t * 14) + 0.5 * filt(noise(d), 1000, 7000) * np.exp(-t * 60)
+    return norm(x * np.minimum(1, t / 0.002))
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

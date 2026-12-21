@@ -31,7 +31,7 @@ her listeye 30+ yeni madde ekle.
 19. Otopark ✔40 (sokak kenarı park yeri: iki sedan arası tek boşluk, yan görünüm)
 20. Lunapark ✔58 (gece çarpışan araba pisti: çizgili tente + tavan teli, lastik uç duvarlar, dönme dolap; tek çalışan araba + bozuk araba)
 21. Hayvanat bahçesi
-22. Müze (lazer güvenlik)
+22. Müze (lazer güvenlik) ✔66 (gece galerisi: tavan penceresi, minderli gizli düğmeli kaide, iki boş heykel kaidesi, alarm lambası, armut portresi)
 23. Restoran / garson masası ✔54 (gece; yuvarlak masa + beyaz örtü + mum, EXIT kapısı, sallanan mutfak kapısı)
 24. Fırın-pastane ✔42 (kapanış sonrası tezgâh: pirinç terazi, boş vitrin, sepetler)
 25. Dondurma arabası ✔50 (park yolu, çizgili şemsiyeli el arabası, araba altında uyuyan köpek)
@@ -215,8 +215,8 @@ her listeye 30+ yeni madde ekle.
 87. Sınavda kopya (yetişkin mizahı, hafif)
 88. Fotoğraf çekiminde göz kırpma
 89. Ressam modeli kıpırdıyor
-90. Heykel taklidi (müze)
-91. Lazer güvenlik sistemi
+90. Heykel taklidi (müze) ✔66 (bekçi feneri gelince mermere dönme, elmas meşale)
+91. Lazer güvenlik sistemi ✔66 (tek elmas, iki hırsız; süpüren ışınlardan senkron kaçış)
 92. Robot yapımı yarışı
 93. Bilim deneyi taşıyor
 94. Klonlama makinesi (çok nadir kalabalık istisnası)
@@ -271,6 +271,7 @@ her listeye 30+ yeni madde ekle.
 143. Tek yastık – yatma vakti; her kapışmada yastık daha çok tüy kaybeder, sonunda patlar (1 şey, 2 kişi) ✔63
 144. Tek baca – iki Noel Baba, aşağıdaki kakaoya kim önce inecek; Grumpo sıkışır, Nibbo ön kapıdan girer (1 şey, 2 kişi) ✔64
 145. Tek paraşüt – iki paraşütçü; açma kolunu koparırken çanta kaçar, uçabilen kaz kazanır (1 şey, 2 kişi) ✔65
+146. Tek elmas – iki müze hırsızı; lazer, bekçi, gökkuşağı alarmı; sonunda kendileri sergilenir (1 şey, 2 kişi) ✔66
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma)
@@ -283,7 +284,7 @@ her listeye 30+ yeni madde ekle.
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz)
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41 ✔60 (+ sayaç saat 11:57→12:00: hediyeye gizlice bakma)
-- K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş)
+- K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş) ✔66 (müze soygunu: lazerler + bekçi feneri)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
 - N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma)
 - O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
@@ -292,7 +293,7 @@ her listeye 30+ yeni madde ekle.
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer)
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar)
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır)
