@@ -1389,5 +1389,28 @@
   "seed": 13,
   "first": 13.65,
   "gap": 0.07
+ },
+ {
+  "nn": 59,
+  "title": "Country Marble Race! Pick Your Country 🌍 #59",
+  "title_tpl": "Country Marble Race! Pick Your Country 🌍 #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "v",
+  "fmt": "country",
+  "parts": [
+   "windmill",
+   "sliders",
+   "scatter",
+   "spinners",
+   "split",
+   "zigzag"
+  ],
+  "winner": "MEXICO",
+  "layout": 170118,
+  "seed": 13,
+  "first": 16.57,
+  "gap": 0.48
  }
 ]

@@ -1,0 +1,41 @@
+{
+ "nn": 59,
+ "file": "rollo/out/rollo-59.mp4",
+ "title": "Country Marble Race! Pick Your Country 🌍 #59",
+ "title_tpl": "Country Marble Race! Pick Your Country 🌍 #{nn}",
+ "description": "Pick your country before the race starts! 🌍\n8 countries, 1 winner. Which one did you choose? 👇\nComment your country and subscribe for new races every day! 🏆\n\n#marblerace #countryballs #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, country race, country marble race, countryballs, japan, ukraine, argentina, mexico",
+ "comment": "Which country did you pick? 🌍👇",
+ "theme": "football",
+ "world": "football",
+ "palette": null,
+ "start": "v",
+ "fmt": "country",
+ "parts": [
+  "windmill",
+  "sliders",
+  "scatter",
+  "spinners",
+  "split",
+  "zigzag"
+ ],
+ "names": [
+  "JAPAN",
+  "UKRAINE",
+  "ARGENTINA",
+  "MEXICO",
+  "GERMANY",
+  "FRANCE",
+  "USA",
+  "SWEDEN"
+ ],
+ "winner": "MEXICO",
+ "layout": 170118,
+ "seed": 13,
+ "first": 16.57,
+ "gap": 0.48,
+ "changes": 6,
+ "dur": 21.1,
+ "mb": 10.6,
+ "summary": "country race, world football, start v, parts windmill+sliders+scatter+spinners+split+zigzag; MEXICO wins by 0.48s"
+}
