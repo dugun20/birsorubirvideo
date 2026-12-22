@@ -45,7 +45,7 @@ her listeye 30+ yeni madde ekle.
 33. Futbol sahası / penaltı
 34. Basketbol potası
 35. Buz pateni pisti ✔32
-36. Kayak teleferiği
+36. Kayak teleferiği ✔67 (gün batımında telesiyej alt istasyonu: yatay bullwheel + direk, ön/arka halat, kırmızı LOAD çizgisi, kar platformu + çukurda kar yığını, slope'ta direk kulesi)
 37. Kamp ateşi gecesi ✔17
 38. Balıkçı iskelesi ✔24
 39. Tekne / göl
@@ -272,6 +272,7 @@ her listeye 30+ yeni madde ekle.
 144. Tek baca – iki Noel Baba, aşağıdaki kakaoya kim önce inecek; Grumpo sıkışır, Nibbo ön kapıdan girer (1 şey, 2 kişi) ✔64
 145. Tek paraşüt – iki paraşütçü; açma kolunu koparırken çanta kaçar, uçabilen kaz kazanır (1 şey, 2 kişi) ✔65
 146. Tek elmas – iki müze hırsızı; lazer, bekçi, gökkuşağı alarmı; sonunda kendileri sergilenir (1 şey, 2 kişi) ✔66
+147. Kapanıştan önce tek kişilik son telesiyej sandalyesi – her turda saat 1 dk ilerler, sandalye boş gider (1 şey, 2 kişi) ✔67
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma)
@@ -288,14 +289,14 @@ her listeye 30+ yeni madde ekle.
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
 - N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma)
 - O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
-- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar)
+- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar) ✔67 (tek telesiyej sandalyesi her turda geri gelir: kilitlenen kayaklar → sökülen bere/tetherball → paylaşım; + saat 4:57→5:00)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer)
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz)
-- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59
+- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler)
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır)
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı)
 
