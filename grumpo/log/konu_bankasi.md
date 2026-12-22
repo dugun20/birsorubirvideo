@@ -124,6 +124,7 @@ her listeye 30+ yeni madde ekle.
 111. Noel arifesi salonu – ağaç köşesi (ışıklı ağaç + altında tek hediye, karlı pencere, sarkaçlı duvar saati, çoraplar) ✔60
 112. Karlı çatı + ev kesiti (tek tuğla baca + kesit kanal, uydu anteni, altta şömineli salon + ön kapı) ✔64
 113. Gökyüzü – serbest düşüş (akan bulutlar, perspektif tarlalar, pervaneli uçak; iniş: çayırda şişme kale) ✔65
+114. AVM koridoru – jetonlu masaj koltuğu (yan görünüm: kırmızı masaj koltuğu + kolçakta jeton yuvalı 5 çubuklu seviye konsolu + koltuk altına klipsli spiral kablolu kumanda; solda saksıda dev deve tabanı bitkisi, sağda dilek çeşmesi; ikonlu ayakkabı/kafe vitrinleri, parlak fayans) ✔68
 
 ## ÇATIŞMA (ne için kapışıyorlar / ne oluyor)
 1. Havuza girme yasağı ✔01
@@ -273,6 +274,7 @@ her listeye 30+ yeni madde ekle.
 145. Tek paraşüt – iki paraşütçü; açma kolunu koparırken çanta kaçar, uçabilen kaz kazanır (1 şey, 2 kişi) ✔65
 146. Tek elmas – iki müze hırsızı; lazer, bekçi, gökkuşağı alarmı; sonunda kendileri sergilenir (1 şey, 2 kişi) ✔66
 147. Kapanıştan önce tek kişilik son telesiyej sandalyesi – her turda saat 1 dk ilerler, sandalye boş gider (1 şey, 2 kişi) ✔67
+148. Tek jetonlu masaj koltuğu – biri oturur, öteki gizlice kablolu kumandayla seviyeyi artırır (1 şey, 2 kişi) ✔68
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma)
@@ -283,7 +285,7 @@ her listeye 30+ yeni madde ekle.
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
-- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz)
+- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz) ✔68 (masaj koltuğu: Nibbo bitkinin arkasından kumandayla seviyeyi artırır, Grumpo koltuğun bozulduğunu sanır)
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41 ✔60 (+ sayaç saat 11:57→12:00: hediyeye gizlice bakma)
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş) ✔66 (müze soygunu: lazerler + bekçi feneri)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
@@ -293,7 +295,7 @@ her listeye 30+ yeni madde ekle.
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer)
-- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62
+- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır)
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler)

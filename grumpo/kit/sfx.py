@@ -2916,6 +2916,39 @@ def s_glass_clang():
     return norm(x * np.minimum(1, t / 0.002))
 
 
+def s_massage():
+    """massage-chair motor: low buzzy hum with a kneading pulse (0.95 s, loops; pitch = intensity)."""
+    d = 0.95
+    t = T(d)
+    f = 62 + 4 * np.sin(2 * np.pi * 1.6 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.tanh(2.2 * np.sin(ph)) + 0.35 * np.sin(2 * ph) + 0.25 * filt(noise(d), 200, 1400)
+    x *= 0.7 + 0.3 * np.sin(2 * np.pi * 9 * t) ** 2
+    x *= np.minimum(1, t / 0.06) * np.minimum(1, (d - t) / 0.06)
+    return norm(filt(x, 40, 3000)) * 0.4
+
+
+def s_ahh():
+    """contented 'aaahh' sigh: soft voiced vowel with falling pitch + breath."""
+    d = 0.9
+    t = T(d)
+    f0 = 190 * (1 - 0.25 * t / d) * (1 + 0.012 * np.sin(2 * np.pi * 6 * t))
+    ph = 2 * np.pi * np.cumsum(f0) / SR
+    src = sum(np.sin(k * ph) / k for k in range(1, 14))
+    v = filt(src, 600, 1300) * 1.0 + filt(src, 1000, 1500) * 0.6 + filt(src, 2300, 2900) * 0.25
+    v += 0.25 * filt(noise(d), 800, 3500)
+    e = np.minimum(1, t / 0.08) * (1 - t / d) ** 1.3
+    return norm(v * e) * 0.55
+
+
+def s_flick():
+    """thumb flicking a coin: sharp tick + tiny ring."""
+    d = 0.25
+    t = T(d)
+    x = filt(noise(d), 2500, 9000) * np.exp(-t * 200) + 0.4 * np.sin(2 * np.pi * 3400 * t) * np.exp(-t * 25)
+    return norm(x) * 0.5
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
