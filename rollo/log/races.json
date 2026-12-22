@@ -1412,5 +1412,29 @@
   "seed": 13,
   "first": 16.57,
   "gap": 0.48
+ },
+ {
+  "nn": 60,
+  "title": "Satisfying Marble Race – Who Wins? 🔴🟢🔵 #60",
+  "title_tpl": "Satisfying Marble Race – Who Wins? 🔴🟢🔵 #{nn}",
+  "theme": "christmas",
+  "world": "christmas",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "pads",
+   "plinko",
+   "windmill",
+   "bumpers",
+   "funnel",
+   "zigzag",
+   "spinners"
+  ],
+  "winner": "ORANGE",
+  "layout": 401120,
+  "seed": 9,
+  "first": 18.49,
+  "gap": 1.08
  }
 ]
