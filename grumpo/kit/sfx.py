@@ -2949,6 +2949,54 @@ def s_flick():
     return norm(x) * 0.5
 
 
+def s_towel_whip():
+    """towel snapped like a whip then slapping flat on a cushion (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    x = filt(noise(d), 600, 5000) * np.exp(-((t - 0.05) / 0.04) ** 2) * 0.7
+    k = t >= 0.12
+    tt = t[k] - 0.12
+    x[k] += filt(noise(d)[: k.sum()], 1500, 9000) * np.exp(-tt * 90) * 2.0
+    k2 = t >= 0.2
+    t2 = t[k2] - 0.2
+    x[k2] += (filt(noise(d)[: k2.sum()], 200, 2000) * 1.2 + 0.6 * np.sin(2 * np.pi * 110 * t2)) * np.exp(-t2 * 30)
+    return norm(x) * 0.75
+
+
+def s_inflate():
+    """vinyl inflatable stretching as air goes in: squeaky rising rub (0.3 s)."""
+    d = 0.3
+    t = T(d)
+    f = 380 + 500 * (t / d) ** 1.5
+    x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.3 * (0.5 + 0.5 * np.sin(2 * np.pi * 31 * t) ** 2)
+    x = filt(x, 300, 3500) + 0.25 * filt(noise(d), 2000, 6000)
+    return norm(x * env(len(t), 0.03, curve=1.5)) * 0.45
+
+
+def s_balloon_pop():
+    """big inflatable bursting: sharp crack + rubbery boom (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    x = filt(noise(d), 800, 9000) * np.exp(-t * 55) * 1.6
+    x += np.sin(2 * np.pi * (90 - 40 * t) * t) * np.exp(-t * 9) * 0.9
+    x += filt(noise(d), 100, 600) * np.exp(-t * 12) * 0.6
+    return norm(x) * 0.9
+
+
+def s_clam_snap():
+    """folding sun lounger slamming shut: metal hinge clack + cushion thump + rattle (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    x = filt(noise(d), 2000, 8000) * np.exp(-t * 70) * 1.5
+    x += np.sin(2 * np.pi * 1350 * t) * np.exp(-t * 25) * 0.4 + np.sin(2 * np.pi * 2100 * t) * np.exp(-t * 30) * 0.25
+    x += (filt(noise(d), 80, 500) * 1.4 + np.sin(2 * np.pi * 70 * t)) * np.exp(-t * 14) * 0.8
+    k = t >= 0.12
+    tt = t[k] - 0.12
+    x[k] += filt(noise(d)[: k.sum()], 1500, 6000) * (np.sin(2 * np.pi * 28 * tt) > 0.6) * np.exp(-tt * 9) * 0.5
+    return norm(x) * 0.9
+
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
