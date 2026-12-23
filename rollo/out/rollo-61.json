@@ -1,0 +1,43 @@
+{
+ "nn": 61,
+ "file": "rollo/out/rollo-61.mp4",
+ "title": "Pick Your Country! WHO WINS? 🏆 #61",
+ "title_tpl": "Pick Your Country! WHO WINS? 🏆 #{nn}",
+ "description": "Pick your country before the race starts! 🌍\n8 countries, 1 winner. Which one did you choose? 👇\nComment your country and subscribe for new races every day! 🏆\n\n#marblerace #countryballs #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, country race, country marble race, countryballs, japan, canada, india, germany",
+ "comment": "Which country did you pick? 🌍👇",
+ "theme": "football",
+ "world": "football",
+ "palette": null,
+ "start": "v",
+ "fmt": "country",
+ "parts": [
+  "plinko",
+  "sliders",
+  "spinners",
+  "split",
+  "scatter",
+  "windmill",
+  "bumpers",
+  "funnel"
+ ],
+ "names": [
+  "JAPAN",
+  "CANADA",
+  "INDIA",
+  "GERMANY",
+  "TURKEY",
+  "BRAZIL",
+  "USA",
+  "SWEDEN"
+ ],
+ "winner": "SWEDEN",
+ "layout": 112544,
+ "seed": 6,
+ "first": 12.72,
+ "gap": 0.14,
+ "changes": 12,
+ "dur": 17.2,
+ "mb": 9.3,
+ "summary": "country race, world football, start v, parts plinko+sliders+spinners+split+scatter+windmill+bumpers+funnel; SWEDEN wins by 0.14s"
+}
