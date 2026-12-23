@@ -1461,5 +1461,29 @@
   "seed": 6,
   "first": 12.72,
   "gap": 0.14
+ },
+ {
+  "nn": 62,
+  "title": "Pick Your Color! WHO WINS? 🏆 Marble Race #62",
+  "title_tpl": "Pick Your Color! WHO WINS? 🏆 Marble Race #{nn}",
+  "theme": "desert",
+  "world": "desert",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "funnel",
+   "zigzag",
+   "split",
+   "sliders",
+   "scatter",
+   "windmill",
+   "bumpers"
+  ],
+  "winner": "YELLOW",
+  "layout": 240046,
+  "seed": 10,
+  "first": 14.62,
+  "gap": 0.25
  }
 ]
