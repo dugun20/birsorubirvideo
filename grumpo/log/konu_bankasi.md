@@ -25,7 +25,7 @@ her listeye 30+ yeni madde ekle.
 13. Süpermarket reyonu ✔19
 14. Spor salonu ✔23
 15. Asansör ✔11
-16. Uzay istasyonu
+16. Uzay istasyonu ✔71 (modül kesiti: Dünya pencereli, tutunma barları, yemek dolabı, su küresinde japon balığı, alt güverte boruları)
 17. Kütüphane ✔15
 18. Çamaşırhane ✔18
 19. Otopark ✔40 (sokak kenarı park yeri: iki sedan arası tek boşluk, yan görünüm)
@@ -277,6 +277,7 @@ her listeye 30+ yeni madde ekle.
 147. Kapanıştan önce tek kişilik son telesiyej sandalyesi – her turda saat 1 dk ilerler, sandalye boş gider (1 şey, 2 kişi) ✔67
 148. Tek jetonlu masaj koltuğu – biri oturur, öteki gizlice kablolu kumandayla seviyeyi artırır (1 şey, 2 kişi) ✔68
 149. Son şezlong – sabah 6'da havlu ile yer kapma; her 'rezervasyon' bir öncekinden büyük, sonunda şezlong bozuk çıkar (1 şey, 2 kişi) ✔69
+150. Uzayda son yemek paketi – sıfır yerçekimi: çekişme döndürür, itiş iki yana fırlatır, sıkılan paket roket olur (1 şey, 2 kişi) ✔71
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
@@ -292,6 +293,7 @@ her listeye 30+ yeni madde ekle.
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş) ✔66 (müze soygunu: lazerler + bekçi feneri)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
 - N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma)
+- P. Fizik ters teper: her hamle eşit ve zıt tepki doğurur (sıfır yerçekimi, kaygan zemin, yay…) ✔71 (uzay: çekişme → fırıldak, itiş → zıt duvarlar, sıkma → roket, fırlatma → bumerang)
 - O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar) ✔67 (tek telesiyej sandalyesi her turda geri gelir: kilitlenen kayaklar → sökülen bere/tetherball → paylaşım; + saat 4:57→5:00)
 
@@ -299,7 +301,7 @@ her listeye 30+ yeni madde ekle.
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer)
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır)
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar)
-- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz)
+- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler)
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol)
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır)
