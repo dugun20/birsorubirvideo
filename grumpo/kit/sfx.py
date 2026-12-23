@@ -3052,6 +3052,28 @@ def s_ref_whistle():
 
 
 
+def s_mirage():
+    """dreamy wobbly shimmer for a desert mirage: detuned vibrato glass tones + airy noise (1.4 s)."""
+    d = 1.4
+    t = T(d)
+    x = np.zeros(len(t))
+    for f0, ph in ((880, 0.0), (1320, 1.3), (1760, 2.1)):
+        f = f0 * (1 + 0.035 * np.sin(2 * np.pi * 6.5 * t + ph))
+        x += np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.6 + 0.4 * np.sin(2 * np.pi * 3 * t + ph))
+    x += 0.35 * filt(noise(d), 3000, 9000) * (0.5 + 0.5 * np.sin(2 * np.pi * 9 * t))
+    sw = np.sin(np.pi * t / d) ** 1.2
+    return norm(x * sw) * 0.45
+
+
+def s_sand_plunge():
+    """body diving into soft sand: muffled thump + gritty spray (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    thump = np.sin(2 * np.pi * np.cumsum(140 - 80 * t / d) / SR) * np.exp(-t * 14)
+    grit = filt(noise(d), 1200, 7000) * np.exp(-t * 6) * (0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 31 * t)))
+    return norm(thump + 0.7 * grit) * 0.8
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

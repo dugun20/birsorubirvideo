@@ -53,7 +53,7 @@ her listeye 30+ yeni madde ekle.
 41. Bahçe / sebze tarhı ✔26
 42. Sera
 43. Çiftlik / ahır
-44. Çöl / vaha
+44. Çöl / vaha ✔72 (öğle sıcağı, yan görünüm: puslu kızıl tepeler, kum tepeleri, ısı dalgaları, yuvarlak fıçı kaktüs, sol önde kum tepeciği, kesitte kum katmanları + fosil balık)
 45. Orman patikası
 46. Mağara
 47. Volkan eteği
@@ -278,10 +278,11 @@ her listeye 30+ yeni madde ekle.
 148. Tek jetonlu masaj koltuğu – biri oturur, öteki gizlice kablolu kumandayla seviyeyi artırır (1 şey, 2 kişi) ✔68
 149. Son şezlong – sabah 6'da havlu ile yer kapma; her 'rezervasyon' bir öncekinden büyük, sonunda şezlong bozuk çıkar (1 şey, 2 kişi) ✔69
 150. Uzayda son yemek paketi – sıfır yerçekimi: çekişme döndürür, itiş iki yana fırlatır, sıkılan paket roket olur (1 şey, 2 kişi) ✔71
+151. Çölde son yudum su – tek şişe; serap ile kandırma, kaktüs etrafında kovalamaca, su kuma akar, son damla buharlaşır (1 şey, 2 kişi) ✔72
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
-- B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
+- B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02 ✔72 (kılık yerine serap ipucu: serap → kum tepesine dalış → kaktüs etrafında 1.5 tur kovalamaca → kör sarılma)
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama) ✔69 (şezlong rezervasyonu: havlu → simit → kendisi → dev şişme flamingo)
@@ -300,7 +301,7 @@ her listeye 30+ yeni madde ekle.
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer)
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır)
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar)
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler)
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol)
