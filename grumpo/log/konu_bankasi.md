@@ -42,7 +42,7 @@ her listeye 30+ yeni madde ekle.
 30. Benzin istasyonu ✔56 (gece market içi: sosis ızgarası + hız düğmesi, cips rafı, slush makinesi)
 31. Bowling salonu ✔28
 32. Golf sahası ✔31
-33. Futbol sahası / penaltı
+33. Futbol sahası / penaltı ✔70 (park sahası, ön görünüm kale + file, reklam panoları, çizgili çim, penaltı noktası)
 34. Basketbol potası
 35. Buz pateni pisti ✔32
 36. Kayak teleferiği ✔67 (gün batımında telesiyej alt istasyonu: yatay bullwheel + direk, ön/arka halat, kırmızı LOAD çizgisi, kar platformu + çukurda kar yığını, slope'ta direk kulesi)
@@ -193,7 +193,7 @@ her listeye 30+ yeni madde ekle.
 63. Koşu bandı hız savaşı ✔23
 64. Yoga pozu rekabeti
 65. Maratonda kestirme
-66. Penaltı atışı
+66. Penaltı atışı ✔70 (kaleci Grumpo vs penaltıcı Nibbo; Grumpo topu tutup sevinçle geri sıçrayınca kendi filesine girer)
 67. Basket atışı
 68. Bowling'de son atış ✔28 (taklitçi Nibbo ile bowling ritüeli)
 69. Golf topu suya düşüyor ✔31
@@ -279,12 +279,12 @@ her listeye 30+ yeni madde ekle.
 149. Son şezlong – sabah 6'da havlu ile yer kapma; her 'rezervasyon' bir öncekinden büyük, sonunda şezlong bozuk çıkar (1 şey, 2 kişi) ✔69
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
-- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma)
+- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama) ✔69 (şezlong rezervasyonu: havlu → simit → kendisi → dev şişme flamingo)
-- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT)
+- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz) ✔68 (masaj koltuğu: Nibbo bitkinin arkasından kumandayla seviyeyi artırır, Grumpo koltuğun bozulduğunu sanır)
@@ -301,7 +301,7 @@ her listeye 30+ yeni madde ekle.
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler)
-- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır)
+- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol)
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır)
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)

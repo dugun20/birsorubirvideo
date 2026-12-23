@@ -2997,6 +2997,61 @@ def s_clam_snap():
 
 
 
+def s_kick():
+    """football kick: leather slap + low thump (0.35 s)."""
+    d = 0.35
+    t = T(d)
+    x = filt(noise(d), 600, 5000) * np.exp(-t * 90) * 1.4
+    x += np.sin(2 * np.pi * (140 - 80 * t) * t) * np.exp(-t * 22) * 1.1
+    x += filt(noise(d), 80, 400) * np.exp(-t * 30) * 0.6
+    return norm(x) * 0.9
+
+
+def s_ball_bounce():
+    """football bouncing on a head / ground: hollow 'bomf' (0.3 s)."""
+    d = 0.3
+    t = T(d)
+    x = np.sin(2 * np.pi * (220 - 160 * t) * t) * np.exp(-t * 18)
+    x += filt(noise(d), 300, 2500) * np.exp(-t * 80) * 0.6
+    return norm(x) * 0.85
+
+
+def s_glove_catch():
+    """goalkeeper gloves clamping a ball: padded smack + squeak (0.4 s)."""
+    d = 0.4
+    t = T(d)
+    x = filt(noise(d), 400, 4000) * np.exp(-t * 60) * 1.3
+    x += np.sin(2 * np.pi * (110 - 40 * t) * t) * np.exp(-t * 16) * 0.9
+    k = t > 0.05
+    x[k] += np.sin(2 * np.pi * 1600 * (t[k] - 0.05)) * np.exp(-(t[k] - 0.05) * 30) * 0.15
+    return norm(x) * 0.9
+
+
+def s_net_swish():
+    """body/ball hitting a goal net: rope swish + rattle of the frame (0.8 s)."""
+    d = 0.8
+    t = T(d)
+    sw = np.minimum(1, t / 0.02) * np.exp(-t * 5)
+    x = filt(noise(d), 1500, 7000) * sw * 0.9
+    x += filt(noise(d), 200, 900) * np.exp(-t * 9) * (0.6 + 0.4 * np.sin(2 * np.pi * 14 * t)) * 0.7
+    x += np.sin(2 * np.pi * 900 * t) * np.exp(-t * 12) * 0.08
+    return norm(x) * 0.85
+
+
+def s_ref_whistle():
+    """referee whistle: two sharp trilled peeps (0.9 s)."""
+    out = []
+    for d, gap in ((0.22, 0.08), (0.5, 0.1)):
+        t = T(d)
+        trill = 1 + 0.035 * np.sign(np.sin(2 * np.pi * 38 * t))
+        ph = 2 * np.pi * np.cumsum(2900 * trill) / SR
+        x = np.sin(ph) + 0.3 * np.sin(2 * ph) + 0.12 * filt(noise(d), 2000, 6000)
+        out.append(x * env(len(t), 0.01, curve=0.35))
+        out.append(np.zeros(int(SR * gap)))
+    return norm(cat(*out)) * 0.6
+
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
