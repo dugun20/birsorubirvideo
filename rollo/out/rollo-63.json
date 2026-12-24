@@ -1,0 +1,43 @@
+{
+ "nn": 63,
+ "file": "rollo/out/rollo-63.mp4",
+ "title": "Which Country Wins? 🌍 Marble Race #63",
+ "title_tpl": "Which Country Wins? 🌍 Marble Race #{nn}",
+ "description": "Pick your country before the race starts! 🌍\n8 countries, 1 winner. Which one did you choose? 👇\nComment your country and subscribe for new races every day! 🏆\n\n#marblerace #countryballs #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, country race, country marble race, countryballs, usa, mexico, nigeria, argentina",
+ "comment": "Which country did you pick? 🌍👇",
+ "theme": "football",
+ "world": "football",
+ "palette": null,
+ "start": "v",
+ "fmt": "country",
+ "parts": [
+  "funnel",
+  "pads",
+  "windmill",
+  "plinko",
+  "sliders",
+  "scatter",
+  "zigzag",
+  "bumpers"
+ ],
+ "names": [
+  "USA",
+  "MEXICO",
+  "NIGERIA",
+  "ARGENTINA",
+  "SWEDEN",
+  "CANADA",
+  "SPAIN",
+  "JAPAN"
+ ],
+ "winner": "USA",
+ "layout": 688840,
+ "seed": 2,
+ "first": 18.81,
+ "gap": 0.61,
+ "changes": 6,
+ "dur": 23.3,
+ "mb": 10.4,
+ "summary": "country race, world football, start v, parts funnel+pads+windmill+plinko+sliders+scatter+zigzag+bumpers; USA wins by 0.61s"
+}

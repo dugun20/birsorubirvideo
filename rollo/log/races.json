@@ -1485,5 +1485,30 @@
   "seed": 10,
   "first": 14.62,
   "gap": 0.25
+ },
+ {
+  "nn": 63,
+  "title": "Which Country Wins? 🌍 Marble Race #63",
+  "title_tpl": "Which Country Wins? 🌍 Marble Race #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "v",
+  "fmt": "country",
+  "parts": [
+   "funnel",
+   "pads",
+   "windmill",
+   "plinko",
+   "sliders",
+   "scatter",
+   "zigzag",
+   "bumpers"
+  ],
+  "winner": "USA",
+  "layout": 688840,
+  "seed": 2,
+  "first": 18.81,
+  "gap": 0.61
  }
 ]
