@@ -3074,6 +3074,42 @@ def s_sand_plunge():
     return norm(thump + 0.7 * grit) * 0.8
 
 
+
+def s_bike_bell():
+    """bicycle bell 'ring-ring': two bright metallic trills (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    x = np.zeros_like(t)
+    for t0 in (0.0, 0.3):
+        k = t - t0
+        m = k >= 0
+        kk = np.where(m, k, 0)
+        trill = 0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 34 * kk))
+        tone = sum(a * np.sin(2 * np.pi * f * kk) for f, a in [(2640, 1), (3960, 0.5), (5300, 0.25), (1980, 0.3)])
+        x += np.where(m, tone * trill * np.exp(-kk * 9) * np.minimum(1, kk / 0.002), 0)
+    return norm(x) * 0.8
+
+
+def s_tire_hiss():
+    """tyre going flat: sharp 'PSSSHH' air hiss fading (0.8 s)."""
+    d = 0.8
+    t = T(d)
+    x = filt(noise(d), 2500, 11000) * np.exp(-t * 3.2) * np.minimum(1, t / 0.01)
+    x += 0.3 * filt(noise(d), 600, 2000) * np.exp(-t * 8)
+    return norm(x) * 0.75
+
+
+def s_chain_whir():
+    """bike freewheel / chain spinning very fast: rapid ticking whir (0.8 s)."""
+    d = 0.8
+    t = T(d)
+    rate = 18 + 60 * t / d
+    ph = np.cumsum(rate) / SR
+    ticks = (np.sin(2 * np.pi * ph) > 0.92).astype(float)
+    x = filt(ticks, 1500, 7000) + 0.25 * filt(noise(d), 400, 2500)
+    return norm(x * np.minimum(1, t / 0.05) * (1 - 0.4 * t / d)) * 0.7
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

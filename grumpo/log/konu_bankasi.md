@@ -93,7 +93,7 @@ her listeye 30+ yeni madde ekle.
 81. Taksi ✔46 (karlı gece sokağı, sürgülü kapılı robotaksi, kar yığınları)
 82. Trafik sıkışıklığı
 83. Araba yıkama
-84. Bisiklet yolu
+84. Bisiklet yolu ✔74 (şehir kaldırımında paylaşımlı bisiklet istasyonu: dok direkleri yeşil/kırmızı ışıklı, pompa istasyonu, ikonlu dükkân cepheleri, yol + yer altı kesiti)
 85. Kayak atlama rampası
 86. Sörf / dalga
 87. Su parkı kaydırağı
@@ -280,6 +280,7 @@ her listeye 30+ yeni madde ekle.
 150. Uzayda son yemek paketi – sıfır yerçekimi: çekişme döndürür, itiş iki yana fırlatır, sıkılan paket roket olur (1 şey, 2 kişi) ✔71
 151. Çölde son yudum su – tek şişe; serap ile kandırma, kaktüs etrafında kovalamaca, su kuma akar, son damla buharlaşır (1 şey, 2 kişi) ✔72
 152. Buz gibi denizde tek kişilik minik buz kütlesi – tahterevalli gibi eğilir, çatlayıp ikiye bölünür, ağır olanın yarısı batar (1 şey, 2 kişi) ✔73
+153. Son kalan tek paylaşımlı bisiklet – biri kapar, öteki 'yardım' bahanesiyle sabote eder (pompa, yağ, rampa), her yardım binene yarar (1 şey, 2 kişi) ✔74
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
@@ -294,7 +295,7 @@ her listeye 30+ yeni madde ekle.
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41 ✔60 (+ sayaç saat 11:57→12:00: hediyeye gizlice bakma)
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş) ✔66 (müze soygunu: lazerler + bekçi feneri)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
-- N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma)
+- N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma) ✔74 (bisiklet: pompa → dev balon teker, yağ → roket hız, rampa → takla; sabotajcı dokta kilitlenir)
 - P. Fizik ters teper: her hamle eşit ve zıt tepki doğurur (sıfır yerçekimi, kaygan zemin, yay…) ✔71 (uzay: çekişme → fırıldak, itiş → zıt duvarlar, sıkma → roket, fırlatma → bumerang)
 - Q. Tepenin kralı: tek küçük yeri biri tutar, öteki her seferinde farklı yolla geri çıkar; yerin kendisi her hamlede değişir (eğilir, çatlar, bölünür, batar) ✔73 (buz kütlesi: göbek atışı → tahterevalli mancınığı → çatlama/bölünme → batan yarı → alttan kaldırıp 'tekne' olma)
 - O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
@@ -302,7 +303,7 @@ her listeye 30+ yeni madde ekle.
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer) ✔73 (güneş gözlüğüyle Grumpo'nun kafasındaki buz kütlesinde uzanır, Grumpo onu tekne gibi taşır)
-- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır)
+- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır) ✔74 (Nibbo boş bisiklet dokunda kilitli kalır, Grumpo zil çalıp gider)
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler)
