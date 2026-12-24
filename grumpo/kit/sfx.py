@@ -3110,6 +3110,52 @@ def s_chain_whir():
     return norm(x * np.minimum(1, t / 0.05) * (1 - 0.4 * t / d)) * 0.7
 
 
+def s_snuff():
+    """candle flame going out: soft 'pff' + tiny wick sizzle (0.35 s)."""
+    d = 0.35
+    t = T(d)
+    x = filt(noise(d), 300, 2500) * np.exp(-t * 18) * np.minimum(1, t / 0.006)
+    x += 0.35 * filt(noise(d), 4000, 9000) * np.exp(-((t - 0.12) / 0.07) ** 2)
+    return norm(x) * 0.55
+
+
+def s_relight():
+    """trick candle magically re-lighting: match-strike scratch + bright rising sparkle 'fwip-ting' (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    x = 0.8 * filt(noise(d), 1500, 7000) * np.exp(-t * 30) * np.minimum(1, t / 0.004)
+    x += 0.5 * filt(noise(d), 300, 1800) * np.exp(-((t - 0.06) / 0.05) ** 2)
+    sp = sweep(900, 2600, 0.18, wave="tri")
+    x[:len(sp)] += 0.35 * sp * np.linspace(0, 1, len(sp))
+    for k, (st, f) in enumerate(((0.14, 2637), (0.2, 3520), (0.27, 4186))):
+        s = int(st * SR)
+        tt = np.arange(len(x) - s) / SR
+        x[s:] += 0.3 * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 9)
+    return norm(x) * 0.7
+
+
+def s_party_horn():
+    """party blower: buzzy kazoo 'BRRRT' while the paper tongue unrolls + crinkle (0.55 s)."""
+    d = 0.55
+    t = T(d)
+    f = 310 + 40 * np.sin(2 * np.pi * 6 * t) + 60 * t / d
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.tanh(5 * np.sin(ph)) * (0.7 + 0.3 * np.sin(2 * np.pi * 31 * t))
+    x = filt(x, 250, 4500) + 0.25 * filt(noise(d), 2500, 8000) * (np.sin(2 * np.pi * 23 * t) > 0.6)
+    return norm(x * np.minimum(1, t / 0.02) * np.minimum(1, (d - t) / 0.06)) * 0.6
+
+
+def s_foam_blast():
+    """fire extinguisher: violent 'FSSHHHH' discharge with a valve clack at the start (1.1 s)."""
+    d = 1.1
+    t = T(d)
+    x = filt(noise(d), 600, 9000) * np.minimum(1, t / 0.03) * (1 - 0.55 * t / d)
+    x += 0.5 * filt(noise(d), 80, 500) * np.exp(-t * 3)
+    k = filt(noise(0.03), 1500, 6000) * np.exp(-T(0.03) * 120)
+    x[:len(k)] += 1.5 * k
+    return norm(x * np.minimum(1, (d - t) / 0.1)) * 0.8
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
