@@ -1535,5 +1535,30 @@
   "seed": 6,
   "first": 14.46,
   "gap": 0.29
+ },
+ {
+  "nn": 65,
+  "title": "Which Color Wins This Marble Race? 🏁 #65",
+  "title_tpl": "Which Color Wins This Marble Race? 🏁 #{nn}",
+  "theme": "city",
+  "world": "city",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "bumpers",
+   "sliders",
+   "pads",
+   "spinners",
+   "plinko",
+   "scatter",
+   "split",
+   "funnel"
+  ],
+  "winner": "ORANGE",
+  "layout": 985945,
+  "seed": 4,
+  "first": 15.07,
+  "gap": 0.15
  }
 ]
