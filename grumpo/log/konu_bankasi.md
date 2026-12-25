@@ -104,7 +104,7 @@ her listeye 30+ yeni madde ekle.
 92. Televizyon yarışma stüdyosu
 93. Haber stüdyosu (hava durumu)
 94. Postane
-95. Banka / ATM sırası
+95. Banka / ATM sırası ✔77 (alacakaranlıkta banka cephesi: duvara gömülü ATM + $ amblemi, sokak lambası, kaldırım, bordür + yağmur ızgarası; altta kesitli drenaj odası: kanalizasyon suyu, sandık, ganimet rafı)
 96. Sınav salonu
 97. Okul kantini (yetişkin bakışı, çocuk teması değil)
 98. Kar tanesi gecesi şehir meydanı ✔62 (gece; dev 4 katlı Noel ağacı + sönük ampuller, sırma süs zinciri, sola dayalı alüminyum merdiven, sağda kar yığını, ışıklı cepheler, sokak lambaları)
@@ -284,6 +284,7 @@ her listeye 30+ yeni madde ekle.
 153. Son kalan tek paylaşımlı bisiklet – biri kapar, öteki 'yardım' bahanesiyle sabote eder (pompa, yağ, rampa), her yardım binene yarar (1 şey, 2 kişi) ✔74
 154. Tek doğum günü mumu, iki dilek – hile mumu her söndürmede yeniden yanar; üfleme yöntemi büyür (nefes → düdük → yangın söndürücü), sonunda birlikte söndürürler (1 şey, 2 kişi) ✔75
 155. Yılbaşı gecesi tek havai fişek roketi – gece yarısı kim yakacak; fitil yanınca kimse istemez (sıcak patates), gece yarısı patlamaz, fiskeyle devrilince langırt gibi sekip en büyük havai fişek olur (1 şey, 2 kişi) ✔76
+156. Kaldırımda bulunan tek 20 dolarlık banknot – kim alacak; banknot misinayla ızgaranın altındaki rakuna bağlı, her uzanışta kaçar (1 şey, 2 kişi) ✔77
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
@@ -294,7 +295,7 @@ her listeye 30+ yeni madde ekle.
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔76 (geri sayım MIDNIGHT IN 10→0 → HAPPY 2027!) ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
-- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz) ✔68 (masaj koltuğu: Nibbo bitkinin arkasından kumandayla seviyeyi artırır, Grumpo koltuğun bozulduğunu sanır)
+- I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz) ✔68 (masaj koltuğu: Nibbo bitkinin arkasından kumandayla seviyeyi artırır, Grumpo koltuğun bozulduğunu sanır) ✔77 (banknottaki misina ızgaradan rakuna gider, ilk kareden görünür)
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41 ✔60 (+ sayaç saat 11:57→12:00: hediyeye gizlice bakma)
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş) ✔66 (müze soygunu: lazerler + bekçi feneri)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
@@ -308,7 +309,7 @@ her listeye 30+ yeni madde ekle.
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer) ✔73 (güneş gözlüğüyle Grumpo'nun kafasındaki buz kütlesinde uzanır, Grumpo onu tekne gibi taşır)
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır) ✔74 (Nibbo boş bisiklet dokunda kilitli kalır, Grumpo zil çalıp gider)
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır)
-- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar)
+- Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar) ✔77 (rakun – banknotu ganimet yığınına ekler, yeni yem banknot çıkarır)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek)
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol) ✔76 (patlamayan roket fiskeyle devrilip yeniden ateşlenir, gecenin en büyük havai fişeği olur)
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır)
