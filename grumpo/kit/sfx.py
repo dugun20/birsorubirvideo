@@ -3244,6 +3244,47 @@ def s_spray():
     return norm(x * np.minimum(1, t / 0.01) * np.minimum(1, (d - t) / 0.15)) * 0.7
 
 
+def s_fan_hum():
+    """desk fan running: soft airy whoosh + low motor hum, blade flutter (2 s, overlaps cleanly)."""
+    d = 2.0
+    t = T(d)
+    hum = 0.25 * np.sin(2 * np.pi * 100 * t) + 0.12 * np.sin(2 * np.pi * 200 * t)
+    air = filt(noise(d), 250, 1800) * (0.8 + 0.2 * np.sin(2 * np.pi * 18 * t))
+    x = hum + air
+    e = np.minimum(1, t / 0.15) * np.minimum(1, (d - t) / 0.15)
+    return norm(x * e) * 0.35
+
+
+def s_fan_gale():
+    """fan on MAX: roaring gale + whining motor (2 s)."""
+    d = 2.0
+    t = T(d)
+    whine = 0.2 * np.sin(2 * np.pi * 330 * t + 0.4 * np.sin(2 * np.pi * 7 * t))
+    air = filt(noise(d), 300, 5000) * (0.75 + 0.25 * np.sin(2 * np.pi * 31 * t)) + 0.6 * filt(noise(d), 80, 400)
+    e = np.minimum(1, t / 0.12) * np.minimum(1, (d - t) / 0.12)
+    return norm((whine + air) * e) * 0.6
+
+
+def s_cicada():
+    """summer cicada buzz: pulsing high rasp that swells and fades (2.6 s)."""
+    d = 2.6
+    t = T(d)
+    car = filt(noise(d), 4000, 7500)
+    puls = (0.5 + 0.5 * np.sin(2 * np.pi * 42 * t)) ** 3
+    sw = np.sin(np.pi * t / d) ** 1.5
+    return norm(car * puls * sw) * 0.35
+
+
+def s_wind_down():
+    """motor spinning down after power loss: falling hum + fading air (1.3 s)."""
+    d = 1.3
+    t = T(d)
+    f = 240 * np.exp(-t * 1.8) + 30
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = 0.5 * np.sin(ph) + 0.25 * np.sin(2 * ph) + filt(noise(d), 200, 2000) * np.exp(-t * 2.5)
+    return norm(x * np.exp(-t * 1.2)) * 0.6
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

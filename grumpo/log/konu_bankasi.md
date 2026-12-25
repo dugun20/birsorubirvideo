@@ -78,7 +78,7 @@ her listeye 30+ yeni madde ekle.
 66. Merdiven boşluğu
 67. Apartman koridoru / komşu kapısı ✔45 (banyo kapısı + 'dolu' lambası + su sebili)
 68. Balkon ✔76 (yılbaşı gecesi: cam korkuluk + şehir silüeti + ışıklı saat kulesi, ampul dizisi, sürgülü kapı, saksı bitki, bistro masa)
-69. Çamaşır ipi olan avlu
+69. Çamaşır ipi olan avlu ✔78 (sıcak dalgasında arka bahçe: sıva ev duvarı + dış termometre + priz, ahşap çit, iki direk arası çamaşır ipi, iki şezlong, taburede tek vantilatör)
 70. Çocuk parkı (salıncak, kaydırak) ✔49 (A-çerçeve salıncak yan görünüm, kum havuzu, kırık 2. salıncak, çöp kovası)
 71. Piknik alanı ✔48 (piknik masası + kareli örtü, masada yapboz)
 72. Kafe ✔21
@@ -285,6 +285,7 @@ her listeye 30+ yeni madde ekle.
 154. Tek doğum günü mumu, iki dilek – hile mumu her söndürmede yeniden yanar; üfleme yöntemi büyür (nefes → düdük → yangın söndürücü), sonunda birlikte söndürürler (1 şey, 2 kişi) ✔75
 155. Yılbaşı gecesi tek havai fişek roketi – gece yarısı kim yakacak; fitil yanınca kimse istemez (sıcak patates), gece yarısı patlamaz, fiskeyle devrilince langırt gibi sekip en büyük havai fişek olur (1 şey, 2 kişi) ✔76
 156. Kaldırımda bulunan tek 20 dolarlık banknot – kim alacak; banknot misinayla ızgaranın altındaki rakuna bağlı, her uzanışta kaçar (1 şey, 2 kişi) ✔77
+157. Sıcak dalgası, tek salınan vantilatör – kime dönerse o serinliyor; elle sabitleme, MAX, hüzmeyi takip, kucağa alma → MAX itkisiyle uçuş (1 şey, 2 kişi) ✔78
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
@@ -303,12 +304,12 @@ her listeye 30+ yeni madde ekle.
 - P. Fizik ters teper: her hamle eşit ve zıt tepki doğurur (sıfır yerçekimi, kaygan zemin, yay…) ✔71 (uzay: çekişme → fırıldak, itiş → zıt duvarlar, sıkma → roket, fırlatma → bumerang)
 - Q. Tepenin kralı: tek küçük yeri biri tutar, öteki her seferinde farklı yolla geri çıkar; yerin kendisi her hamlede değişir (eğilir, çatlar, bölünür, batar) ✔73 (buz kütlesi: göbek atışı → tahterevalli mancınığı → çatlama/bölünme → batan yarı → alttan kaldırıp 'tekne' olma)
 - O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔76 (fitili yanan roket: istenen şey istenmeyene döner, paslar hızlanır) ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
-- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar) ✔67 (tek telesiyej sandalyesi her turda geri gelir: kilitlenen kayaklar → sökülen bere/tetherball → paylaşım; + saat 4:57→5:00)
+- M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar) ✔67 (tek telesiyej sandalyesi her turda geri gelir: kilitlenen kayaklar → sökülen bere/tetherball → paylaşım; + saat 4:57→5:00) ✔78 (salınan vantilatör: elle sabitleme → MAX düğmesi → hüzme sörfü → fiske → kucağa alıp MAX itkisi)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer) ✔73 (güneş gözlüğüyle Grumpo'nun kafasındaki buz kütlesinde uzanır, Grumpo onu tekne gibi taşır)
 - Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır) ✔74 (Nibbo boş bisiklet dokunda kilitli kalır, Grumpo zil çalıp gider)
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır)
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır) ✔78 (vantilatör bozulur, çamaşır ipi kopar, termometre patlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar) ✔77 (rakun – banknotu ganimet yığınına ekler, yeni yem banknot çıkarır)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek)
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol) ✔76 (patlamayan roket fiskeyle devrilip yeniden ateşlenir, gecenin en büyük havai fişeği olur)
