@@ -3156,6 +3156,94 @@ def s_foam_blast():
     return norm(x * np.minimum(1, (d - t) / 0.1)) * 0.8
 
 
+
+def s_match_strike():
+    """match struck on a box: rough scratch + small flaring whoosh (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    sc = filt(noise(0.12), 1500, 7000) * np.exp(-T(0.12) * 20) * (0.6 + 0.4 * np.sin(2 * np.pi * 90 * T(0.12)))
+    x = 0.55 * filt(noise(d), 300, 3000) * np.minimum(1, np.maximum(0, t - 0.08) / 0.08) * np.exp(-np.maximum(0, t - 0.1) * 5)
+    x[:len(sc)] += 1.4 * sc
+    return norm(x * np.minimum(1, (d - t) / 0.1)) * 0.7
+
+
+def s_lighter():
+    """lighter: metal flint 'tchk' + soft gas flame 'fff' (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    k = filt(noise(0.025), 2500, 9000) * np.exp(-T(0.025) * 150)
+    x = 0.35 * filt(noise(d), 200, 1500) * np.minimum(1, np.maximum(0, t - 0.04) / 0.05)
+    x[:len(k)] += 2.0 * k
+    x += 0.4 * np.sin(2 * np.pi * 3200 * t) * np.exp(-t * 40)
+    return norm(x * np.minimum(1, (d - t) / 0.1)) * 0.65
+
+
+def s_fuse():
+    """burning fuse: crackly spitting hiss (1.5 s)."""
+    d = 1.5
+    t = T(d)
+    x = filt(noise(d), 3000, 10000) * (0.5 + 0.5 * np.abs(np.sin(2 * np.pi * 7 * t)))
+    for k in range(90):
+        st = int(rng.uniform(0, d - 0.01) * SR)
+        n = int(0.004 * SR)
+        x[st:st + n] += rng.uniform(2.0, 4.0) * filt(noise(0.004), 2000, 10000)[:n]
+    return norm(x * np.minimum(1, t / 0.03) * np.minimum(1, (d - t) / 0.1)) * 0.5
+
+
+def s_dud():
+    """fizzled firework: weak 'pfft' + tiny pop (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    x = filt(noise(d), 400, 2500) * np.exp(-t * 9) * np.minimum(1, t / 0.02)
+    x += 0.3 * sweep(500, 180, d) * np.exp(-t * 14)
+    return norm(x) * 0.5
+
+
+def s_rocket_zip():
+    """bottle rocket zipping around: shrill whistling whizz with doppler wobble (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    f = 2400 + 900 * np.sin(2 * np.pi * 2.2 * t) - 600 * t / d
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = 0.6 * np.sin(ph) + 0.5 * filt(noise(d), 1500, 8000)
+    return norm(x * np.minimum(1, t / 0.02) * np.minimum(1, (d - t) / 0.12)) * 0.6
+
+
+def s_fw_boom():
+    """big firework: deep boom + long sparkling crackle tail (2.2 s)."""
+    d = 2.2
+    t = T(d)
+    boom = filt(noise(d), 40, 400) * np.exp(-t * 4) + 0.8 * np.sin(2 * np.pi * (55 - 15 * t) * t) * np.exp(-t * 5)
+    hit = filt(noise(d), 300, 6000) * np.exp(-t * 18)
+    cr = np.zeros(len(t))
+    for k in range(260):
+        st = int(rng.uniform(0.25, d - 0.02) * SR)
+        n = int(0.005 * SR)
+        cr[st:st + n] += rng.uniform(0.6, 1.4) * filt(noise(0.005), 2500, 10000)[:n] * (1 - st / len(t))
+    x = 1.3 * boom + 0.9 * hit + 0.9 * cr
+    return norm(x * np.minimum(1, t / 0.004)) * 0.95
+
+
+def s_fw_far():
+    """distant city firework: muffled pop-boom + faint crackle (1.2 s)."""
+    d = 1.2
+    t = T(d)
+    x = filt(noise(d), 50, 600) * np.exp(-t * 7) + 0.4 * filt(noise(d), 1500, 6000) * np.exp(-t * 4) * (np.sin(2 * np.pi * 37 * t) > 0.3)
+    return norm(x * np.minimum(1, t / 0.006)) * 0.5
+
+
+def s_spray():
+    """shaken bottle spraying: pressurised fizzy hiss + splatter (0.9 s)."""
+    d = 0.9
+    t = T(d)
+    x = filt(noise(d), 1200, 9000) * np.exp(-t * 2.2) + 0.4 * filt(noise(d), 200, 1200) * np.exp(-t * 4)
+    for k in range(50):
+        st = int(rng.uniform(0.05, d - 0.01) * SR)
+        n = int(0.005 * SR)
+        x[st:st + n] += rng.uniform(0.8, 1.6) * filt(noise(0.005), 2000, 8000)[:n]
+    return norm(x * np.minimum(1, t / 0.01) * np.minimum(1, (d - t) / 0.15)) * 0.7
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

@@ -77,7 +77,7 @@ her listeye 30+ yeni madde ekle.
 65. Yatak odası (ranza) ✔07 ✔63 (gece, çift kişilik karyola: oyma başlık, yıldızlı yorgan, tek yastık)
 66. Merdiven boşluğu
 67. Apartman koridoru / komşu kapısı ✔45 (banyo kapısı + 'dolu' lambası + su sebili)
-68. Balkon
+68. Balkon ✔76 (yılbaşı gecesi: cam korkuluk + şehir silüeti + ışıklı saat kulesi, ampul dizisi, sürgülü kapı, saksı bitki, bistro masa)
 69. Çamaşır ipi olan avlu
 70. Çocuk parkı (salıncak, kaydırak) ✔49 (A-çerçeve salıncak yan görünüm, kum havuzu, kırık 2. salıncak, çöp kovası)
 71. Piknik alanı ✔48 (piknik masası + kareli örtü, masada yapboz)
@@ -283,6 +283,7 @@ her listeye 30+ yeni madde ekle.
 152. Buz gibi denizde tek kişilik minik buz kütlesi – tahterevalli gibi eğilir, çatlayıp ikiye bölünür, ağır olanın yarısı batar (1 şey, 2 kişi) ✔73
 153. Son kalan tek paylaşımlı bisiklet – biri kapar, öteki 'yardım' bahanesiyle sabote eder (pompa, yağ, rampa), her yardım binene yarar (1 şey, 2 kişi) ✔74
 154. Tek doğum günü mumu, iki dilek – hile mumu her söndürmede yeniden yanar; üfleme yöntemi büyür (nefes → düdük → yangın söndürücü), sonunda birlikte söndürürler (1 şey, 2 kişi) ✔75
+155. Yılbaşı gecesi tek havai fişek roketi – gece yarısı kim yakacak; fitil yanınca kimse istemez (sıcak patates), gece yarısı patlamaz, fiskeyle devrilince langırt gibi sekip en büyük havai fişek olur (1 şey, 2 kişi) ✔76
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
@@ -290,7 +291,7 @@ her listeye 30+ yeni madde ekle.
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama) ✔69 (şezlong rezervasyonu: havlu → simit → kendisi → dev şişme flamingo) ✔75 (hile mumu: nefes → art arda üfleme → parti düdüğü → yangın söndürücü köpüğü → birlikte üfleme)
-- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
+- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔76 (geri sayım MIDNIGHT IN 10→0 → HAPPY 2027!) ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz) ✔68 (masaj koltuğu: Nibbo bitkinin arkasından kumandayla seviyeyi artırır, Grumpo koltuğun bozulduğunu sanır)
@@ -300,7 +301,7 @@ her listeye 30+ yeni madde ekle.
 - N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma) ✔74 (bisiklet: pompa → dev balon teker, yağ → roket hız, rampa → takla; sabotajcı dokta kilitlenir)
 - P. Fizik ters teper: her hamle eşit ve zıt tepki doğurur (sıfır yerçekimi, kaygan zemin, yay…) ✔71 (uzay: çekişme → fırıldak, itiş → zıt duvarlar, sıkma → roket, fırlatma → bumerang)
 - Q. Tepenin kralı: tek küçük yeri biri tutar, öteki her seferinde farklı yolla geri çıkar; yerin kendisi her hamlede değişir (eğilir, çatlar, bölünür, batar) ✔73 (buz kütlesi: göbek atışı → tahterevalli mancınığı → çatlama/bölünme → batan yarı → alttan kaldırıp 'tekne' olma)
-- O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
+- O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔76 (fitili yanan roket: istenen şey istenmeyene döner, paslar hızlanır) ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar) ✔67 (tek telesiyej sandalyesi her turda geri gelir: kilitlenen kayaklar → sökülen bere/tetherball → paylaşım; + saat 4:57→5:00)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
@@ -309,7 +310,7 @@ her listeye 30+ yeni madde ekle.
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek)
-- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol)
+- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol) ✔76 (patlamayan roket fiskeyle devrilip yeniden ateşlenir, gecenin en büyük havai fişeği olur)
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır)
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
@@ -317,7 +318,7 @@ her listeye 30+ yeni madde ekle.
 - 4. Perşembe Kasım – Thanksgiving (hindi, son dilim turta) ✔05 (2026: lades kemiği)
 - Kasım sonu Black Friday (indirim kapışması) ✔06 (2026: kepenk yarışı, %90 küçük TV)
 - 25 Aralık Christmas (ağaç süsleme, hediye, Noel Baba bacası) ✔60 (2026: hediyeye gece yarısından önce gizlice bakma) ✔62 ✔64 (2026: bacaya sıkışan Noel Baba Grumpo)
-- 31 Aralık Yılbaşı (havai fişek, geri sayım)
+- 31 Aralık Yılbaşı (havai fişek, geri sayım) ✔76 (2026: balkonda tek roket, patlamayan roket devrilip en büyük havai fişek olur)
 - 14 Şubat Sevgililer Günü (çikolata kutusu, ikisi de aynı kişiye hediye almış — romantik değil, komik)
 - Şubat Super Bowl (atıştırmalık masası, kanepede yer)
 - 1 Nisan Şakalar Günü
