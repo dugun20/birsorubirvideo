@@ -16,7 +16,7 @@ her listeye 30+ yeni madde ekle.
 4. Ofis / iki masa yan yana ✔04 ✔41 (ofis mutfağı: tek mikrodalga, çöp kovası, fare deliği)
 5. Sinema salonu ✔08 ✔79 (korku filmi gecesi, perdeden salona bakış: projektör huzmesi, basamaklı kırmızı kadife koltuk sıraları, ortak kolçakta bardaklık)
 6. Otobüs durağı (yağmur) ✔09
-7. Kamp alanı / çadır
+7. Kamp alanı / çadır ✔81 (gece kubbe çadır kesiti: fener, çamaşır ipinde 3 çorap, file pencere, kazıklar + gergi ipleri toprak kesitinde)
 8. Hastane-doktor bekleme salonu
 9. Uçak koltukları ✔14
 10. Düğün salonu
@@ -233,7 +233,7 @@ her listeye 30+ yeni madde ekle.
 102. Hapşırık tutma ✔15
 103. Hıçkırık durdurma
 104. Uyurgezer
-105. Horlama
+105. Horlama ✔81 (kulaklıklı Grumpo horlar, Nibbo uyuyamaz)
 106. Kabus / rüya karışıyor
 107. Dişçi korkusu
 108. Aşı sırası (hafif, korkutucu değil)
@@ -294,7 +294,7 @@ her listeye 30+ yeni madde ekle.
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02 ✔72 (kılık yerine serap ipucu: serap → kum tepesine dalış → kaktüs etrafında 1.5 tur kovalamaca → kör sarılma)
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
-- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama) ✔69 (şezlong rezervasyonu: havlu → simit → kendisi → dev şişme flamingo) ✔75 (hile mumu: nefes → art arda üfleme → parti düdüğü → yangın söndürücü köpüğü → birlikte üfleme)
+- E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama) ✔69 (şezlong rezervasyonu: havlu → simit → kendisi → dev şişme flamingo) ✔75 (hile mumu: nefes → art arda üfleme → parti düdüğü → yangın söndürücü köpüğü → birlikte üfleme) ✔81 (horlama: ağız kapatma → titreşim + çadır trambolini; çorap tıkama → çorap makineli tüfeği; yan yatırma → geri yuvarlanıp üstüne + çadır kazıklardan kopar)
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔80 (azalan sayaç PASTE LEFT 5%→1%→0%) ✔76 (geri sayım MIDNIGHT IN 10→0 → HAPPY 2027!) ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
@@ -314,7 +314,7 @@ her listeye 30+ yeni madde ekle.
 - Grumpo kazanır ✔80 (macunu kardan topa dönen Nibbo'nun kafasından kazıyıp fırçalar) ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır) ✔74 (Nibbo boş bisiklet dokunda kilitli kalır, Grumpo zil çalıp gider)
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır) ✔78 (vantilatör bozulur, çamaşır ipi kopar, termometre patlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar) ✔77 (rakun – banknotu ganimet yığınına ekler, yeni yem banknot çıkarır)
-- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek)
+- Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek) ✔81 (Grumpo kulaklığını Nibbo'ya verir; iğne: Nibbo da cırlak horlar, Grumpo uyuyamaz)
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol) ✔76 (patlamayan roket fiskeyle devrilip yeniden ateşlenir, gecenin en büyük havai fişeği olur)
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır)
 

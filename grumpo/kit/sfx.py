@@ -3363,6 +3363,68 @@ def s_pfft():
     return norm(x * env(len(t), 0.01, curve=2.0)) * 0.6
 
 
+def s_snore_in():
+    """snoring inhale: rattly nasal 'hrrrnk' rising (0.55 s)."""
+    d = 0.55
+    t = T(d)
+    am = 0.45 + 0.55 * np.abs(np.sin(2 * np.pi * (26 + 10 * t / d) * t))
+    x = filt(noise(d), 120, 900) * am + 0.35 * np.tanh(3 * np.sin(2 * np.pi * np.cumsum(70 + 60 * t / d) / SR)) * am
+    e = np.minimum(1, t / 0.35) * (1 - np.clip((t - 0.48) / 0.07, 0, 1))
+    return norm(filt(x, 80, 2500) * e) * 0.6
+
+
+def s_snore_out():
+    """snoring exhale: deep fluttering lip rumble 'bwwbbbbrrr' falling off (0.65 s)."""
+    d = 0.65
+    t = T(d)
+    f = 95 - 35 * t / d
+    flut = 0.4 + 0.6 * np.abs(np.sin(2 * np.pi * 17 * t))
+    x = np.tanh(2.5 * np.sin(2 * np.pi * np.cumsum(f) / SR)) * flut
+    x += 0.5 * filt(noise(d), 200, 1200) * flut
+    x += 0.25 * np.sin(2 * np.pi * np.cumsum(f * 2.01) / SR) * flut
+    return norm(filt(x, 50, 3000) * env(len(t), 0.02, curve=0.9)) * 0.7
+
+
+def s_tiny_snore():
+    """tiny squeaky snore: little 'hnk' + whistly 'wheee' (0.45 s)."""
+    d1, d2 = 0.14, 0.3
+    a = filt(noise(d1), 600, 2500) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 45 * T(d1)))) * env(int(SR * d1), 0.02, curve=1.5)
+    b = sweep(1500, 2600, d2) * env(int(SR * d2), 0.04, curve=1.4) + 0.15 * filt(noise(d2), 2500, 6000) * env(int(SR * d2), 0.04, curve=2)
+    return norm(cat(a * 0.7, b)) * 0.5
+
+
+def s_cricket():
+    """night cricket: two short chirp trains (0.8 s)."""
+    d = 0.8
+    t = T(d)
+    x = np.zeros(len(t))
+    for st0 in (0.0, 0.42):
+        for k in range(4):
+            st = int((st0 + k * 0.045) * SR)
+            n = int(0.03 * SR)
+            tt = np.arange(n) / SR
+            x[st:st + n] += np.sin(2 * np.pi * 4300 * tt) * np.sin(np.pi * tt / 0.03)
+    return norm(x) * 0.4
+
+
+def s_peg_yank():
+    """tent peg ripped out of the ground: dirt crunch + metallic ping (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    dirt = filt(noise(d), 300, 3000) * np.exp(-t * 18)
+    ping = sum(a * np.sin(2 * np.pi * f * t) for f, a in [(2100, 1), (3400, 0.5), (5200, 0.3)]) * np.exp(-t * 9) * (t > 0.04)
+    return norm(dirt + 0.6 * ping) * 0.7
+
+
+def s_mumble():
+    """sleepy mumble 'mnn-mhm-mm' (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    f = 150 + 30 * np.sin(2 * np.pi * 3.2 * t)
+    x = np.tanh(2 * np.sin(2 * np.pi * np.cumsum(f) / SR)) * (0.4 + 0.6 * np.abs(np.sin(2 * np.pi * 2.6 * t)))
+    return norm(filt(x, 80, 900) * env(len(t), 0.05, curve=1.0)) * 0.55
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
