@@ -1,0 +1,43 @@
+{
+ "nn": 68,
+ "file": "rollo/out/rollo-68.mp4",
+ "title": "Country Marble Race! Pick Your Country 🌍 #68",
+ "title_tpl": "Country Marble Race! Pick Your Country 🌍 #{nn}",
+ "description": "Pick your country before the race starts! 🌍\n8 countries, 1 winner. Which one did you choose? 👇\nComment your country and subscribe for new races every day! 🏆\n\n#marblerace #countryballs #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, country race, country marble race, countryballs, turkey, usa, canada, mexico",
+ "comment": "Which country did you pick? 🌍👇",
+ "theme": "football",
+ "world": "football",
+ "palette": null,
+ "start": "v",
+ "fmt": "country",
+ "parts": [
+  "bumpers",
+  "funnel",
+  "windmill",
+  "pads",
+  "spinners",
+  "sliders",
+  "scatter",
+  "split"
+ ],
+ "names": [
+  "TURKEY",
+  "USA",
+  "CANADA",
+  "MEXICO",
+  "NIGERIA",
+  "GERMANY",
+  "UKRAINE",
+  "ARGENTINA"
+ ],
+ "winner": "CANADA",
+ "layout": 151392,
+ "seed": 6,
+ "first": 12.6,
+ "gap": 0.87,
+ "changes": 11,
+ "dur": 17.1,
+ "mb": 8.1,
+ "summary": "country race, world football, start v, parts bumpers+funnel+windmill+pads+spinners+sliders+scatter+split; CANADA wins by 0.87s"
+}

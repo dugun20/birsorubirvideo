@@ -1608,5 +1608,30 @@
   "seed": 4,
   "first": 18.97,
   "gap": 0.42
+ },
+ {
+  "nn": 68,
+  "title": "Country Marble Race! Pick Your Country 🌍 #68",
+  "title_tpl": "Country Marble Race! Pick Your Country 🌍 #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "v",
+  "fmt": "country",
+  "parts": [
+   "bumpers",
+   "funnel",
+   "windmill",
+   "pads",
+   "spinners",
+   "sliders",
+   "scatter",
+   "split"
+  ],
+  "winner": "CANADA",
+  "layout": 151392,
+  "seed": 6,
+  "first": 12.6,
+  "gap": 0.87
  }
 ]
