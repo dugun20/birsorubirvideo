@@ -3285,6 +3285,58 @@ def s_wind_down():
     return norm(x * np.exp(-t * 1.2)) * 0.6
 
 
+
+def s_heartbeat():
+    """low cartoon heartbeat 'lub-dub' (0.7 s)."""
+    d = 0.7
+    out = np.zeros(int(SR * d))
+    for st_t, g in ((0.0, 1.0), (0.2, 0.75)):
+        n = int(0.16 * SR)
+        tt = np.arange(n) / SR
+        y = np.sin(2 * np.pi * (62 - 70 * tt) * tt) * np.exp(-tt * 26) * g
+        y += 0.3 * filt(rng.standard_normal(n), 40, 220) * np.exp(-tt * 40) * g
+        st = int(st_t * SR)
+        out[st:st + n] += y
+    return norm(out) * 0.9
+
+
+def s_scare_sting():
+    """horror-movie jump-scare sting: dissonant screeching stab + noise burst (1.0 s)."""
+    d = 1.0
+    t = T(d)
+    x = sum(np.sin(2 * np.pi * f * t * (1 + 0.04 * np.sin(2 * np.pi * 7 * t))) for f in (1180, 1250, 1660, 2350))
+    x = np.tanh(2.5 * x) * np.exp(-t * 2.6)
+    x += 0.8 * filt(noise(d), 1500, 9000) * np.exp(-t * 9)
+    x += 0.7 * np.sin(2 * np.pi * 55 * t) * np.exp(-t * 4)
+    return norm(x * np.minimum(1, t / 0.004)) * 0.95
+
+
+def s_projector():
+    """film projector bed: soft rapid clatter + hum (2 s)."""
+    d = 2.0
+    t = T(d)
+    x = 0.25 * np.sin(2 * np.pi * 100 * t)
+    clk = np.zeros(len(t))
+    for k in range(int(d * 24)):
+        st = int(k / 24 * SR)
+        n = int(0.006 * SR)
+        clk[st:st + n] += filt(rng.standard_normal(n), 1200, 5000) * 0.6
+    return norm(x + clk) * 0.35
+
+
+def s_shiver():
+    """freezing 'brrr': fast teeth chatter + wobbly low buzz (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    x = np.zeros(len(t))
+    for k in range(14):
+        st = int(k * 0.034 * SR)
+        n = int(0.012 * SR)
+        x[st:st + n] += (np.sin(2 * np.pi * 2600 * np.arange(n) / SR) * np.exp(-np.arange(n) / SR * 400))[: len(x) - st]
+    x += 0.5 * np.tanh(3 * np.sin(2 * np.pi * (140 + 30 * np.sin(2 * np.pi * 28 * t)) * t)) * np.exp(-t * 2)
+    return norm(x) * 0.75
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
