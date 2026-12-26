@@ -1,0 +1,41 @@
+{
+ "nn": 67,
+ "file": "rollo/out/rollo-67.mp4",
+ "title": "Pick Your Country! WHO WINS? 🏆 #67",
+ "title_tpl": "Pick Your Country! WHO WINS? 🏆 #{nn}",
+ "description": "Pick your country before the race starts! 🌍\n8 countries, 1 winner. Which one did you choose? 👇\nComment your country and subscribe for new races every day! 🏆\n\n#marblerace #countryballs #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, country race, country marble race, countryballs, canada, italy, japan, india",
+ "comment": "Which country did you pick? 🌍👇",
+ "theme": "candy",
+ "world": "candy",
+ "palette": null,
+ "start": "shelf",
+ "fmt": "country",
+ "parts": [
+  "zigzag",
+  "bumpers",
+  "windmill",
+  "pads",
+  "sliders",
+  "split"
+ ],
+ "names": [
+  "CANADA",
+  "ITALY",
+  "JAPAN",
+  "INDIA",
+  "ARGENTINA",
+  "GERMANY",
+  "NIGERIA",
+  "USA"
+ ],
+ "winner": "INDIA",
+ "layout": 276276,
+ "seed": 4,
+ "first": 18.97,
+ "gap": 0.42,
+ "changes": 8,
+ "dur": 23.5,
+ "mb": 10.6,
+ "summary": "country race, world candy, start shelf, parts zigzag+bumpers+windmill+pads+sliders+split; INDIA wins by 0.42s"
+}
