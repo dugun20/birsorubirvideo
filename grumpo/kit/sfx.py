@@ -3337,6 +3337,32 @@ def s_shiver():
     return norm(x) * 0.75
 
 
+def s_scrub():
+    """toothbrush scrubbing: fast bristly 'shk-shk-shk' strokes with a wet foamy tail (1.4 s)."""
+    d = 1.4
+    t = T(d)
+    x = np.zeros(len(t))
+    r = np.random.default_rng(80)
+    k = 0.0
+    while k < d - 0.06:
+        st = int(k * SR)
+        n = int(0.07 * SR)
+        b = filt(r.standard_normal(n), 2500, 9000) * np.sin(np.linspace(0, np.pi, n)) ** 1.5
+        x[st:st + n] += b * r.uniform(0.7, 1.0)
+        k += 1 / 9.5
+    wet = filt(noise(d), 300, 1800) * 0.18 * (0.5 + 0.5 * np.sin(2 * np.pi * 9.5 * t))
+    return norm((x + wet) * env(len(t), 0.02, curve=0.6)) * 0.6
+
+
+def s_pfft():
+    """empty tube squeezed: sad little air fart 'pfft' with a tiny wet sputter (0.35 s)."""
+    d = 0.35
+    t = T(d)
+    am = 0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 38 * t))
+    x = filt(noise(d), 200, 1400) * am * 0.8 + 0.4 * sweep(180, 90, d, wave="saw") * am
+    return norm(x * env(len(t), 0.01, curve=2.0)) * 0.6
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

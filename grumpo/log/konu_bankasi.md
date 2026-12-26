@@ -73,7 +73,7 @@ her listeye 30+ yeni madde ekle.
 61. İnşaat alanı / vinç
 62. Çatı katı ✔22
 63. Bodrum katı ✔61 (gece: sigorta panosu + ana kol, çıplak ampul, küçük pencere + ay huzmesi, raf + kova, merdiven, sandık)
-64. Banyo ✔37 (kış sabahı, duş teknesi + klozet + şofben göstergesi)
+64. Banyo ✔37 (kış sabahı, duş teknesi + klozet + şofben göstergesi) ✔80 (lavabo tezgâhı, aynanın bakış açısından: mermer tezgâh + oval lavabo, metro fayans, havlu askısı)
 65. Yatak odası (ranza) ✔07 ✔63 (gece, çift kişilik karyola: oyma başlık, yıldızlı yorgan, tek yastık)
 66. Merdiven boşluğu
 67. Apartman koridoru / komşu kapısı ✔45 (banyo kapısı + 'dolu' lambası + su sebili)
@@ -287,14 +287,15 @@ her listeye 30+ yeni madde ekle.
 156. Kaldırımda bulunan tek 20 dolarlık banknot – kim alacak; banknot misinayla ızgaranın altındaki rakuna bağlı, her uzanışta kaçar (1 şey, 2 kişi) ✔77
 157. Sıcak dalgası, tek salınan vantilatör – kime dönerse o serinliyor; elle sabitleme, MAX, hüzmeyi takip, kucağa alma → MAX itkisiyle uçuş (1 şey, 2 kişi) ✔78
 158. Korku filminde tek kova patlamış mısır – sahibi korku sahnesinde zıplayınca kova uçar, öteki ağzıyla yakalar; son taneyi buz küpüyle çalar (1 şey, 2 kişi) ✔79
+159. Bitmek üzere tek diş macunu tüpü – iki fırça; sıkınca kapak fırlar, rulo yapınca macun aynaya uçar, göbekle ezince hepsi rakibin üstüne fışkırır (1 şey, 2 kişi) ✔80
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
-- A. 3 deneme + final ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
+- A. 3 deneme + final ✔80 (diş macunu: sıkma → kapak fırlar; rulo → aynaya uçar; göbekle ezme → rakibe fışkırır) ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02 ✔72 (kılık yerine serap ipucu: serap → kum tepesine dalış → kaktüs etrafında 1.5 tur kovalamaca → kör sarılma)
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama) ✔69 (şezlong rezervasyonu: havlu → simit → kendisi → dev şişme flamingo) ✔75 (hile mumu: nefes → art arda üfleme → parti düdüğü → yangın söndürücü köpüğü → birlikte üfleme)
-- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔76 (geri sayım MIDNIGHT IN 10→0 → HAPPY 2027!) ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
+- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔80 (azalan sayaç PASTE LEFT 5%→1%→0%) ✔76 (geri sayım MIDNIGHT IN 10→0 → HAPPY 2027!) ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz) ✔68 (masaj koltuğu: Nibbo bitkinin arkasından kumandayla seviyeyi artırır, Grumpo koltuğun bozulduğunu sanır) ✔77 (banknottaki misina ızgaradan rakuna gider, ilk kareden görünür)
@@ -310,7 +311,7 @@ her listeye 30+ yeni madde ekle.
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer) ✔73 (güneş gözlüğüyle Grumpo'nun kafasındaki buz kütlesinde uzanır, Grumpo onu tekne gibi taşır) ✔79 (patlamış mısır yağmurunu ağzıyla yakalar, son taneyi buz küpü hilesiyle alır)
-- Grumpo kazanır ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır) ✔74 (Nibbo boş bisiklet dokunda kilitli kalır, Grumpo zil çalıp gider)
+- Grumpo kazanır ✔80 (macunu kardan topa dönen Nibbo'nun kafasından kazıyıp fırçalar) ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır) ✔74 (Nibbo boş bisiklet dokunda kilitli kalır, Grumpo zil çalıp gider)
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır) ✔78 (vantilatör bozulur, çamaşır ipi kopar, termometre patlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar) ✔77 (rakun – banknotu ganimet yığınına ekler, yeni yem banknot çıkarır)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek)
