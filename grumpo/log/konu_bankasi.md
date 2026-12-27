@@ -52,7 +52,7 @@ her listeye 30+ yeni madde ekle.
 40. Ağaç ev
 41. Bahçe / sebze tarhı ✔26
 42. Sera
-43. Çiftlik / ahır
+43. Çiftlik / ahır ✔83 (ahır içi sabah: tahta duvar + pencere, saman yuvalı kasa, saman balyaları, sarkan gaz feneri, süt güğümü, kesitte gömülü at nalı)
 44. Çöl / vaha ✔72 (öğle sıcağı, yan görünüm: puslu kızıl tepeler, kum tepeleri, ısı dalgaları, yuvarlak fıçı kaktüs, sol önde kum tepeciği, kesitte kum katmanları + fosil balık)
 45. Orman patikası
 46. Mağara
@@ -245,7 +245,7 @@ her listeye 30+ yeni madde ekle.
 114. Evcil balık / kedi bakımı
 115. Kuş yuvası balkona
 116. Arı kovanı bal
-117. Tavuk yumurta
+117. Tavuk yumurta ✔83 (tek yumurta, iki kahvaltı: tava vs yumurtalık; her kapışma çatlatır, sonunda civciv çıkıp Grumpo'yu annesi sanar)
 118. İnek süt (çiftlik)
 119. Pasta yarışması
 120. Krep çevirme ✔03
@@ -295,7 +295,7 @@ her listeye 30+ yeni madde ekle.
 - C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama) ✔69 (şezlong rezervasyonu: havlu → simit → kendisi → dev şişme flamingo) ✔75 (hile mumu: nefes → art arda üfleme → parti düdüğü → yangın söndürücü köpüğü → birlikte üfleme) ✔81 (horlama: ağız kapatma → titreşim + çadır trambolini; çorap tıkama → çorap makineli tüfeği; yan yatırma → geri yuvarlanıp üstüne + çadır kazıklardan kopar)
-- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔80 (azalan sayaç PASTE LEFT 5%→1%→0%) ✔76 (geri sayım MIDNIGHT IN 10→0 → HAPPY 2027!) ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
+- F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔83 (CRACKS 0→5→HATCHED!) ✔80 (azalan sayaç PASTE LEFT 5%→1%→0%) ✔76 (geri sayım MIDNIGHT IN 10→0 → HAPPY 2027!) ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz) ✔68 (masaj koltuğu: Nibbo bitkinin arkasından kumandayla seviyeyi artırır, Grumpo koltuğun bozulduğunu sanır) ✔77 (banknottaki misina ızgaradan rakuna gider, ilk kareden görünür)
@@ -307,6 +307,7 @@ her listeye 30+ yeni madde ekle.
 - Q. Tepenin kralı: tek küçük yeri biri tutar, öteki her seferinde farklı yolla geri çıkar; yerin kendisi her hamlede değişir (eğilir, çatlar, bölünür, batar) ✔73 (buz kütlesi: göbek atışı → tahterevalli mancınığı → çatlama/bölünme → batan yarı → alttan kaldırıp 'tekne' olma)
 - O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔76 (fitili yanan roket: istenen şey istenmeyene döner, paslar hızlanır) ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
 - R. Dış tetik fırsatçılığı: dışarıdan tekrar tekrar gelen bir olay (film korku sahnesi, alarm, dalga…) ötekine karşı kullanılır; ikinci gelişte kurban hazırlıklıdır, ama başka yoldan yakalanır ✔79 (korku sahnesi 1: zıplayan Grumpo kovayı fırlatır; sahne 2: Grumpo dayanır, Nibbo arka sıradan buz küpü atar)
+- S. Kırılgan ödül: kapışılan tek şey kırılgan; her kapışma ona biraz daha zarar verir (çatlak/yırtık sayacı), ikisi de dikkatli olmak zorunda kalır, sonunda ödül dönüşür ✔83 (yumurta: kafaya düşme → fenere çarpma → alınlar arasında sıkışma → kendi kendine çatlayıp civciv)
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar) ✔67 (tek telesiyej sandalyesi her turda geri gelir: kilitlenen kayaklar → sökülen bere/tetherball → paylaşım; + saat 4:57→5:00) ✔78 (salınan vantilatör: elle sabitleme → MAX düğmesi → hüzme sörfü → fiske → kucağa alıp MAX itkisi)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
@@ -315,7 +316,7 @@ her listeye 30+ yeni madde ekle.
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır) ✔78 (vantilatör bozulur, çamaşır ipi kopar, termometre patlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar) ✔77 (rakun – banknotu ganimet yığınına ekler, yeni yem banknot çıkarır)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek) ✔81 (Grumpo kulaklığını Nibbo'ya verir; iğne: Nibbo da cırlak horlar, Grumpo uyuyamaz)
-- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol) ✔76 (patlamayan roket fiskeyle devrilip yeniden ateşlenir, gecenin en büyük havai fişeği olur)
+- Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔83 (kahvaltı yumurtasından civciv çıkar, Grumpo'yu annesi sanıp kafasına yerleşir) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol) ✔76 (patlamayan roket fiskeyle devrilip yeniden ateşlenir, gecenin en büyük havai fişeği olur)
 - Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır) ✔82 (kolun pili biter, ellerinde iki boş AA pil; iğne: TV kumandasına atılırlar)
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)

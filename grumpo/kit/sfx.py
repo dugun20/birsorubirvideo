@@ -3468,6 +3468,50 @@ def s_beanbag():
     return norm(0.7 * beads + th) * 0.6
 
 
+def s_eggcrack():
+    """eggshell crack: crisp tiny snap + 3 brittle crackles (0.3 s)."""
+    d = 0.3
+    t = T(d)
+    snap = filt(noise(d), lo=2500) * np.exp(-t * 90)
+    x = snap.copy()
+    r = np.random.default_rng(83)
+    for k in range(4):
+        st = int((0.025 + k * 0.045 + r.uniform(0, 0.02)) * SR)
+        tt = T(0.025)
+        c = filt(noise(0.025), 2000, 9000) * np.exp(-tt * 160) * (0.8 - 0.15 * k)
+        x[st:st + len(c)] += c[: len(x) - st]
+    tok = np.sin(2 * np.pi * 1900 * t) * np.exp(-t * 120) * 0.5
+    return norm(x + tok) * 0.7
+
+
+def s_peep():
+    """baby chick peep: quick high rising-falling chirp (0.16 s)."""
+    d = 0.16
+    t = T(d)
+    f = 3200 + 1300 * np.sin(np.pi * t / d)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.18 * np.sin(2 * ph)
+    return norm(x * env(len(t), 0.008, curve=1.4)) * 0.5
+
+
+def s_peck():
+    """sharp beak peck: woody tock + click (0.12 s)."""
+    d = 0.12
+    t = T(d)
+    tock = np.sin(2 * np.pi * (1400 - 3000 * t) * t) * np.exp(-t * 70)
+    clk = filt(noise(d), lo=3000) * np.exp(-t * 200)
+    return norm(tock + 0.6 * clk) * 0.75
+
+
+def s_sigh():
+    """deflating breathy sigh, falling (0.8 s)."""
+    d = 0.8
+    t = T(d)
+    br = filt(noise(d), 300, 1600) * env(len(t), 0.12, curve=1.3)
+    vo = np.sin(2 * np.pi * np.cumsum(240 * np.exp(-t * 1.0)) / SR) * env(len(t), 0.1, curve=1.6) * 0.25
+    return norm(br + vo) * 0.45
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
