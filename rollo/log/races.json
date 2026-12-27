@@ -1633,5 +1633,30 @@
   "seed": 6,
   "first": 12.6,
   "gap": 0.87
+ },
+ {
+  "nn": 69,
+  "title": "Can Your Color Win? Marble Race #69 🏆",
+  "title_tpl": "Can Your Color Win? Marble Race #{nn} 🏆",
+  "theme": "underwater",
+  "world": "underwater",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "spinners",
+   "pads",
+   "split",
+   "sliders",
+   "windmill",
+   "funnel",
+   "bumpers",
+   "plinko"
+  ],
+  "winner": "GREEN",
+  "layout": 79334,
+  "seed": 7,
+  "first": 14.66,
+  "gap": 0.15
  }
 ]

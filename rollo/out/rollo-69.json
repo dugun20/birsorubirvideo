@@ -1,0 +1,43 @@
+{
+ "nn": 69,
+ "file": "rollo/out/rollo-69.mp4",
+ "title": "Can Your Color Win? Marble Race #69 🏆",
+ "title_tpl": "Can Your Color Win? Marble Race #{nn} 🏆",
+ "description": "Pick your color before the race starts! 🏁\n8 marbles, 1 winner. Which one did you choose? 👇\nComment your color and subscribe for new races every day! 🏆\n\n#marblerace #whowins #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, color race, pick your color",
+ "comment": "Which color did you pick? 👇",
+ "theme": "underwater",
+ "world": "underwater",
+ "palette": null,
+ "start": "v",
+ "fmt": "classic",
+ "parts": [
+  "spinners",
+  "pads",
+  "split",
+  "sliders",
+  "windmill",
+  "funnel",
+  "bumpers",
+  "plinko"
+ ],
+ "names": [
+  "PINK",
+  "PURPLE",
+  "RED",
+  "GREEN",
+  "CYAN",
+  "YELLOW",
+  "ORANGE",
+  "BLUE"
+ ],
+ "winner": "GREEN",
+ "layout": 79334,
+ "seed": 7,
+ "first": 14.66,
+ "gap": 0.15,
+ "changes": 14,
+ "dur": 19.2,
+ "mb": 9.5,
+ "summary": "classic race, world underwater, start v, parts spinners+pads+split+sliders+windmill+funnel+bumpers+plinko; GREEN wins by 0.15s"
+}
