@@ -1,0 +1,43 @@
+{
+ "nn": 70,
+ "file": "rollo/out/rollo-70.mp4",
+ "title": "Only 1 Marble Can Win! Pick Your Color 🏆 #70",
+ "title_tpl": "Only 1 Marble Can Win! Pick Your Color 🏆 #{nn}",
+ "description": "Pick your color before the race starts! 🏁\n8 marbles, 1 winner. Which one did you choose? 👇\nComment your color and subscribe for new races every day! 🏆\n\n#marblerace #whowins #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, color race, pick your color",
+ "comment": "Which color did you pick? 👇",
+ "theme": "desert",
+ "world": "desert",
+ "palette": null,
+ "start": "shelf",
+ "fmt": "classic",
+ "parts": [
+  "windmill",
+  "spinners",
+  "sliders",
+  "funnel",
+  "scatter",
+  "zigzag",
+  "split",
+  "plinko"
+ ],
+ "names": [
+  "PINK",
+  "PURPLE",
+  "RED",
+  "GREEN",
+  "CYAN",
+  "YELLOW",
+  "ORANGE",
+  "BLUE"
+ ],
+ "winner": "CYAN",
+ "layout": 213056,
+ "seed": 13,
+ "first": 18.91,
+ "gap": 0.69,
+ "changes": 10,
+ "dur": 23.4,
+ "mb": 9.9,
+ "summary": "classic race, world desert, start shelf, parts windmill+spinners+sliders+funnel+scatter+zigzag+split+plinko; CYAN wins by 0.69s"
+}
