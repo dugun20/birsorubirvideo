@@ -3425,6 +3425,49 @@ def s_mumble():
     return norm(filt(x, 80, 900) * env(len(t), 0.05, curve=1.0)) * 0.55
 
 
+def s_pad_mash():
+    """frantic gamepad button mashing: 9 plasticky clicks (0.6 s)."""
+    d = 0.6
+    out = np.zeros(int(SR * d))
+    for k in range(9):
+        st = int((k * 0.062 + 0.01 * ((k * 7) % 3)) * SR)
+        n = int(0.025 * SR)
+        tt = np.arange(n) / SR
+        c = filt(noise(0.025), 1500, 6000) * np.exp(-tt * 260) + 0.4 * np.sin(2 * np.pi * (2400 + 300 * (k % 3)) * tt) * np.exp(-tt * 300)
+        out[st:st + n] += c
+    return norm(out) * 0.45
+
+
+def s_game_engine():
+    """tiny 8-bit racing engine buzz coming out of the TV (1.2 s)."""
+    d = 1.2
+    t = T(d)
+    f = 110 + 40 * np.sin(2 * np.pi * 1.3 * t) + 25 * np.sin(2 * np.pi * 7 * t)
+    x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.5
+    x = filt(x, 200, 2500)
+    return norm(x * env(len(t), 0.05, curve=0.4)) * 0.28
+
+
+def s_low_batt():
+    """low-battery double beep, falling (0.45 s)."""
+    out = []
+    for f in (1320, 880):
+        d = 0.16
+        tt = T(d)
+        out.append(np.tanh(3 * np.sin(2 * np.pi * f * tt)) * env(len(tt), 0.004, curve=1.2))
+        out.append(np.zeros(int(0.06 * SR)))
+    return norm(np.concatenate(out)) * 0.4
+
+
+def s_beanbag():
+    """beanbag squish: crunchy bead rustle + soft thump (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    beads = filt(noise(d), 1500, 9000) * (np.abs(np.sin(2 * np.pi * 37 * t)) ** 3) * np.exp(-t * 6)
+    th = np.sin(2 * np.pi * (90 - 40 * t) * t) * np.exp(-t * 14)
+    return norm(0.7 * beads + th) * 0.6
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 

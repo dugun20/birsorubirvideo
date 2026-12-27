@@ -67,7 +67,7 @@ her listeye 30+ yeni madde ekle.
 55. Konser sahnesi
 56. Karaoke barı
 57. Oyun salonu (arcade) ✔53 (gece arcade, pembe pençe makinesi: cam kabin, peluş yığını, ödül deliği, ödül kapağı)
-58. Bilgisayar başı / oyun turnuvası
+58. Bilgisayar başı / oyun turnuvası ✔82 (gece oyun odası: duvara asılı TV + yarış oyunu, LED şerit, dolap + konsol + TV kumandası, armut koltuk, neon halı, gece şehir penceresi)
 59. Laboratuvar
 60. Fabrika bandı
 61. İnşaat alanı / vinç
@@ -201,7 +201,7 @@ her listeye 30+ yeni madde ekle.
 70. Masa tenisi
 71. Langırt
 72. Satranç – hile
-73. Video oyunu – kablo çekme
+73. Video oyunu – kablo çekme ✔82 (tek oyun kolu: Grumpo paylaşmıyor, Nibbo sızmaya çalışır; kol bitmiş pille ölür)
 74. Yapboz son parça ✔48 (kim koyacak – her turda daha büyük sarsıntı; parça kendiliğinden düşer)
 75. Domino dizisi
 76. Kart kulesi
@@ -300,7 +300,7 @@ her listeye 30+ yeni madde ekle.
 - H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz) ✔68 (masaj koltuğu: Nibbo bitkinin arkasından kumandayla seviyeyi artırır, Grumpo koltuğun bozulduğunu sanır) ✔77 (banknottaki misina ızgaradan rakuna gider, ilk kareden görünür)
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41 ✔60 (+ sayaç saat 11:57→12:00: hediyeye gizlice bakma)
-- K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş) ✔66 (müze soygunu: lazerler + bekçi feneri)
+- K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş) ✔66 (müze soygunu: lazerler + bekçi feneri) ✔82 (oyun kolu: armut koltuk arkasından lastik kol → pizza kutusu kılığı → tüyle gıdıklama)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
 - N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma) ✔74 (bisiklet: pompa → dev balon teker, yağ → roket hız, rampa → takla; sabotajcı dokta kilitlenir)
 - P. Fizik ters teper: her hamle eşit ve zıt tepki doğurur (sıfır yerçekimi, kaygan zemin, yay…) ✔71 (uzay: çekişme → fırıldak, itiş → zıt duvarlar, sıkma → roket, fırlatma → bumerang)
@@ -316,7 +316,7 @@ her listeye 30+ yeni madde ekle.
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar) ✔77 (rakun – banknotu ganimet yığınına ekler, yeni yem banknot çıkarır)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek) ✔81 (Grumpo kulaklığını Nibbo'ya verir; iğne: Nibbo da cırlak horlar, Grumpo uyuyamaz)
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol) ✔76 (patlamayan roket fiskeyle devrilip yeniden ateşlenir, gecenin en büyük havai fişeği olur)
-- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır)
+- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır) ✔82 (kolun pili biter, ellerinde iki boş AA pil; iğne: TV kumandasına atılırlar)
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
 - 31 Ekim Cadılar Bayramı (kostüm, balkabağı, şeker)
