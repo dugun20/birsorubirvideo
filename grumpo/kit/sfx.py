@@ -3512,6 +3512,28 @@ def s_sigh():
     return norm(br + vo) * 0.45
 
 
+
+def s_gale():
+    """big roaring gust: low rumble + howling band noise, swelling and fading (3.6 s)."""
+    d = 3.6
+    t = T(d)
+    e = np.minimum(1, t / 0.35) * np.minimum(1, (d - t) / 0.9) ** 1.3
+    gust = 0.75 + 0.25 * np.sin(2 * np.pi * 1.3 * t) * np.sin(2 * np.pi * 0.7 * t + 1)
+    air = filt(noise(d), 250, 3800) * gust + 0.8 * filt(noise(d), 50, 260)
+    howl = 0.18 * np.sin(2 * np.pi * np.cumsum(520 + 160 * np.sin(2 * np.pi * 0.9 * t)) / SR)
+    return norm((air + howl) * e) * 0.75
+
+
+def s_kite_flutter():
+    """kite fabric rattling hard in the wind: fast amplitude-modulated noise (1.2 s)."""
+    d = 1.2
+    t = T(d)
+    am = 0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 19 * t + 2 * np.sin(2 * np.pi * 3 * t)))
+    x = filt(noise(d), 600, 4500) * (0.35 + 0.65 * am)
+    e = np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.25)
+    return norm(x * e) * 0.5
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
