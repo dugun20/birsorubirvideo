@@ -3534,6 +3534,50 @@ def s_kite_flutter():
     return norm(x * e) * 0.5
 
 
+
+def s_oar_dip():
+    """oar blade plunging into calm water and pulling through: soft 'blup' + watery swish (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    blup = sweep(420, 140, 0.12) * env(int(SR * 0.12), 0.002, curve=2)
+    blup = np.concatenate([blup, np.zeros(len(t) - len(blup))])
+    sw = filt(noise(d), 300, 2600) * np.minimum(1, t / 0.08) * np.exp(-t * 4.0) * (0.6 + 0.4 * np.sin(2 * np.pi * 7 * t))
+    gl = 0.25 * np.sin(2 * np.pi * np.cumsum(260 + 80 * np.sin(2 * np.pi * 11 * t)) / SR) * np.exp(-t * 7)
+    return norm(0.9 * blup + sw + gl) * 0.8
+
+
+def s_whirlpool():
+    """swirling water loop: rotating band noise + gurgles (2.4 s)."""
+    d = 2.4
+    t = T(d)
+    rot = 0.5 + 0.5 * np.sin(2 * np.pi * (2 + 3 * t / d) * t)
+    x = filt(noise(d), 200, 1800) * (0.4 + 0.6 * rot)
+    gurg = np.zeros(len(t))
+    for k in range(14):
+        st = int(rng.uniform(0.05, d - 0.2) * SR)
+        b = s_plop() * rng.uniform(0.2, 0.5)
+        b = b[: len(t) - st]
+        gurg[st:st + len(b)] += b
+    e = np.minimum(1, t / 0.4) * np.minimum(1, (d - t) / 0.5)
+    return norm((x + gurg) * e) * 0.7
+
+
+def s_wood_bump():
+    """wooden boat hull knocking into a dock: hollow low knock + plank rattle (0.6 s)."""
+    d = 0.6
+    t = T(d)
+    knock = (np.sin(2 * np.pi * 95 * t) + 0.6 * np.sin(2 * np.pi * 190 * t) + 0.3 * np.sin(2 * np.pi * 310 * t)) * np.exp(-t * 14)
+    click = filt(noise(d), 800, 5000) * np.exp(-t * 60)
+    rat = filt(noise(d), 400, 2000) * np.exp(-t * 9) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 26 * t)))
+    return norm(knock + 0.5 * click + 0.25 * rat) * 0.9
+
+
+def s_spray():
+    """water flung off in a quick spray: bright hiss burst (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    return norm(filt(noise(d), 1500, 9000) * np.minimum(1, t / 0.01) * np.exp(-t * 9)) * 0.6
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
