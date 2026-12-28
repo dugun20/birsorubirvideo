@@ -19,7 +19,7 @@ her listeye 30+ yeni madde ekle.
 7. Kamp alanı / çadır ✔81 (gece kubbe çadır kesiti: fener, çamaşır ipinde 3 çorap, file pencere, kazıklar + gergi ipleri toprak kesitinde)
 8. Hastane-doktor bekleme salonu
 9. Uçak koltukları ✔14
-10. Düğün salonu
+10. Düğün salonu ✔85 (gece resepsiyonu: kemerli pencereler + perdeler, ampul dizileri, çiçek kemeri, 3 katlı pasta masası, zincirli mumlu avize, parke dans pisti)
 11. Karlı tepe ✔16 ✔51 (kızak tepesi: kornişli kar rafı + dik yokuş + rampa + dipte toz kar yığını)
 12. Plaj ✔12
 13. Süpermarket reyonu ✔19
@@ -289,6 +289,7 @@ her listeye 30+ yeni madde ekle.
 158. Korku filminde tek kova patlamış mısır – sahibi korku sahnesinde zıplayınca kova uçar, öteki ağzıyla yakalar; son taneyi buz küpüyle çalar (1 şey, 2 kişi) ✔79
 159. Bitmek üzere tek diş macunu tüpü – iki fırça; sıkınca kapak fırlar, rulo yapınca macun aynaya uçar, göbekle ezince hepsi rakibin üstüne fışkırır (1 şey, 2 kişi) ✔80
 160. Yağmurlu gecede otelde son boş oda – panoda tek anahtar; döner kapı her kapışmada kaybedeni dışarı yağmura savurur, dışarıdaki kapıyı çevirip geri girer (1 şey, 2 kişi) ✔84
+161. Gelin buketi kapma – tek buket, iki kapıcı; her kapma buketi yeni yere fırlatır (kafa → avize → pasta), sonunda avize kopar, buket kazananın kucağına düşer (1 şey, 2 kişi) ✔85
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔80 (diş macunu: sıkma → kapak fırlar; rulo → aynaya uçar; göbekle ezme → rakibe fışkırır) ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
@@ -304,7 +305,7 @@ her listeye 30+ yeni madde ekle.
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş) ✔66 (müze soygunu: lazerler + bekçi feneri) ✔82 (oyun kolu: armut koltuk arkasından lastik kol → pizza kutusu kılığı → tüyle gıdıklama)
 - L. Tek mekânda zaman atlaması (sabah → gece, mevsim) ✔12 ✔26 ✔47 (pencere manzarası 10 AM tarla → 1 PM dağ → 4 PM gün batımı)
 - N. Sahte iyilik / ters teper: biri 'yardım' ediyormuş gibi yapıp sabote etmeye çalışır, her 'yardım' ötekinin işine yarar ✔49 (salıncakta itme → Grumpo daha mutlu → bara sarılma) ✔74 (bisiklet: pompa → dev balon teker, yağ → roket hız, rampa → takla; sabotajcı dokta kilitlenir)
-- P. Fizik ters teper: her hamle eşit ve zıt tepki doğurur (sıfır yerçekimi, kaygan zemin, yay…) ✔71 (uzay: çekişme → fırıldak, itiş → zıt duvarlar, sıkma → roket, fırlatma → bumerang)
+- P. Fizik ters teper: her hamle eşit ve zıt tepki doğurur (sıfır yerçekimi, kaygan zemin, yay…) ✔85 (buket: havada çarpışma → avizeye; avizede sallanma → pastaya; Tarzan kapışı → pastaya dalış; zincire asılma → kopma) ✔71 (uzay: çekişme → fırıldak, itiş → zıt duvarlar, sıkma → roket, fırlatma → bumerang)
 - Q. Tepenin kralı: tek küçük yeri biri tutar, öteki her seferinde farklı yolla geri çıkar; yerin kendisi her hamlede değişir (eğilir, çatlar, bölünür, batar) ✔73 (buz kütlesi: göbek atışı → tahterevalli mancınığı → çatlama/bölünme → batan yarı → alttan kaldırıp 'tekne' olma)
 - O. Sıcak patates: kimsenin istemediği tek şey (fiş, fatura, iş) elden ele geri gelir, her pas bir öncekinden sinsi ✔76 (fitili yanan roket: istenen şey istenmeyene döner, paslar hızlanır) ✔54 (restoran fişi: pinpon → kafaya şapka → kâğıt uçak → ninja-fiş → mumda yanar)
 - R. Dış tetik fırsatçılığı: dışarıdan tekrar tekrar gelen bir olay (film korku sahnesi, alarm, dalga…) ötekine karşı kullanılır; ikinci gelişte kurban hazırlıklıdır, ama başka yoldan yakalanır ✔79 (korku sahnesi 1: zıplayan Grumpo kovayı fırlatır; sahne 2: Grumpo dayanır, Nibbo arka sıradan buz küpü atar)
@@ -313,7 +314,7 @@ her listeye 30+ yeni madde ekle.
 - M. Döngü: başa saran olay, her turda değişen tek detay ✔11 (I ile birlikte) ✔20 ✔29 ✔35 (sıra değişimi: hamakta uyuyanı öteki her turda farklı yolla atar) ✔42 (+ sayaç COOKIE %: her ısırık teraziyi öbür yana yatırır) ✔48 (yumruk → göbek atışı → üfleme; + sayaç PIECES) ✔57 (kutu kapıdan kapıya: çekiş → paspas yayı → posta yarığı; her tur kapı çarpar) ✔67 (tek telesiyej sandalyesi her turda geri gelir: kilitlenen kayaklar → sökülen bere/tetherball → paylaşım; + saat 4:57→5:00) ✔78 (salınan vantilatör: elle sabitleme → MAX düğmesi → hüzme sörfü → fiske → kucağa alıp MAX itkisi)
 
 ## SON (son 5 bölümde kullanılanı tekrarlama)
-- Nibbo kazanır ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer) ✔73 (güneş gözlüğüyle Grumpo'nun kafasındaki buz kütlesinde uzanır, Grumpo onu tekne gibi taşır) ✔79 (patlamış mısır yağmurunu ağzıyla yakalar, son taneyi buz küpü hilesiyle alır)
+- Nibbo kazanır ✔85 (avize kopunca havaya uçan buket tam kucağına düşer) ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer) ✔73 (güneş gözlüğüyle Grumpo'nun kafasındaki buz kütlesinde uzanır, Grumpo onu tekne gibi taşır) ✔79 (patlamış mısır yağmurunu ağzıyla yakalar, son taneyi buz küpü hilesiyle alır)
 - Grumpo kazanır ✔80 (macunu kardan topa dönen Nibbo'nun kafasından kazıyıp fırçalar) ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır) ✔74 (Nibbo boş bisiklet dokunda kilitli kalır, Grumpo zil çalıp gider)
 - İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır) ✔78 (vantilatör bozulur, çamaşır ipi kopar, termometre patlar)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar) ✔77 (rakun – banknotu ganimet yığınına ekler, yeni yem banknot çıkarır) ✔84 (lobi güvercini – asansör düğmesine çarpan anahtarı gagalayıp asansörle yukarı çıkar)
