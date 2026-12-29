@@ -294,7 +294,7 @@ her listeye 30+ yeni madde ekle.
 162. Tek uçurtma, iki uçurucu – her rüzgâr hamlesi (10 → 40 → 99 MPH) dengeyi değiştirir; hafif olan uçar, ağır olan yo-yo yapar, sonunda ip ikisini direğe bağlar (1 şey, 2 kişi) ✔86
 163. Göl ortasında sandalda tek kürek – tek taraftan çeken tekneyi yerinde döndürür; taraf değiştiren ilerler, sonunda öteki rakibi ikinci kürek yapar (1 şey, 2 kişi) ✔87
 164. Yarışma finalinde tek buzzer – ilk basan kazanır, erken basan/kaybeden tuzak kapaktan top havuzuna düşer; sonda beraberlik, kupa ikiye bölünür ve havada yeniden birleşir (1 şey, 2 kişi) ✔89
-120. Su parkında son kaydırak simidi ✔90
+165. Su parkında son kaydırak simidi ✔90
 
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔89 (buzzer turları: erken basma → sahte 'bak yukarı' → aynı anda basma = beraberlik) ✔80 (diş macunu: sıkma → kapak fırlar; rulo → aynaya uçar; göbekle ezme → rakibe fışkırır) ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
