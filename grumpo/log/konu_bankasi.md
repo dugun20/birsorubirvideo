@@ -49,7 +49,7 @@ her listeye 30+ yeni madde ekle.
 37. Kamp ateşi gecesi ✔17
 38. Balıkçı iskelesi ✔24
 39. Tekne / göl ✔87 (göl ortasında kırmızı sandal, yarı kesit su altı: yosunlar, balıklar, eski bot, lastik; sağda iskele + kürek askısı dolu)
-40. Ağaç ev
+40. Ağaç ev ✔88 (arka bahçe parti ağacı: kırmızı çatılı ağaç ev + halat merdiven, kalın dal + iki makara + kontrol ipi + kazık, bayrak dizisi, çit + balonlar)
 41. Bahçe / sebze tarhı ✔26
 42. Sera
 43. Çiftlik / ahır ✔83 (ahır içi sabah: tahta duvar + pencere, saman yuvalı kasa, saman balyaları, sarkan gaz feneri, süt güğümü, kesitte gömülü at nalı)
@@ -207,7 +207,7 @@ her listeye 30+ yeni madde ekle.
 75. Domino dizisi
 76. Kart kulesi
 77. Sihirbaz numarası ters gidiyor
-78. Pinyata
+78. Pinyata ✔88 (tek pinyata, tek sopa: gözü bağlı vuran vs ipi çeken; roller değişir, kahkaha yeri ele verir; içi boş çıkar)
 79. Balon patlatma
 80. Konfeti topu
 81. Karaoke mikrofonu kapma
@@ -297,7 +297,7 @@ her listeye 30+ yeni madde ekle.
 ## YAPI (dönüşümlü – son 5 bölümde kullanılanı tekrarlama)
 - A. 3 deneme + final ✔80 (diş macunu: sıkma → kapak fırlar; rulo → aynaya uçar; göbekle ezme → rakibe fışkırır) ✔01 ✔14 ✔31 ✔37 ✔45 ✔51 ✔58 (çarpışan araba: sürüklenme → kürek çekip arkadan çarpma → direği çekip elektriği kesme) ✔64 (baca: şapkadan çekme → kafaya basma → kartopu atma) ✔70 (penaltı: göbekten sekip yüze → kafada top dengesi → sola işaret + 1 cm kala duran top; final: tutup kendi kalesine sevinç sıçraması)
 - B. Sıcak-soğuk / ipucu oyunu + kılık + kovalamaca ✔02 ✔72 (kılık yerine serap ipucu: serap → kum tepesine dalış → kaktüs etrafında 1.5 tur kovalamaca → kör sarılma)
-- C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir)
+- C. Ters rol: Grumpo istiyor, Nibbo engelliyor ✔07 ✔25 ✔32 ✔53 (pençe makinesi: Grumpo oynar, Nibbo sabote eder → roller değişir) ✔88 (pinyata: gözü bağlı Grumpo vurur / Nibbo ipi çeker → roller değişir; ikisi de kahkahasıyla yerini ele verir)
 - D. Ortak düşman: ikisi birlikte üçüncü bir şeye karşı ✔04 ✔17 ✔24
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama) ✔69 (şezlong rezervasyonu: havlu → simit → kendisi → dev şişme flamingo) ✔75 (hile mumu: nefes → art arda üfleme → parti düdüğü → yangın söndürücü köpüğü → birlikte üfleme) ✔81 (horlama: ağız kapatma → titreşim + çadır trambolini; çorap tıkama → çorap makineli tüfeği; yan yatırma → geri yuvarlanıp üstüne + çadır kazıklardan kopar)
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔83 (CRACKS 0→5→HATCHED!) ✔80 (azalan sayaç PASTE LEFT 5%→1%→0%) ✔76 (geri sayım MIDNIGHT IN 10→0 → HAPPY 2027!) ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
@@ -323,7 +323,7 @@ her listeye 30+ yeni madde ekle.
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar) ✔77 (rakun – banknotu ganimet yığınına ekler, yeni yem banknot çıkarır) ✔84 (lobi güvercini – asansör düğmesine çarpan anahtarı gagalayıp asansörle yukarı çıkar)
 - Barışırlar / paylaşırlar ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek) ✔81 (Grumpo kulaklığını Nibbo'ya verir; iğne: Nibbo da cırlak horlar, Grumpo uyuyamaz)
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔83 (kahvaltı yumurtasından civciv çıkar, Grumpo'yu annesi sanıp kafasına yerleşir) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol) ✔76 (patlamayan roket fiskeyle devrilip yeniden ateşlenir, gecenin en büyük havai fişeği olur)
-- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır) ✔82 (kolun pili biter, ellerinde iki boş AA pil; iğne: TV kumandasına atılırlar)
+- Ödül değersiz çıkar (uğruna savaştıkları şey boşmuş) ✔06 ✔13 ✔19 ✔29 ✔40 ✔47 ✔55 (sahte ateş) ✔63 (bomboş yastık kılıfı) ✔69 (bozuk şezlong kapan gibi kapanır) ✔82 (kolun pili biter, ellerinde iki boş AA pil; iğne: TV kumandasına atılırlar) ✔88 (pinyata bomboş: içinden tek güve uçar, silkelenen kafadan tek boş ambalaj düşer)
 
 ## ÖZEL GÜN TAKVİMİ (tarihten 1–5 gün önce üret)
 - 31 Ekim Cadılar Bayramı (kostüm, balkabağı, şeker)
