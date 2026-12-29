@@ -1,0 +1,41 @@
+{
+ "nn": 74,
+ "file": "rollo/out/rollo-74.mp4",
+ "title": "Which Color Wins This Marble Race? 🏁 #74",
+ "title_tpl": "Which Color Wins This Marble Race? 🏁 #{nn}",
+ "description": "Pick your color before the race starts! 🏁\n8 marbles, 1 winner. Which one did you choose? 👇\nComment your color and subscribe for new races every day! 🏆\n\n#marblerace #whowins #shorts",
+ "tags": "marble race, marble racing, who wins, rollo racing, marble run, satisfying, oddly satisfying, ball race, marble race shorts, race simulation, guess who wins, satisfying video, color race, pick your color",
+ "comment": "Which color did you pick? 👇",
+ "theme": "candy",
+ "world": "candy",
+ "palette": null,
+ "start": "shelf",
+ "fmt": "classic",
+ "parts": [
+  "pads",
+  "bumpers",
+  "spinners",
+  "plinko",
+  "windmill",
+  "zigzag"
+ ],
+ "names": [
+  "PINK",
+  "PURPLE",
+  "RED",
+  "GREEN",
+  "CYAN",
+  "YELLOW",
+  "ORANGE",
+  "BLUE"
+ ],
+ "winner": "YELLOW",
+ "layout": 199136,
+ "seed": 3,
+ "first": 17.67,
+ "gap": 0.55,
+ "changes": 5,
+ "dur": 22.2,
+ "mb": 11.8,
+ "summary": "classic race, world candy, start shelf, parts pads+bumpers+spinners+plinko+windmill+zigzag; YELLOW wins by 0.55s"
+}

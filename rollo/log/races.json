@@ -1757,5 +1757,28 @@
   "seed": 13,
   "first": 14.14,
   "gap": 0.41
+ },
+ {
+  "nn": 74,
+  "title": "Which Color Wins This Marble Race? 🏁 #74",
+  "title_tpl": "Which Color Wins This Marble Race? 🏁 #{nn}",
+  "theme": "candy",
+  "world": "candy",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "classic",
+  "parts": [
+   "pads",
+   "bumpers",
+   "spinners",
+   "plinko",
+   "windmill",
+   "zigzag"
+  ],
+  "winner": "YELLOW",
+  "layout": 199136,
+  "seed": 3,
+  "first": 17.67,
+  "gap": 0.55
  }
 ]
