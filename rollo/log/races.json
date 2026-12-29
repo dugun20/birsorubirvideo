@@ -1733,5 +1733,29 @@
   "seed": 9,
   "first": 14.67,
   "gap": 0.08
+ },
+ {
+  "nn": 73,
+  "title": "Pick a Marble Before the Race Starts! 🏁 #73",
+  "title_tpl": "Pick a Marble Before the Race Starts! 🏁 #{nn}",
+  "theme": "winter",
+  "world": "winter",
+  "palette": null,
+  "start": "v",
+  "fmt": "classic",
+  "parts": [
+   "split",
+   "plinko",
+   "funnel",
+   "spinners",
+   "scatter",
+   "windmill",
+   "pads"
+  ],
+  "winner": "ORANGE",
+  "layout": 82501,
+  "seed": 13,
+  "first": 14.14,
+  "gap": 0.41
  }
 ]
