@@ -3578,6 +3578,74 @@ def s_spray():
     t = T(d)
     return norm(filt(noise(d), 1500, 9000) * np.minimum(1, t / 0.01) * np.exp(-t * 9)) * 0.6
 
+
+# ---- ep89 game show
+def s_gs_wrong():
+    """game-show WRONG buzzer: harsh low square buzz with tremolo (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    x = np.tanh(3 * (np.sin(2 * np.pi * 98 * t) + 0.6 * np.sin(2 * np.pi * 147 * t)))
+    x *= (0.75 + 0.25 * np.sign(np.sin(2 * np.pi * 18 * t))) * np.minimum(1, t / 0.006) * np.minimum(1, (d - t) / 0.06)
+    return norm(filt(x, 60, 2500)) * 0.55
+
+
+def s_gs_right():
+    """game-show RIGHT answer: bright 3-note rising chime (0.8 s)."""
+    out = np.zeros(int(SR * 0.8))
+    for k, f in enumerate((784, 988, 1319)):
+        st = int(SR * 0.09 * k)
+        d = 0.8 - 0.09 * k
+        t = T(d)
+        x = (np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * 2 * f * t)) * np.exp(-t * 5) * np.minimum(1, t / 0.003)
+        out[st:st + len(x)] += x[: len(out) - st]
+    return norm(out) * 0.5
+
+
+def s_count_beep():
+    """countdown tick: clean mid beep (0.16 s)."""
+    d = 0.16
+    t = T(d)
+    x = np.sin(2 * np.pi * 880 * t) * np.minimum(1, t / 0.003) * np.exp(-t * 14)
+    return norm(x) * 0.42
+
+
+def s_go_beep():
+    """countdown GO: higher, longer beep (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    x = (np.sin(2 * np.pi * 1760 * t) + 0.3 * np.sin(2 * np.pi * 3520 * t)) * np.minimum(1, t / 0.003) * np.exp(-t * 4.5)
+    return norm(x) * 0.45
+
+
+def s_trapdoor():
+    """trapdoor drop: latch click + wooden flap slam + hinge creak (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    click = filt(noise(d), 2500, 8000) * np.exp(-t * 300)
+    slam = filt(noise(d), 120, 900) * np.exp(-np.maximum(0, t - 0.07) * 28) * (t > 0.07)
+    knock = np.sin(2 * np.pi * (140 - 60 * t) * t) * np.exp(-np.maximum(0, t - 0.07) * 20) * (t > 0.07)
+    creak = filt(noise(d), 700, 2200) * (np.sin(2 * np.pi * 26 * t) ** 2) * np.exp(-t * 6) * 0.25
+    return norm(click * 0.5 + slam + knock * 0.8 + creak) * 0.7
+
+
+def s_ball_pit():
+    """landing in a foam/plastic ball pit: soft thump + many hollow plastic clicks (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    out = np.sin(2 * np.pi * (80 + 40 * np.exp(-t * 20)) * t) * np.exp(-t * 14) * 0.9
+    out += filt(noise(d), 200, 1200) * np.exp(-t * 16) * 0.4
+    for k in range(34):
+        st = rng.uniform(0, 0.55) * np.exp(-0.0) 
+        st = st ** 1.6 / 0.55 ** 0.6
+        n0 = int(st * SR)
+        dd = 0.05
+        tt = T(dd)
+        f = rng.uniform(900, 2400)
+        c = np.sin(2 * np.pi * f * tt) * np.exp(-tt * 90) * rng.uniform(0.2, 0.6) * (1 - st / 0.6)
+        out[n0:n0 + len(c)] += c[: len(out) - n0]
+    return norm(out) * 0.6
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
