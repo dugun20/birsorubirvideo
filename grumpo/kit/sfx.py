@@ -3646,6 +3646,33 @@ def s_ball_pit():
     return norm(out) * 0.6
 
 
+
+def s_ribbit():
+    """frog 'rib-bit': two short croaky pulses (ep90)."""
+    out = []
+    for k, (f0, d) in enumerate([(330, 0.11), (420, 0.14)]):
+        t = T(d)
+        f = f0 * (1 + 0.15 * np.sin(2 * np.pi * 9 * t)) * (1 - 0.18 * t / d)
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        am = 0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 70 * t))
+        x = (np.tanh(2.5 * np.sin(ph)) + 0.4 * np.sin(2 * ph)) * am
+        x = filt(x, 250, 3000) * env(len(t), 0.005, curve=0.8)
+        out.append(x)
+        out.append(np.zeros(int(SR * 0.05)))
+    return norm(np.concatenate(out)) * 0.6
+
+
+def s_pipe_rush():
+    """rider rushing down an enclosed water-slide pipe: hollow watery whoosh that fades away (1.6 s, ep90)."""
+    d = 1.6
+    t = T(d)
+    x = filt(noise(d), 300, 2600) * (0.7 + 0.3 * np.sin(2 * np.pi * 6 * t))
+    hum = np.sin(2 * np.pi * np.cumsum(180 * (1 - 0.4 * t / d)) / SR) * 0.35
+    x = x + hum * filt(noise(d), 100, 900) * 2
+    x = filt(x, 150, 2200 - 1200 * 0) 
+    e = np.minimum(1, t / 0.05) * np.exp(-t * 1.6)
+    return norm(x * e) * 0.7
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
