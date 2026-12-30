@@ -43,7 +43,7 @@ her listeye 30+ yeni madde ekle.
 31. Bowling salonu ✔28
 32. Golf sahası ✔31
 33. Futbol sahası / penaltı ✔70 (park sahası, ön görünüm kale + file, reklam panoları, çizgili çim, penaltı noktası)
-34. Basketbol potası
+34. Basketbol potası ✔92 (park basket sahası: tel örgü çit, beyaz pano + kırmızı kare, turuncu çember + file, gri direk, mavi asfalt + kırmızı boyalı alan)
 35. Buz pateni pisti ✔32
 36. Kayak teleferiği ✔67 (gün batımında telesiyej alt istasyonu: yatay bullwheel + direk, ön/arka halat, kırmızı LOAD çizgisi, kar platformu + çukurda kar yığını, slope'ta direk kulesi)
 37. Kamp ateşi gecesi ✔17
@@ -197,7 +197,7 @@ her listeye 30+ yeni madde ekle.
 64. Yoga pozu rekabeti
 65. Maratonda kestirme
 66. Penaltı atışı ✔70 (kaleci Grumpo vs penaltıcı Nibbo; Grumpo topu tutup sevinçle geri sıçrayınca kendi filesine girer)
-67. Basket atışı
+67. Basket atışı ✔92 ('atışımı kopyala': her kopya daha beceriksiz ama yine girer)
 68. Bowling'de son atış ✔28 (taklitçi Nibbo ile bowling ritüeli)
 69. Golf topu suya düşüyor ✔31
 70. Masa tenisi
@@ -306,7 +306,7 @@ her listeye 30+ yeni madde ekle.
 - E. Zincirleme büyüyen tek şaka (domino etkisi) ✔05 ✔15 ✔22 ✔30 ✔38 ✔44 (+ sayaç AWAKE %: her hamle biraz daha uyandırır) ✔50 (top her kavgada daha yükseğe: kafa → şemsiye → gökyüzü) ✔56 (+ sayaç SPIN x1→MAX: sosis ızgarası düğmesi) ✔63 (+ sayaç PILLOW %: her kapışmada tüy kaybı, sonunda patlama) ✔69 (şezlong rezervasyonu: havlu → simit → kendisi → dev şişme flamingo) ✔75 (hile mumu: nefes → art arda üfleme → parti düdüğü → yangın söndürücü köpüğü → birlikte üfleme) ✔81 (horlama: ağız kapatma → titreşim + çadır trambolini; çorap tıkama → çorap makineli tüfeği; yan yatırma → geri yuvarlanıp üstüne + çadır kazıklardan kopar) ✔90 (lastik simit her hamlede daha çok gerilir: yüze çarpma → sapan → mantar tıpa)
 - F. Tırmanan sayaç (`counter`): TRY 1/5…, ikiye katlanan şey, seviye barı ✔89 (ROUND 1/3→3/3→TIE!) ✔83 (CRACKS 0→5→HATCHED!) ✔80 (azalan sayaç PASTE LEFT 5%→1%→0%) ✔76 (geri sayım MIDNIGHT IN 10→0 → HAPPY 2027!) ✔03 ✔20 ✔39 (TONGS x1→x8) ✔46 (FARE $3→$999, taksimetre) ✔52 (BRANCHES 10→0→10: kavgada dökülen dallar, sonra Nibbo'nun ağacında geri artar) ✔59 (CATCH 0→0.1→3→250→0 KG: sardalya → alabalık → dev turna → kaçar) ✔65 (irtifa 10,000 → 0 → 10,000 FT) ✔70 (TRY 1/4→4/4→GOAL!)
 - G. Yarış (paralel çekim, iki şerit) ✔06 ✔16 ✔23 ✔36 (hızlı yeme yarışı) ✔62 (dikey yarış: Grumpo merdivende, Nibbo dal katlarında zıplayarak)
-- H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28
+- H. Taklit: biri ötekini kopyalıyor, iş çığırından çıkıyor ✔08 ✔28 ✔92 (HORSE gibi: Grumpo hile atış yapar, Nibbo kopyalar; her kopya kazayla yine girer, Grumpo büyütür → kendini smaçlayıp çembere sıkışır, Nibbo onu da kopyalar)
 - I. Yanlış anlaşılma: izleyici gerçeği biliyor, karakterler bilmiyor ✔11 ✔18 ✔27 ✔33 ✔43 (kanalı değiştiren Grumpo'nun kendi poposu, Nibbo'dan şüpheleniyor) ✔55 (şömine aslında TV: çerçeve, LED, kablo baştan görünür) ✔61 (sigorta kolu ay ışığında aşağı iner, karakterler bakmaz) ✔68 (masaj koltuğu: Nibbo bitkinin arkasından kumandayla seviyeyi artırır, Grumpo koltuğun bozulduğunu sanır) ✔77 (banknottaki misina ızgaradan rakuna gider, ilk kareden görünür)
 - J. İş birliği: birlikte bir şey yapıyorlar, sonunda ters tepiyor ✔09 ✔19 ✔41 ✔60 (+ sayaç saat 11:57→12:00: hediyeye gizlice bakma)
 - K. Gizlilik/sızma: lazerler, nöbetçi, saklanma ✔13 ✔21 ✔34 ✔40 (yeri tutan nöbetçi + sahte gidiş) ✔66 (müze soygunu: lazerler + bekçi feneri) ✔82 (oyun kolu: armut koltuk arkasından lastik kol → pizza kutusu kılığı → tüyle gıdıklama)
@@ -323,7 +323,7 @@ her listeye 30+ yeni madde ekle.
 ## SON (son 5 bölümde kullanılanı tekrarlama)
 - Nibbo kazanır ✔91 (son balonu tek parmakla patlatır; Grumpo pankek gibi söner) ✔85 (avize kopunca havaya uçan buket tam kucağına düşer) ✔01 ✔02 ✔08 ✔14 ✔21 ✔27 ✔33 ✔39 ✔45 ✔52 ✔58 ✔64 (açık kapıdan girer) ✔73 (güneş gözlüğüyle Grumpo'nun kafasındaki buz kütlesinde uzanır, Grumpo onu tekne gibi taşır) ✔79 (patlamış mısır yağmurunu ağzıyla yakalar, son taneyi buz küpü hilesiyle alır)
 - Grumpo kazanır ✔87 (Nibbo'yu ikinci kürek yapıp iskeleye ulaşır, küreği dolu kürek askısına koyar) ✔80 (macunu kardan topa dönen Nibbo'nun kafasından kazıyıp fırçalar) ✔07 ✔16 ✔23 ✔31 ✔37 ✔43 ✔49 ✔56 ✔62 ✔68 (masaj koltuğu: ayaklık mancınığıyla Nibbo çeşmeye, Nibbo'nun kafasındaki jetonla süreyi uzatır) ✔74 (Nibbo boş bisiklet dokunda kilitli kalır, Grumpo zil çalıp gider)
-- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır) ✔78 (vantilatör bozulur, çamaşır ipi kopar, termometre patlar) ✔86 (uçurtma ipi ikisini rüzgâr çorabı direğine bağlar, kopup uçar; geri süzülüp burunlarının dibine düşer, uzanamazlar)
+- İkisi de kaybeder / rezil olur ✔03 ✔09 ✔15 ✔22 ✔28 ✔35 ✔42 ✔48 ✔54 ✔60 (ağaçta süs olurlar) ✔66 (cam fanusta sergi olurlar) ✔72 (su kuma akar, son damla dilde buharlaşır, ikisi de bayılır) ✔78 (vantilatör bozulur, çamaşır ipi kopar, termometre patlar) ✔86 (uçurtma ipi ikisini rüzgâr çorabı direğine bağlar, kopup uçar; geri süzülüp burunlarının dibine düşer, uzanamazlar) ✔92 (çember kopar: Grumpo çember + fileyi taç/peçe gibi giyer, Nibbo sersem kafasında, top da Nibbo'nun kafasına konar: 3 top totemi)
 - Üçüncü biri kazanır (kuş, kedi, robot, rüzgâr…) ✔04 ✔12 ✔20 ✔26 ✔34 ✔41 (fare) ✔50 (köpek) ✔57 (kedi) ✔65 (kaz) ✔71 (japon balığı – su küresinde dev puding topunu yutar) ✔77 (rakun – banknotu ganimet yığınına ekler, yeni yem banknot çıkarır) ✔84 (lobi güvercini – asansör düğmesine çarpan anahtarı gagalayıp asansörle yukarı çıkar) ✔90 (kurbağa – baştan beri boru üstünde, son anda simite atlayıp kayar, havuzda sinek yer)
 - Barışırlar / paylaşırlar ✔89 (ikiye bölünen kupa havada çarpışınca yeniden birleşir, birlikte kaldırırlar) ✔05 ✔17 ✔25 ✔32 ✔38 ✔44 ✔51 ✔59 ✔67 (tek koltuğa sıkışıp binerler; lift 5:00'te durur, havada asılı gün batımını izlerler) ✔75 (Nibbo Grumpo'nun kafasında, aynı yöne birlikte üfleyip söndürürler, dumandan kalp, ortak dilek) ✔81 (Grumpo kulaklığını Nibbo'ya verir; iğne: Nibbo da cırlak horlar, Grumpo uyuyamaz)
 - Beklenmedik ters köşe (her şey rüyaydı DEĞİL — onu kullanma) ✔83 (kahvaltı yumurtasından civciv çıkar, Grumpo'yu annesi sanıp kafasına yerleşir) ✔11 ✔18 ✔24 ✔30 ✔36 ✔46 ✔53 (pençe Grumpo'yu ödül olarak kazanır) ✔61 (Grumpo ışığı bilerek yeniden kapatır) ✔70 (Grumpo topu tutar, sevinçten geri sıçrayıp topla birlikte kendi filesine girer = gol) ✔76 (patlamayan roket fiskeyle devrilip yeniden ateşlenir, gecenin en büyük havai fişeği olur)
