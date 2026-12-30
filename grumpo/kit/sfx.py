@@ -3673,6 +3673,38 @@ def s_pipe_rush():
     e = np.minimum(1, t / 0.05) * np.exp(-t * 1.6)
     return norm(x * e) * 0.7
 
+
+def s_wrap_pop():
+    """one crisp bubble-wrap bubble popping: sharp click + airy snap + tiny tonal 'tok' (0.12 s, ep91)."""
+    d = 0.12
+    t = T(d)
+    n = int(SR * d)
+    click = filt(noise(d), 2500, 9000) * np.exp(-t * 260)
+    snap = filt(noise(d), 700, 3200) * np.exp(-t * 90) * 0.6
+    tok = np.sin(2 * np.pi * np.cumsum(1400 * (1 - 0.5 * t / d)) / SR) * np.exp(-t * 70) * 0.35
+    return norm((click + snap + tok) * np.minimum(1, t / 0.0004))
+
+
+def s_wrap_chain():
+    """a rapid, accelerating chain of bubble-wrap pops (wringing / stretching), 1.3 s (ep91)."""
+    d = 1.3
+    out = np.zeros(int(SR * d))
+    base = s_wrap_pop()
+    tt = 0.0
+    k = 0
+    lr = np.random.default_rng(91)
+    while tt < d - 0.13:
+        g = 0.55 + 0.45 * lr.random()
+        p = 0.8 + 0.5 * lr.random()
+        x = repitch(base, p) * g
+        st = int(tt * SR)
+        out[st:st + len(x)] += x[: len(out) - st]
+        tt += max(0.018, 0.09 * (1 - tt / d) ** 1.5) * (0.6 + 0.8 * lr.random())
+        k += 1
+    cr = filt(noise(d), 1500, 7000) * 0.08
+    return norm(out + cr) * 0.9
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
