@@ -3705,6 +3705,28 @@ def s_wrap_chain():
     return norm(out + cr) * 0.9
 
 
+def s_idle():
+    """small car engine idle putter: low chugging pulses (2.0 s, loopable bed)."""
+    d = 2.0
+    t = T(d)
+    puls = (0.5 + 0.5 * np.sin(2 * np.pi * 11 * t)) ** 3
+    x = np.sin(2 * np.pi * 52 * t + 0.6 * np.sin(2 * np.pi * 11 * t)) * 0.6 + filt(noise(d), 60, 400) * 0.8
+    x = x * (0.35 + 0.65 * puls)
+    e = np.minimum(1, t / 0.15) * np.minimum(1, (d - t) / 0.15)
+    return x * e * 0.35
+
+
+def s_plastic_knock():
+    """hollow plastic traffic-cone knock: bright 'tok' + short hollow body (0.3 s)."""
+    d = 0.3
+    t = T(d)
+    x = (np.sin(2 * np.pi * 420 * t) * 0.7 + np.sin(2 * np.pi * 690 * t) * 0.4) * np.exp(-t * 22)
+    n = filt(noise(0.03), 800, 5000)
+    x[:len(n)] += n * 0.6
+    return x * 0.8
+
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
