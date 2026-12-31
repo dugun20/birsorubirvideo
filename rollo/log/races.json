@@ -1831,5 +1831,29 @@
   "seed": 0,
   "first": 11.6,
   "gap": 1.03
+ },
+ {
+  "nn": 77,
+  "title": "Which Country Wins? 🌍 Marble Race #77",
+  "title_tpl": "Which Country Wins? 🌍 Marble Race #{nn}",
+  "theme": "football",
+  "world": "football",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "country",
+  "parts": [
+   "windmill",
+   "split",
+   "scatter",
+   "bumpers",
+   "plinko",
+   "pads",
+   "zigzag"
+  ],
+  "winner": "FRANCE",
+  "layout": 789317,
+  "seed": 2,
+  "first": 17.54,
+  "gap": 0.9
  }
 ]
