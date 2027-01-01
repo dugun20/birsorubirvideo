@@ -3804,6 +3804,31 @@ def s_mail_flap():
     return norm(x) * 0.8
 
 
+def s_caster_wobble():
+    """wonky shopping-cart front caster: rapid plastic flutter + squeaks (0.9 s)."""
+    d = 0.9
+    tt = T(d)
+    flutter = filt(noise(d), 600, 2500) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 14 * tt)))
+    sq = np.sin(2 * np.pi * np.cumsum(1800 + 500 * np.sin(2 * np.pi * 7 * tt)) / SR) * (0.5 + 0.5 * np.sin(2 * np.pi * 7 * tt)) ** 4
+    e = np.minimum(1, tt / 0.04) * np.minimum(1, (d - tt) / 0.25)
+    return norm((flutter * 0.5 + sq * 0.6) * e) * 0.6
+
+
+def s_auto_door():
+    """automatic sliding shop door: pneumatic hiss + rumble + soft two-note chime (0.9 s)."""
+    d = 0.9
+    tt = T(d)
+    hiss = filt(noise(d), 1500, 6000) * np.exp(-((tt - 0.25) / 0.18) ** 2)
+    rumble = filt(noise(d), 80, 400) * np.sin(np.pi * np.minimum(tt / 0.6, 1)) * 0.6
+    ch = np.zeros_like(tt)
+    for t0, f in ((0.05, 988.0), (0.25, 784.0)):
+        k = tt >= t0
+        u = tt[k] - t0
+        ch[k] += np.sin(2 * np.pi * f * u) * np.exp(-u * 5) * 0.5
+    return norm(hiss * 0.5 + rumble + ch) * 0.6
+
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
