@@ -3727,6 +3727,83 @@ def s_plastic_knock():
 
 
 
+# ---------------------------------------------------------------- ep98 (post office chained pen)
+def s_scribble():
+    """ballpoint scribbling on paper: quick scratchy zig-zag strokes (1.2 s)."""
+    d = 1.2
+    t = T(d)
+    x = np.zeros(len(t))
+    r = np.random.default_rng(98)
+    k = 0.0
+    while k < d - 0.08:
+        n = int(r.uniform(0.05, 0.09) * SR)
+        st = int(k * SR)
+        tt = np.arange(n) / SR
+        f = r.uniform(2500, 4200)
+        b = filt(r.standard_normal(n), f * 0.6, min(f * 2.2, 16000)) * np.sin(np.linspace(0, np.pi, n)) ** 1.2
+        b *= 1 + 0.5 * np.sin(2 * np.pi * r.uniform(30, 60) * tt)
+        x[st:st + n] += b[: len(x) - st] * r.uniform(0.6, 1.0)
+        k += r.uniform(0.07, 0.11)
+    return norm(x) * 0.45
+
+
+def s_coil_boing():
+    """telephone-cord style coil spring wobbling: low rubbery 'boi-oi-oing' (0.8 s)."""
+    d = 0.8
+    t = T(d)
+    f = 130 + 160 * np.exp(-t * 4) * (0.5 + 0.5 * np.sin(2 * np.pi * 9 * t))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.15 * np.sin(3.1 * ph)
+    x = x * np.exp(-t * 4.0) * np.clip(t / 0.004, 0, 1)
+    return norm(filt(x, hi=2500)) * 0.75
+
+
+def s_coil_whip():
+    """a stretched coil cord let go: rising zip whistle then a sharp slap (0.5 s)."""
+    d = 0.5
+    t = T(d)
+    z = sweep(500, 2600, 0.3, wave="tri") * np.linspace(0.2, 1, int(SR * 0.3)) ** 2
+    x = np.zeros(len(t))
+    x[:len(z)] += z * 0.5
+    x[:len(z)] += filt(noise(0.3), 1500, 7000) * np.linspace(0, 1, len(z)) ** 2 * 0.5
+    k = t >= 0.3
+    tt = t[k] - 0.3
+    x[k] += (filt(noise(d)[: k.sum()], 800, 9000) * 2.2 + 0.8 * np.sin(2 * np.pi * 160 * tt)) * np.exp(-tt * 45)
+    return norm(x) * 0.8
+
+
+def s_roll_shutter():
+    """metal roller shutter slammed down: fast slat rattle then a heavy metal BANG (0.7 s)."""
+    d = 0.7
+    t = T(d)
+    rate = 40 + 60 * (t / 0.22)
+    ph = np.cumsum(rate) / SR
+    ticks = (np.sin(2 * np.pi * ph) > 0.85).astype(float) * (t < 0.22)
+    x = filt(noise(d), 1200, 6000) * ticks * 0.9
+    k = t >= 0.22
+    tt = t[k] - 0.22
+    bang = filt(noise(d)[: k.sum()], 100, 3000) * np.exp(-tt * 18) * 2.0
+    for f, a in ((180, 0.9), (410, 0.5), (730, 0.35), (1290, 0.2)):
+        bang += a * np.sin(2 * np.pi * f * tt) * np.exp(-tt * 9)
+    x[k] += bang
+    return norm(x) * 0.85
+
+
+def s_mail_flap():
+    """mailbox flap: metallic clack + hollow thunk of something dropping inside (0.45 s)."""
+    d = 0.45
+    t = T(d)
+    x = np.zeros(len(t))
+    tt = T(0.06)
+    h = np.sin(2 * np.pi * 1900 * tt) * np.exp(-tt * 90) + 0.6 * filt(noise(0.06), 2000, 8000) * np.exp(-tt * 120)
+    x[:len(h)] += h
+    k = t >= 0.12
+    t2 = t[k] - 0.12
+    x[k] += (np.sin(2 * np.pi * 95 * t2) + 0.5 * np.sin(2 * np.pi * 210 * t2)) * np.exp(-t2 * 16) * 0.9
+    x[k] += filt(noise(d)[: k.sum()], 100, 900) * np.exp(-t2 * 25) * 0.6
+    return norm(x) * 0.8
+
+
 SOUNDS = {k[2:]: v for k, v in globals().items() if k.startswith("s_")}
 
 
