@@ -1930,5 +1930,30 @@
   "seed": 3,
   "first": 18.28,
   "gap": 0.35
+ },
+ {
+  "nn": 81,
+  "title": "Pick a Marble Before the Race Starts! 🏁 #81",
+  "title_tpl": "Pick a Marble Before the Race Starts! 🏁 #{nn}",
+  "theme": "desert",
+  "world": "desert",
+  "palette": null,
+  "start": "shelf",
+  "fmt": "classic",
+  "parts": [
+   "pads",
+   "bumpers",
+   "funnel",
+   "scatter",
+   "windmill",
+   "spinners",
+   "plinko",
+   "split"
+  ],
+  "winner": "YELLOW",
+  "layout": 568034,
+  "seed": 11,
+  "first": 14.68,
+  "gap": 0.04
  }
 ]
